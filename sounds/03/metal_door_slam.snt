@@ -1,0 +1,15 @@
+<SOUNDENTITY>
+  <SOUNDS>
+  	<Main>
+                <Sound File="level/03/metal_door_slam_01.ogg" />
+		<Sound File="level/03/metal_door_slam_02.ogg" />
+		<Sound File="level/03/metal_door_slam_03.ogg" />
+		<Sound File="level/03/metal_door_slam_04.ogg" />
+  	</Main>
+  </SOUNDS>
+  <PROPERTIES Volume="0.65918273645" MinDistance="20" MaxDistance="120" Random="1" Interval="0" FadeEnd="False" FadeStart="False" Stream="False" Loop="False" Use3D="True" Blockable="False" BlockVolumeMul="0.8" Priority="0" />
+</SOUNDENTITY>
+
+
+
+

@@ -1,0 +1,26 @@
+<?xml version="1.0" standalone="no" ?>
+<!DOCTYPE project PUBLIC "-//audacityproject-1.3.0//DTD//EN" "http://audacity.sourceforge.net/xml/audacityproject-1.3.0.dtd" >
+<project xmlns="http://audacity.sourceforge.net/xml/" projname="Monologue_data" version="1.3.0" audacityversion="2.0.1" sel0="0.1447910825" sel1="0.1447910825" vpos="0" h="0.0000000000" zoom="27.6260107382" rate="44100.0">
+	<tags>
+		<tag name="ENCODER" value="libsndfile"/>
+	</tags>
+	<wavetrack name="Monologue" channel="2" linked="0" mute="0" solo="0" height="150" minimized="0" rate="44100" gain="1.0" pan="0.0">
+		<waveclip offset="0.00000000">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="1781495">
+				<waveblock start="0">
+					<simpleblockfile filename="e000087a.au" len="524288" min="-0.766937" max="0.982239" rms="0.081549"/>
+				</waveblock>
+				<waveblock start="524288">
+					<simpleblockfile filename="e0000049.au" len="524288" min="-0.659882" max="0.989807" rms="0.096589"/>
+				</waveblock>
+				<waveblock start="1048576">
+					<simpleblockfile filename="e000014b.au" len="524288" min="-0.816895" max="0.987183" rms="0.09835"/>
+				</waveblock>
+				<waveblock start="1572864">
+					<simpleblockfile filename="e0000c75.au" len="208631" min="-0.47699" max="0.686249" rms="0.063868"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+</project>

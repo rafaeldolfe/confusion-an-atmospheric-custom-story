@@ -1,0 +1,220 @@
+<LANGUAGE>
+<RESOURCES>
+</RESOURCES>
+<CATEGORY Name="CustomStoryMain">
+<Entry Name="Description">You're taken to an isolated room. Without a doubt you want to escape and warn the world about this crime to humanity. But could there perhaps be more to it than the killing and kidnapping? Maybe even enough for you to approve of it?  </Entry>
+</CATEGORY>
+<CATEGORY Name="Descriptions">
+<Entry Name="emotion_1"> My current state is not strong enough to rip a limb off. </Entry>
+</CATEGORY>
+<CATEGORY Name="Journal">
+<Entry Name="Quest_sacrifice_Text">This pedestal is radiating red light; perhaps it's magical?</Entry>
+<Entry Name="Quest_LockedDoor_Text">I need to find a key to the door.</Entry>
+<Entry Name="Quest_LockedDoor2_Text">This door cannot be opened by a key. Something else must be done.</Entry>
+<Entry Name="Quest_Upstairs_Text">There must be something upstairs.</Entry>
+<Entry Name="Quest_NeedPower_Text">None of the machineries seem to be running.</Entry>
+<Entry Name="Quest_NeedSteam_Text">The elevator shaft requires steam-power to operate.</Entry>
+<Entry Name="Quest_MustBeGreased_Text">Oil must be gathered to grease the lever.</Entry>
+<Entry Name="Quest_PipeFall1_Text">The pouring steam blocks the way to the exit. Find a way to circumvent or get through it.</Entry>
+<Entry Name="Quest_PipeFall2_Text">You could sense the vibrations of something huge crashing into the ground.</Entry>
+<Entry Name="Quest_WoodNotSturdyEnough_Text">Find something that can withstand the gate's pressure.</Entry>
+<Entry Name="Quest_MachineryGetsTurnedOff_Text">Find a way to prevent the machinery from being shut down.</Entry>
+<Entry Name="Quest_OpenHatch_Text">In order to proceed, the portcullis must be lifted.</Entry>
+
+
+<Entry Name="Diary_Diary_Wonder_Name1">Dedrick's Diary - Wonder (1/3)</Entry>
+<Entry Name="Diary_Diary_Wonder_Text1">[voice diary_wonder_1.ogg][br]27th of December 1851[br][br]Where am I? This place feels surreal. The temperature is fine, if a little on the cold side. The place, however, is incredibly old. It's like it was shoved aside, away from Earth, existing separate from our world. [br][br]When I woke up, I remember that there was a man in the room. He just stood there, looking straight forward, constantly walking around the perimeter of my bed, his gaze occasionally upon me. [br]It disturbed me a great deal, and I decided to lie in the bed until he'd leave. Eventually, after what felt like hours, he blinked, turned around, and slowly walked out the door, his footsteps never leaving a sound.[br][voice diary_wonder_2.ogg][br]Despite everything being seemingly isolated, the bed was cleaned and comfortable. It gave me the feeling that maybe I should just... resign, leave the world alone; die in here so that serenity can be preserved.  </Entry>
+<Entry Name="Diary_Diary_Wonder_Name2">Dedrick's Diary - Wonder (2/3)</Entry>
+<Entry Name="Diary_Diary_Wonder_Text2">[voice diary_wonder_3.ogg][br]I left the room, crossing my fingers that I had seen the last of the man I observed earlier. Whoever has brought me here doesn't seem to care what I do; he just threw me in here.[br] I really want to get out of here and get back home into my daily life of working and taking care of my family. My two kids, a girl and a boy, and my wife, must be really worried. If only this nightmare would end...</Entry>
+<Entry Name="Diary_Diary_Wonder_Name3">Dedrick's Diary - Wonder (3/3)</Entry>
+<Entry Name="Diary_Diary_Wonder_Text3">[voice diary_wonder_4.ogg][br]I can't get that pile of bodies out of my mind. In that bloody, disgusting mess, the corpses seemed stripped of their individuality. Whoever they used to be didn't matter, they no longer existed. They were now just another part of the pile. The funny thing is, I might just end up like that... [br][voice diary_wonder_5][br] Have I just encountered the supernatural? As I placed the maimed leg I had found among the decomposing corpses on the suspicious pedestal, the door crumbled before me! I've been an adamant atheist my entire life, but what I've just experienced has caused me to question everything I thought I knew about the world. Are the priests right when they speak of the afterlife? Can such things as magic, which have been written about for millennia, really exist? [br][voice diary_wonder_6][br] If I go upstairs, I'm not sure I'll make it out alive. I've been hearing strange noises coming from there, but I've got nowhere else to go. I have so many questions, but so few answers. Maybe there could even be something of use up there? Dammit, I don't know what to do... and it doesn't help that my head is pounding and my hands are shaking. </Entry>
+
+<Entry Name="Note_note_william_Name">Quick Changes</Entry>
+<Entry Name="Note_note_william_Text">The facility has provided Medical Miracles with a lot in the past years. Two major issues have appeared though. The first problem is caused by leaking oil pipes, not the sturdy ones going through our halls and chambers, but the frail ones going through the ground above our halls. Occasionally parts of the facility have burned down due to it, which in turn reduces the oxygen level. I suggest ordering the workers to dig a hole upwards from one of the unused rooms, draining the rest of the oil.[br][br] The other problem is our staff; some of them show slight notions of empathy and guilt. As the one responsible for this facility, it's an insulting issue we must handle quickly.[br] With bottomless funds and a reputation spreading faster than ever, we cannot let anything stop us from our goals, especially since society might finally be realizing the importance of our work.</Entry>
+<Entry Name="Note_sacrifice_Name">Blasphemy!</Entry>
+<Entry Name="Note_sacrifice_Text">What am I doing here? What are these disgusting things? What have I done to deserve this? The degrading, dehumanizing experiments I've gone through... They've done... something to me. My body feels weak and disconnected. [br][br]I've seen how they exit the chambers. And for some reason, the surveillance has been very lacking lately. So now all that's standing in my way, is the fact that I have to... maim myself in order to provide a limb for my escape. But... I am a doctor... if I manage to treat the resulting wound, there's a chance I'll make it! [br]I cannot let the ones responsible for this get away!</Entry>
+<Entry Name="Note_SteamNote_Name">Steam Settings</Entry>
+<Entry Name="Note_SteamNote_Text">Hello, Dedrick. Welcome to your new home![br]I wanted to inform you about the steam issue. Due to a lack of it, we can't have it directed towards both the southern and northern sections. In the control room, you can switch to the section that requires it with the crank up the ladder. Though, I bet you've already figured that out with your extensive knowledge![br][br]If there is anything you need, or anywhere you wish to go, I'd prefer that you speak to me through The Crossroad first. However, if it's an emergency, I suppose you can use the elevator yourself.</Entry>
+<Entry Name="Note_LeverAttach_Name">The Exit</Entry>
+<Entry Name="Note_LeverAttach_Text">Due to a recent increase in escape attempts, the lever part required to open the portcullis to the main halls is to be kept locked up and only brought out when utmost necessary. We apologize for the inconvenience.</Entry>
+</CATEGORY>
+
+<CATEGORY Name="Inventory">
+<Entry Name="ItemName_key1"> An Old Key </Entry>
+<Entry Name="ItemDesc_key1"> An old rusty key leading to a door. </Entry>
+<Entry Name="ItemName_key_machinery"> Fuel and Machine Room Key </Entry>
+<Entry Name="ItemDesc_key_machinery"> Tag reads "Fuel and Machine Room". </Entry>
+<Entry Name="ItemName_metal_rod"> a Metal Rod </Entry>
+<Entry Name="ItemDesc_metal_rod"> A sturdy metal rod useful in many regards. </Entry>
+</CATEGORY>
+<CATEGORY Name="Levels"> 
+<Entry Name="level_upstairs"> Main Halls </Entry>
+<Entry Name="isolated_facility"> Extraction Chamber </Entry>
+<Entry Name="isolated_facility_locked"> It isn't much better down there... </Entry>
+<Entry Name="The_Machinery"> The Machinery </Entry>
+<Entry Name="MainHalls">The Main Halls</Entry>
+</CATEGORY>
+<CATEGORY Name="Map_3">
+<Entry Name="EnoughCoal">The burner is now full of coal.</Entry>
+<Entry Name="TooMuchCoal">No need to add more coal.</Entry>
+<Entry Name="TooLittleCoal">There is nothing in the burner for it to ignite.</Entry>
+<Entry Name="TooLittleCoal02">The burner needs more coal.</Entry> 
+<Entry Name="NoFuel">The machinery won't work without fuel from the burner.</Entry> 
+<Entry Name="WorkersTurnWheel">Someone stopped the machinery.</Entry> 
+<Entry Name="DoorNotClosed">Close the door first before locking it.</Entry> 
+<Entry Name="GateStuck">The safety gate appears to be stuck.</Entry>
+<Entry Name="NeedMoreBoxes">I need to get higher up to spin the crank.</Entry>
+<Entry Name="NoWaySpin">There is no way I can spin the crank while down here.</Entry>
+<Entry Name="BoxNecessityAchieved">At this height I will have no problem spinning the crank.</Entry> 
+<Entry Name="BridgeUnableToMove">The elevator shaft seems unable to move that way.</Entry> 
+<Entry Name="NeedSteam">The elevator shaft requires steam-power to operate.</Entry> 
+<Entry Name="Hinting1">Those "things" keep sneaking in...</Entry> 
+<Entry Name="Hinting2">There's got to be a way of stopping them.</Entry> 
+<Entry Name="MachineriesFirst">There's no point, it requires steam from the fuel and machinery room first...</Entry> 
+<Entry Name="HatchHeavy">It is way too heavy to budge by my own hands.</Entry> 
+
+<Entry Name="InsanityTalk01">Why am I doing this...?</Entry> 
+<Entry Name="InsanityTalk02">I knew they were after me.</Entry> 
+<Entry Name="Man_Get_Out">We've got to get out of here.</Entry> 
+<Entry Name="ImSorry">We've got to get out of here.</Entry> 
+<Entry Name="StayInside">We've got to get out of here.</Entry> 
+<Entry Name="...But">But...</Entry> 
+<Entry Name="William_Lock">Oh and, Dedrick. Always lock after yourself.</Entry> 
+</CATEGORY>
+<CATEGORY Name="Misc"> 
+<Entry Name="HarderMaterial"> I must use something more compact. </Entry>
+<Entry Name="ItWontBudge_1"> It won't budge. </Entry>
+<Entry Name="ItWontBudge_2"> The door cannot be manually opened. </Entry>
+<Entry Name="PipeWontBudge_1"> There is no need to move the pipe any further. </Entry>
+<Entry Name="LeverWontBudge_1"> The levers gears need to be greased.  </Entry>
+<Entry Name="ItIsLocked_1"> It is locked. </Entry>
+<Entry Name="ItIsBarricaded"> It seems to be barricaded. </Entry>
+<Entry Name="level_locked"> It is locked from the inside. </Entry>
+<Entry Name="level_stuck"> The door cannot be manually opened. </Entry>
+<Entry Name="level_stuck_02"> The machinery needs a little more time. </Entry>
+<Entry Name="NeedIllumination"> I should get myself a steady light-source before continuing. </Entry>
+<Entry Name="ScribbleNote"> Time has rendered the note incomprehensible.  </Entry>
+<Entry Name="MachineryMoreTime"> The door will be accessible shortly... </Entry>
+<Entry Name="MachineryEnoughTime"> Now...! </Entry>
+<Entry Name="PadlockOld"> The padlock to the door has completely deteriorated. </Entry>
+<Entry Name="Hide!"> Hide... quickly...! </Entry>
+</CATEGORY>
+<CATEGORY Name="Death">
+<Entry Name="Check_01">Slow legs, short life.  </Entry>
+<Entry Name="Check_02">Hand-to-hand combat can be dangerous.</Entry>
+<Entry Name="Check_03">Close your path! Let no one chase you.</Entry>
+<Entry Name="Check_04">Be ready for anything...</Entry>
+<Entry Name="Check_05">Hide when you can...</Entry>
+<Entry Name="Check_06">Always be cautious...</Entry>
+<Entry Name="Check_Fall">Hmm...</Entry>
+</CATEGORY>
+<CATEGORY Name="Emotion">
+<Entry Name="emotion_1">I was lured here ages ago. I have gained nothing. And still they won't let me leave. Certainly I know that hundreds - no, thousands are saved again and again because of our hard work. But... it just isn't fair... [br][br] I want to get out of here, but so far everyone who has tried to escape has died a horrible death. </Entry>
+</CATEGORY>
+<CATEGORY Name="Ramble">
+<Entry Name="DedrickWakeup_01">No... not a chance I'll let myself fall asleep...</Entry>
+</CATEGORY>
+<CATEGORY Name="Ending">
+<Entry Name="MainCredits">-   CREDITS   -[br][br]Map Production: TheForgot3n1.[br][br][br]Sounds: FreeSounds.org, TheForgot3n1, Ma bratha.[br][br][br]Custom Music: SgtYayap, MrIcabod123.[br][br][br]-   Voice Acting   -[br]jezdamayel as the poor woman.[br]xPICKLEMONSTER as William.[br]Obsidiaguy as Dedrick.[br][br][br]Testing: Ma bratha, TheForgot3n1.[br][br][br]Special Thanks: Frictional Games for the game itself god damn it![br][br][br][br][br]----------) Thanks for playing this shorter version! (----------[br][br]Please post your feedback; both negative and positive![br][br][br]To Be Continued.</Entry>
+</CATEGORY>
+<CATEGORY Name="Flashbacks">
+<Entry Name="female_dragged_01"> Wait. Who are you? That party... did I pass out? </Entry>
+<Entry Name="female_dragged_02"> I need to go see my family. Let me go. </Entry>
+<Entry Name="female_dragged_03"> Wait, wait a second. Open the door, open it right now; let me out! </Entry>
+<Entry Name="job_interview_01"> This is your new home, Dedrick, the machinery. I'm positive your work will be much appreciated here. </Entry>
+<Entry Name="job_interview_02"> I suppose... I'm sorry, but there is something stuck on my mind. </Entry> 
+<Entry Name="job_interview_03"> And what's that? I can assure you that everything here is safe; the workers are very shy, but they do their work. </Entry>
+<Entry Name="job_interview_04"> It's not that. It's just that, as a possible future staff member, I need to know why I could hear cries and screams back there! </Entry>
+<Entry Name="job_interview_05"> Oh that?  There is no need to worry! Those are merely prisoners we have volunteered to house in our facility. </Entry>
+<Entry Name="job_interview_06"> They have nothing to do with us. </Entry>
+<Entry Name="job_interview_07"> But how is one supposed to work when that is going on?! </Entry>
+<Entry Name="job_interview_08"> You will not hear nor see nor talk to them. You will be working here. Not anywhere else.  </Entry>
+<Entry Name="job_interview_09"> Is that clear? </Entry>
+<Entry Name="female_escape_01"> My tunnel, it's done! </Entry>
+<Entry Name="female_escape_02"> I'll escape this shit-hole, and finally get to meet my family, my friends!  </Entry>
+<Entry Name="female_escape_03"> We'll laugh and chat together once more! </Entry>
+<Entry Name="female_escape_04"> Though... the welders are shaking... and I can hear rumbling... </Entry>
+<Entry Name="female_escape_05"> No, it'll work, it MUST work! </Entry>
+<Entry Name="female_escape_06"> My family is waiting for me! </Entry>
+<Entry Name="job_workingplace_01"> Alright! Here it is.</Entry>
+<Entry Name="job_workingplace_02"> Hah, so I'm supposed to monitor the machinery from here? </Entry>
+<Entry Name="job_workingplace_03"> Uh, yeah. I'll have the workers create a room for you! Here is the key you'll need. </Entry>
+<Entry Name="job_workingplace_04"> What? You must be joking, right? This facility can barely even be called a building!  </Entry>
+<Entry Name="job_workingplace_05"> I'll repeat myself. It's safe; don't worry! Those workers are an incredible creation of ours. </Entry>
+
+</CATEGORY>
+<CATEGORY Name="Signs">
+<Entry Name="Sign_TestChamber_01">Extraction Chamber I </Entry>
+<Entry Name="Sign_TestChamber_02">Extraction Chamber II </Entry>
+<Entry Name="TheMachinery">The Machinery </Entry>
+<Entry Name="ControlRoom">The Control Room Halls </Entry>
+<Entry Name="FoodStorage">The Food Storage </Entry>
+<Entry Name="Machinery">Opens the safety gate and starts the steam flow. </Entry>
+
+
+</CATEGORY>
+</LANGUAGE>
+
+
+
+So, Dedrick, are you convinced yet? (hehe)
+William: This is your new home, Dedrick, the machinery. I'm positive your work will be much appreciated here.
+
+Dedrick: I suppose... I'm sorry, but there is something stuck on my mind.
+
+William: And what's that? I can assure you that everything here is safe; the workers are very shy, but they do their work.
+
+Dedrick: It's not that. It's just that, as a possible future staff member, I need to know why people were crying and screaming back there!
+
+William: Oh that? Haha. There is no need to worry! Those are merely prisoners we have voluntered to house in our facility.
+
+William: They have nothing to do with us.
+
+Dedrick: But how is one supposed to work when that's going o--
+
+William: You will not hear nor see nor talk to them. You will be working here. Not anywhere else. 
+
+William: Is that clear?
+
+Jane: (*pants*, really exhausted from digging a tunnel)
+(there's no need to be exhaused while saying the lines though, since it might be hard/sound weird)
+My tunnel, it's done! 
+
+Jane: I'll escape this shit-hole, and finally get to meet my family, my friends! 
+
+Jane: We'll laugh and chat together once more!
+
+Jane: Though... the welders are shaking... and I can hear rumbling... 
+
+Jane: No, it'll work, it MUST work!
+
+Jane: My family is waiting for me!
+
+William: Ah, here at last. The smell of this place is wonderful.
+
+Dedrick: Hah, I'm supposed to monitor the machinery from here?
+
+William: Uh, yea. I will tell the workers to create a room for you. Here's the key you'l--
+
+Dedrick: W-what? Am I supposed to work here?! In this utter mess of a facility?
+
+William: I'm telling you again. It's safe; don't worry! Those workers are an incredible creation of ours.
+
+Dedrick: I...
+
+
+*Hyperventilation, briefly, due to the stress of having been going in a circle* LINE: (some sort of grunt due to exhaustion)... what is going on. All I want is to get out of here, but here I am, back in the same place *haha*. *pause* Fuck this all, I didn't ask for this. At least the machineries are running now. I have to survive and put an end to this. I do get the feeling many have had the exact same conviction... and failed... just like I will.
+*Starts walking* God damn it. That thing... it is following me. What can I do? I gotta think. Hiding doesn't work... killing it, well, there's no point thinking about how impossible it is to kill something I can't even see... best would be to, perhaps, get it to somehow calm down... maybe... No... I need help, I've got to get to that "William" guy, he's my only hope.
+
+
+CREDITING: 
+
+Custom Music: SgtYayap, MrIcabod123.
+
+Voice Acting: jezdamayel, xPICKLEMONSTER, Obsidiaguy.
+
+Other Sounds: FreeSounds.org, TheForgot3n1, ma bratha.
+
+Beta Testing: Ma bratha, TheForgot3n1.
+
+-*CREDITS:-[br][br]Map Production: TheForgot3n1.[br][br][br] Custom Music: SgtYayap, MrIcabod123.[br][br][br]Voice Acting: jezdamayel, xPICKLEMONSTER, Obsidiaguy.[br][br][br]Other Sounds: FreeSounds.org, TheForgot3n1, Ma bratha.[br][br][br]Testing: Ma bratha, TheForgot3n1.[br][br][br]Special Thanks: Frictional Games for game itself god damn it![br][br][br][br][br]==========> Thanks for playing! <========== [br]

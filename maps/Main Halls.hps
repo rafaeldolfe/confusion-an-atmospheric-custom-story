@@ -1,0 +1,716 @@
+////////
+//Misc//
+void FlashbackEffects(string &in asParent, string &in asChild, int alState) 
+{
+StartEffectFlash(0.1, 0.05,0.15);
+AddTimer("flashback_done",1.0f,"Flashback_Done");
+PlayGuiSound("scare_wall_stomp", 0.3f);
+SetPlayerMoveSpeedMul(0.10f);
+SetPlayerCrouching(true);
+SetPlayerCrouchDisabled(true);
+SetPlayerJumpDisabled(true);
+}
+void Flashback_Done(string &in asTimer)
+{
+AddLocalVarInt("sEvent", 1);
+switch (GetLocalVarInt("sEvent"))
+    {
+	case 1:
+    SetPlayerMoveSpeedMul(0.20f);
+	break;
+	case 2:
+    SetPlayerMoveSpeedMul(0.30f);
+	break;
+	case 3:
+    SetPlayerMoveSpeedMul(0.40f);
+	break;
+	case 4:
+    SetPlayerMoveSpeedMul(0.50f);
+	break;
+	case 5:
+    SetPlayerMoveSpeedMul(0.70f);
+	break;
+	case 6:
+    SetPlayerMoveSpeedMul(0.85f);
+	break;
+	case 7:
+    SetPlayerMoveSpeedMul(1.0f);
+	SetPlayerCrouchDisabled(false);
+	SetPlayerJumpDisabled(false);
+	break;
+    }
+	if(GetLocalVarInt("sEvent") <= 8)
+AddTimer("Repeat", 0.7, "Flashback_Done");
+}
+//----------------------
+void ItWontBudge(string &in asEntity)
+{
+	if(asEntity == "prison_locked_01")
+	SetMessage("Misc", "ItIsLocked_1", 0);
+	
+	if((asEntity == "level_engine_door_01") && (GetLocalVarInt("LeverGreased")==1))
+ 	PlaySoundAtEntity("LevelDoor", "13_machine_fail.snt", asEntity, 0.0, false);	
+	
+	else
+	SetMessage("Misc", "ItWontBudge_1", 0);
+}
+//----------------------------
+void CheckPoint(string &in asParent, string &in asChild, int alState) 
+{
+if(asChild == "CheckPoint_1")
+    {
+    CheckPoint("Check1","PlayerStartArea_2", "CheckReset", "Death", "Check_0"+RandInt(1,2));
+	SetEntityActive("Activate_Grunt",true);
+    }
+if(asChild == "CheckPoint_2")
+CheckPoint("Check2","PlayerStartArea_1", "CheckReset", "Death", "Check_0"+RandInt(1,2));
+if(asChild == "CheckPoint_3")
+CheckPoint("Check3","PlayerStartArea_3", "", "Death", "Check_0"+RandInt(1,2));
+}
+//------------------------------
+void TimerManCry(string &in asTimer)
+ {
+ 	PlaySoundAtEntity("ManCry", "15_man0"+RandInt(1,2)+"_whimp", "humans_"+RandInt(1,5), 0.0, false);
+	PlaySoundAtEntity("ManCry", "15_man0"+RandInt(1,2)+"_whimp", "humans_"+RandInt(1,2), 0.0, false);
+	
+	AddTimer("TimerManCry", RandInt(7.5, 40), "TimerManCry");
+ }
+ void TimerInsanityWhimp(string &in asTimer)
+ {
+ if(GetPlayerSanity() > 20){AddTimer("TimerInsanityWhimp", RandInt(30.0, 70.0), "TimerInsanityWhimp");
+ return;}
+ 	PlaySoundAtEntity("ManCry", "insanity_whimp.snt", "Player", 0.1, false);
+	PlaySoundAtEntity("ManCry", "insanity_whimp.snt", "Player", 0.1, false);
+	
+	AddTimer("TimerInsanityWhimp", RandInt(30.0, 70.0), "TimerInsanityWhimp");
+ }
+ 
+ void TimerBeginGirlCry(string &in asTimer)
+{
+	PlaySoundAtEntity("GirlCry", "15_girl_cry", "humans_"+RandInt(1,3), 0.0f, false);
+	
+	AddTimer("BeginGirlCry", RandInt(10, 30), "TimerBeginGirlCry");
+}
+///////////
+//Puzzles//
+
+//-------------
+void FillGlassOil(string &in asItem, string &in asEntity)
+{
+if(GetLocalVarInt("oil_spill") == 2)
+    {
+	RemoveItem(asItem);
+	AddTimer("StartCrouch", 0.8f, "TimerCrouch");	
+	AddTimer("StopCrouch", 1.4f, "TimerCrouch");	
+	AddTimer("AddContainer", 1.1f, "TimerAddContainer");	
+    StartPlayerLookAt("area_oil_splash", 3.0f,3.0f, "");
+    AddTimer("filloil",1.0f,"StopLookAtTimer");
+    }
+}
+void Glass_Container_Pickup(string &in asEntity)
+{
+	DestroyParticleSystem("fill");
+	CreateParticleSystemAtEntity("oilsplah", "ps_oil_splash.ps", "area_oil_splash", true);
+}
+void TimerCrouch(string &in asTimer)
+{
+	if(asTimer == "StartCrouch")
+	{
+		SetPlayerCrouching(true);
+		PlaySoundAtEntity("crouch", "player_crouch", "Player", 0.0f, false);
+		PlaySoundAtEntity("slurp2", "16_water_stream", "glass_container_oil", 0.3f, false);
+		return;
+	}
+	
+	SetPlayerCrouching(false);
+	PlaySoundAtEntity("stand", "player_stand", "Player", 0.0f, false);
+}
+void TimerAddContainer(string &in asTimer)
+{
+	DestroyParticleSystem("pipe_break_particle_splash");
+	SetEntityActive("glass_container_oil",true);
+	
+	CreateParticleSystemAtEntity("fill", "ps_oil_jar", "glass_container_oil", true);
+	
+	PlaySoundAtEntity("slurp", "16_fill_oil", "glass_container_oil", 0.0f, false);
+}
+
+//-----------------
+
+void UseOilOnLever(string &in asItem, string &in asEntity)
+{
+	RemoveItem(asItem);
+	GiveItemFromFile("glass_container", "glass_container.ent");
+	
+	SetEntityPlayerInteractCallback("lever_simple01_1", "", false);
+	SetLeverStuckState("lever_simple01_1", 0, true);
+	
+	AddLocalVarInt("LeverGreased", 1);
+
+	CreateParticleSystemAtEntity("oilgrease", "ps_oil_grease.ps", asEntity, false);
+	PlaySoundAtEntity("greas", "16_grease_lever", asEntity, 0.0f, false);	
+	
+	CompleteQuest("MustBeGreased", "MustBeGreased");
+}
+
+//------------------
+void PipeBreak(string &in asParent, string &in asChild, int alState) 
+{
+if((asChild == "area_pipe_break_01") && (GetLocalVarInt("pipe_ready") == 1))
+    {
+    SetEntityActive("pipe_invis_box_02", true);
+    SetEntityActive("pipe_break_01", false);
+    SetEntityActive("pipe_break_02", true);
+    CreateParticleSystemAtEntity("pipe_break_particle","ps_break_wood_small", "area_particle_01", false);
+	SetEntityActive("area_pipe_break_01", false);
+	AddTimer("pipe_ready_01",1.5f,"PipeReady");
+    }
+if((asChild == "area_pipe_break_02") && (GetLocalVarInt("pipe_ready") == 2))
+    {
+	SetEntityActive("pipe_invis_box_02", false);
+    SetEntityActive("pipe_invis_box_03", true);
+	SetEntityActive("pipe_break_02", false);
+    SetEntityActive("pipe_break_03", true);
+	AddTimer("drip_and_splash_01",2.0f,"drip_and_splash");
+	AddTimer("drip_and_splash_02",5.0f,"drip_and_splash");
+	CreateParticleSystemAtEntity("pipe_break_particle","ps_break_wood_small", "area_particle_02", false);
+	SetEntityActive("area_pipe_break_02", false);
+	AddTimer("pipe_ready_02",1.5f,"PipeReady");
+	AddLocalVarInt("oil_spill",1);
+	}
+if((asChild == "area_pipe_break_03") && (GetLocalVarInt("pipe_ready") == 3))
+    
+	SetMessage("Misc", "PipeWontBudge_1", 0);
+	
+    
+}
+void PipeBreakSound(string &in asParent, string &in asChild, int alState) 
+{
+if(StringContains("asParent", "pipe_break_") == false)
+    PlaySoundAtEntity("collide","impact_metal_high.snt","metal_sound", 0, false);
+if(StringContains("asParent", "pipe_break_") == true)
+    SetMessage("Misc", "HarderMaterial", 0);
+}
+void drip_and_splash(string &in asTimer)
+{
+if(asTimer == "drip_and_splash_01"){
+    CreateParticleSystemAtEntity("pipe_break_particle","ps_oil_stream_from_pipe_CS.ps", "area_oil_stream", false);
+	DestroyParticleSystem("Drip2");
+	DestroyParticleSystem("Drip1");}
+if(asTimer == "drip_and_splash_02")
+    {
+	SetEntityActive("area_oil_splash",true);
+	CreateParticleSystemAtEntity("pipe_break_particle_splash","ps_oil_splash.ps", "area_oil_splash", false);
+    PlaySoundAtEntity("oil_drip", "16_oil_drip.snt", "block_box_1", 0,false);
+	}
+}
+void PipeReady(string &in asTimer)
+{
+if(asTimer == "pipe_ready_01")
+	AddLocalVarInt("pipe_ready",1);
+if(asTimer == "pipe_ready_02")
+	AddLocalVarInt("pipe_ready",1);
+}
+//-------------------------------
+//BEGIN ENGINE_LEVEL_DOOR START!!
+void LeverStuck(string &in asEntity)
+{
+if(GetLocalVarInt("LeverGreased")== 1)
+    {
+    PlaySoundAtEntity("stuck", "16_lever_stuck", asEntity, 0.0f, false);
+    SetMessage("Misc", "LeverWontBudge_1", 0);
+    }
+if(GetLocalVarInt("MementoGreased") == 0){
+AddQuest("MustBeGreased", "MustBeGreased");
+SetLocalVarInt("MementoGreased", 1);}
+}
+
+void LeverStateChange(string &in asEntity, int alState)
+{
+//PlaySoundAtEntity("lever_sound", "16_lever_max_min.snt", "lever_simple01_1", 0, false);
+if(GetLocalVarInt("Engine_Door_Opened") == 2) return;
+if(alState == 0) return;
+StartScreenShake(0.009f, 8.5f, 0.0f, 0.3f);
+AddTimer("Unlock_Engine_Door",11.0f,"Unlock_Engine_Door");
+AddTimer("AdditionalSounds_01",5.0f,"AdditionalSounds");
+AddTimer("AdditionalSounds_02",8.0f,"AdditionalSounds");
+AddTimer("AdditionalSounds_02_extra",8.5f,"AdditionalSounds");
+AddTimer("AdditionalSounds_03",10.5f,"AdditionalSounds");
+AddTimer("AdditionalSounds_04",15.0f,"AdditionalSounds");
+PlaySoundAtEntity("Engine_door", "14_elevator_activate.snt", "block_box_sound_02", 0, false);
+PlayGuiSound("17_start_machine", 1.8f);
+AddLocalVarInt("Engine_Door_Opened",1);
+SetLevelDoorLockedText("level_engine_door_01", "Misc", "level_stuck_02");
+SetLeverStuckState("lever_simple01_1", alState, true);
+SetMessage("Misc", "MachineryMoreTime", 0);
+}
+void AdditionalSounds(string &in asTimer)
+{
+if(asTimer == "AdditionalSounds_01")
+    {
+    PlayGuiSound("13_steam.ogg", 1.8f);
+    PlaySoundAtEntity("Engine_door_machinerun", "13_machine_run.snt", "block_box_sound_02", 0, false);
+	SetEntityActive("brute2_"+GetLocalVarInt("brute_machinery"),true);
+	PlayGuiSound("enabled01.ogg", 14.8f);
+	PlayGuiSound("react_scare", 0.7f);
+	PlayGuiSound("react_breath", 0.7f);
+    AddTimer("sanity1", 1.0f, "SanityDamage");
+	AddEnemyPatrolNode("brute2_"+GetLocalVarInt("brute_machinery"), "PathNodeArea_80", 0.01f, "");
+    AddEnemyPatrolNode("brute2_"+GetLocalVarInt("brute_machinery"), "PathNodeArea_81", 0.01f, "");
+    AddEnemyPatrolNode("brute2_"+GetLocalVarInt("brute_machinery"), "PathNodeArea_84", 0.01f, "");
+    AddEnemyPatrolNode("brute2_"+GetLocalVarInt("brute_machinery"), "PathNodeArea_71", 0.01f, "");
+	CheckPoint("Check4","PlayerStartArea_4", "CheckResetMachinery", "Death", "Check_03");
+	    SetRadialBlurStartDist(0.2f);
+	    FadeRadialBlurTo(0.24, 0.005f);
+		FadeLightTo("BoxLight_2", 0.008f, 0.0f, 0.01f, -1, -1, 4.0f);
+    }
+if(asTimer == "AdditionalSounds_02")
+    {
+	PlayGuiSound("17_steam.ogg", 1.8f);
+    PlaySoundAtEntity("Engine_door", "17_piston_done.snt", "block_box_sound_03", 0, false);
+	ShowEnemyPlayerPosition("brute2_"+GetLocalVarInt("brute_machinery"));
+	AddTimer("replay",2.0f,"Replay");
+	PlayGuiSound("notice_long02.ogg", 14.8f);
+	PlayGuiSound("notice_long02.ogg", 14.8f);
+	if(asTimer == "AdditionalSounds_02_extra")
+	PlayGuiSound("scare_thump.snt", 1.8f);
+    PlayGuiSound("scare_wall_stomp.snt", 1.8f);
+	    FadeRadialBlurTo(0.30, 0.005f);
+		FadeLightTo("BoxLight_2", 0.012f, 0.0f, 0.01f, -1, -1, 4.0f);
+	}
+if(asTimer == "AdditionalSounds_03")
+    {
+	StartScreenShake(0.025f, 3.0f, 0.0f, 0.3f);
+    PlaySoundAtEntity("Engine_door_crank_move", "17_crank_move.snt", "block_box_sound_02", 0, false);
+    PlaySoundAtEntity("Engine_door_crank_move", "17_pipe_attach.snt", "block_box_sound_02", 0, false);
+	ShowEnemyPlayerPosition("brute2_"+GetLocalVarInt("brute_machinery"));
+	    FadeRadialBlurTo(0.37, 0.005f);
+    }
+if(asTimer == "AdditionalSounds_04")
+StopSound("Engine_door_machinerun", 2.0f);
+}
+void Unlock_Engine_Door(string &in asTimer)
+{
+ShowEnemyPlayerPosition("brute2_"+GetLocalVarInt("brute_machinery"));
+StopSound("Engine_door_crank_move", 2.0f);
+PlaySoundAtEntity("Engine_door", "17_attach_crank.snt", "level_engine_door_01", 0, false);
+PlayGuiSound("13_steam.ogg", 1.8f);
+PlaySoundAtEntity("Engine_door", "13_ignite.snt", "level_engine_door_01", 0, false);
+SetLevelDoorLocked("level_engine_door_01", false);
+FadeReset("",3.0f);
+SetMessage("Misc", "MachineryEnoughTime", 0);
+}
+//////////////
+//Encounters//
+void GruntNotice1(string &in asParent, string &in asChild, int alState) 
+{
+SetEntityActive("servant_grunt_1",true);
+AddTimer("breath", 1.0f, "DifferentScares");
+AddTimer("scare", 1.0f, "DifferentScares");
+AddTimer("sanity1", 1.0f, "SanityDamage");
+SetEntityActive("Activate_Grunt",false);
+}
+void GruntNotice2(string &in asParent, string &in asChild, int alState) 
+{
+SetEntityActive("servant_grunt_2",true);
+AddTimer("breath", 1.0f, "DifferentScares");
+AddTimer("scare", 1.0f, "DifferentScares");
+AddTimer("sanity1", 1.0f, "SanityDamage");
+}
+void brute_screams(string &in asParent, string &in asChild, int alState) 
+{
+if ((GetLocalVarInt("brute") == 1) && (asChild == "brute_trigger_01"))
+    {
+    PlaySoundAtEntity("Player", "amb_idle_scratch_CS.snt", "brute_sound_01", 0, false);
+    PlaySoundAtEntity("Player", "react_scare.snt", "Player", 0, false);
+    PlaySoundAtEntity("Player", "react_breath.snt", "Player", 0, false);
+    AddLocalVarInt("brute", 1);
+    }
+if((asChild == "brute_trigger_02") && (GetLocalVarInt("brute") == 2))
+    {
+    PlaySoundAtEntity("Player", "amb_idle_whimp_CS.snt", "brute_sound_02", 0, false);
+    PlaySoundAtEntity("Player", "react_scare.snt", "Player", 0, false);
+    PlaySoundAtEntity("Player", "react_breath.snt", "Player", 0, false);
+    AddLocalVarInt("brute",1);
+    }
+if((asChild == "brute_trigger_03") && (GetLocalVarInt("brute") == 3))
+    {
+    PlaySoundAtEntity("Player", "amb_idle_CS.snt", "brute_sound_03", 0, false);
+    PlaySoundAtEntity("Player", "react_scare.snt", "Player", 0, false);
+    PlaySoundAtEntity("Player", "react_breath.snt", "Player", 0, false);
+    AddLocalVarInt("brute",1);
+    }
+}
+void BruteAppear(string &in asParent, string &in asChild, int alState) 
+{
+if  (GetLocalVarInt("brute") == 4)
+    {
+    SetEntityActive("servant_brute_"+GetLocalVarInt("brute_int"),true);
+    PlaySoundAtEntity("Player", "enabled.snt", "Player", 0, false);
+	AddEnemyPatrolNode("servant_brute_"+GetLocalVarInt("brute_int"), "PathNodeArea_42", 0, "");
+    AddEnemyPatrolNode("servant_brute_"+GetLocalVarInt("brute_int"), "PathNodeArea_43", 0, "");
+    AddEnemyPatrolNode("servant_brute_"+GetLocalVarInt("brute_int"), "PathNodeArea_44", 0, "");
+    AddEnemyPatrolNode("servant_brute_"+GetLocalVarInt("brute_int"), "PathNodeArea_43", 0, "");
+    AddEnemyPatrolNode("servant_brute_"+GetLocalVarInt("brute_int"), "PathNodeArea_42", 0, "");
+    AddEnemyPatrolNode("servant_brute_"+GetLocalVarInt("brute_int"), "PathNodeArea_45", 0, "");
+    if(asParent == "Player")
+    {
+    ShowEnemyPlayerPosition("servant_brute_"+GetLocalVarInt("brute_int"));
+	AddTimer("replay2",2.0f,"Replay");
+    GiveSanityDamage(40,true);
+    }
+    else 
+    GiveSanityDamage(10,true);
+	
+	AddLocalVarInt("brute",1);
+    AddLocalVarInt("brute_int",1);
+    }
+}
+void CheckReset(string &in asName, int alCount) 
+{
+if (GetLocalVarInt("brute") == 5)
+SetLocalVarInt("brute",1);
+}
+void CheckResetMachinery(string &in asName, int alCount) 
+{
+SetLocalVarInt("Engine_Door_Opened",1);
+SetLevelDoorLockedText("level_engine_door_01", "Misc", "level_stuck");
+SetLeverStuckState("lever_simple01_1", 0, true);
+AddLocalVarInt("brute_machinery",1);
+SetEntityActive("prison_loc_"+GetLocalVarInt("brute_machinery"),true);
+SetLevelDoorLocked("level_engine_door_01", true);
+}
+//////////
+//Scares//
+
+//-------------------
+//BEGIN BRUTE KNOCK!!
+void CollideOutOf(string &in asParent, string &in asChild, int alState) 
+{
+SetLocalVarInt("PlayerStandStill",0);
+SetLocalVarInt("AreaLeft",1);
+}
+void CollideBruteKnock(string &in asParent, string &in asChild, int alState) 
+{
+AddTimer("",3.0f,"TimerCheckBruteKnock");
+SetLocalVarInt("PlayerStandStill",1);
+SetLocalVarInt("AreaLeft",0);
+}
+void TimerCheckBruteKnock(string &in asTimer)
+{
+if(GetLocalVarInt("PlayerStandStill") == 1){
+AddTimer("Second",0.5,"TimerBruteHits");
+AddTimer("",1.5,"TimerBruteHits");
+RemoveEntityCollideCallback("Player", "AreaBruteKnock");}
+}
+void TimerBruteHits(string &in asTimer)
+{
+StartScreenShake(0.01, 0.5f, 0.075f,0.175f);		
+CreateParticleSystemAtEntity("prison_4", "ps_door_damage_wood.ps", "prison_4", false);
+CreateParticleSystemAtEntity("prison_4", "ps_break_wood.ps", "prison_4", false);
+PlaySoundAtEntity("", "brute/attack_launch.snt", "prison_4", 0, false);	
+PlaySoundAtEntity("", "lurker_hit_wood.snt", "prison_4", 0, false);
+if(asTimer == "Second"){
+GiveSanityDamage(10.0f, true);
+    FadeSepiaColorTo(0.75, 0.3f);
+	SetRadialBlurStartDist(0.2f);
+	FadeRadialBlurTo(0.19, 0.005f);}
+if(asTimer !="Second"){
+PlaySoundAtEntity("", "amb_hunt_CS.snt", "prison_4", 0, false);	
+AddTimer("",3.0f,"TimerBruteHitsTwo");}
+}
+void TimerBruteHitsTwo(string &in asTimer)
+{
+if(asTimer == "Delay2"){
+PlaySoundAtEntity("", "amb_idle_whimp_CS.snt", "prison_4", 0, false);
+FadeReset("",0.02f);
+return;}
+if(asTimer == "Delay"){
+CreateParticleSystemAtEntity("prison_4", "ps_door_damage_wood.ps", "prison_4", false);
+CreateParticleSystemAtEntity("prison_4", "ps_break_wood.ps", "prison_4", false);
+PlaySoundAtEntity("", "lurker_hit_wood.snt", "prison_4", 0, false);
+StartScreenShake(0.01, 0.3f, 0.075f,0.175f);	
+AddTimer("Delay2",1.5f,"TimerBruteHitsTwo");
+return;}
+FadeReset("Sepia",0.3f);
+//FadeSepiaColorTo(0.0, 0.3f);
+if(GetLocalVarInt("AreaLeft") == 1) return;
+	SetRadialBlurStartDist(0.2f);
+	FadeRadialBlurTo(0.17, 0.015f);
+CreateParticleSystemAtEntity("prison_4", "ps_door_damage_wood.ps", "prison_4", false);
+CreateParticleSystemAtEntity("prison_4", "ps_break_wood.ps", "prison_4", false);
+PlaySoundAtEntity("", "lurker_hit_wood.snt", "prison_4", 0, false);
+PlaySoundAtEntity("", "amb_hunt_CS.snt", "prison_4", 0, false);	
+StartScreenShake(0.01, 0.3f, 0.075f,0.175f);	
+AddTimer("Delay",0.5f,"TimerBruteHitsTwo");
+}
+//--------------------
+//BEGIN RUMBLE/COUGH!!
+void CoughTriggable()
+{
+SetEntityActive("stone_small01_brown_12",true);
+SetEntityActive("AreaCough",true);
+}
+void CollideCough(string &in asParent, string &in asChild, int alState) 
+{
+PlaySoundAtEntity("", "player_cough.snt", "Player", 0, false);
+AddTimer("shake",2.5,"TimerCoughShake");
+AddTimer("shake2",3.5,"TimerCoughShake");
+AddTimer("shake3",5.0,"TimerCoughShake");
+AddTimer("shake4",7.0,"TimerCoughShake");
+SetLocalVarInt("StoneScare",1);
+}
+void TimerCoughShake(string &in asTimer)
+{
+float RFloat1 = RandFloat(-3.0,1.0);
+float RFloat2 = RandFloat(-1.0,1.0);
+
+if(asTimer == "shake"){
+StartScreenShake(0.015f, 7.0f, 5.0f, 2.0f);
+PlaySoundAtEntity("", "rumble_CS2.snt", "Player", 0, false);
+	SetRadialBlurStartDist(0.2f);
+	FadeRadialBlurTo(0.23, 0.015f);
+	FadeLightTo("BoxLight_2", 0.13f, 0.0f, 0.01f, -1, -1, 4.0f);}
+
+if(asTimer == "shake2"){
+GiveSanityDamage(10.0f,false);
+for (int x = 0; x <= 7; x+=1){
+SetEntityActive("stone_small01_brown_"+x,true);
+AddPropImpulse("stone_small01_brown_"+x, RFloat2, RFloat1, RFloat2, "world");
+FadeRadialBlurTo(0.31, 0.015f);}}
+
+if(asTimer == "shake3"){
+for (int x = 6; x <= 13; x+=1){
+SetEntityActive("stone_small01_brown_"+x,true);
+AddPropImpulse("stone_small01_brown_"+x, RFloat2, RFloat1, RFloat2, "world");}
+PlaySoundAtEntity("", "insanity_monster_roar03.snt", "Player", 0, false);
+for (int x = 0; x <= 7; x+=1)
+FadeLightTo("PointLight_1"+x, 0.00f, 0.0f, 0.00f, -1, -1, 4.0f);}
+if(asTimer == "shake4"){
+FadeReset("",2.02);
+FadeLightTo("BoxLight_2", 0.00f, 0.0f, 0.00f, -1, -1, 4.0f);}
+}
+//--------------------
+//BEGIN MINOR SCARES!!
+void StoneScare(string &in asParent, string &in asChild, int alState) 
+{
+if(GetLocalVarInt("StoneScare") != 1) return;
+AddTimer("Delay1",1,"TimerStoneScare");
+AddTimer("Delay2",2.0,"TimerStoneScare");
+AddLocalVarInt("StoneScare",1);
+}
+void TimerStoneScare(string &in asTimer)
+{
+if(asTimer == "Delay1"){
+SetEntityActive("stone_brown1",true);
+SetEntityActive("stone_brown2",true);}
+else{
+AddTimer("scare",0.5,"DifferentScares");
+AddTimer("breath",0.5,"DifferentScares");
+GiveSanityDamage(5.0f, false);}
+}
+void Wine_Scare(string &in asParent, string &in asChild, int alState) 
+{
+PlayGuiSound("scare_thump.snt", 0.8f);
+PlayGuiSound("scare_wall_stomp.snt", 0.8f);
+AddPropImpulse("wine1", 0.0f, 0.0f, -5.0f, "world");
+AddPropImpulse("wine2", 1.0f, 0.0f, -4.0f, "world");
+AddPropImpulse("wine3", 0.5f, 0.0f, -2.0f, "world");
+AddPropImpulse("wine4", -0.5f, 0.5f, -7.5f, "world");
+AddTimer("scare",0.25,"DifferentScares");
+AddTimer("breath",0.25,"DifferentScares");
+AddTimer("sanity4",0.25,"SanityDamage");
+SetEntityActive("area_grunt_notice",true);
+//SetLocalVarInt("Music",1);
+//PlayMusic("18_amb.ogg", true, 1.0f, 3.5f, 0, true);
+}
+//------------------------------
+void SteamScare(string &in asParent, string &in asChild, int alState) 
+{
+if(GetLocalVarInt("SteamScare") > 5)
+SetLocalVarInt("SteamScare",0);
+if(GetLocalVarInt("SteamScare") != 0)
+{AddLocalVarInt("SteamScare",RandInt(1,3));
+return;}
+CreateParticleSystemAtEntity("steam_01", "ps_steam.ps", "Area_Steam", true);
+CreateParticleSystemAtEntity("steam_Water", "ps_water_dump_splash_fall_CS.ps", "Area_Steam", true);
+PlaySoundAtEntity("steam_scare_sound", "18_burn_steam.snt", "Area_Steam", 0, false);
+AddTimer("Steam_Remove",4.5f,"CombinedStuff");
+AddTimer("Water_Remove",3.5f,"CombinedStuff");
+AddLocalVarInt("SteamScare",RandInt(1,3));
+
+
+}
+//--------------------------------
+void ScareSound(string &in asParent, string &in asChild, int alState) 
+{
+AddLocalVarInt("puzzle_scare",1);
+if(GetLocalVarInt("puzzle_scare") == 8)
+    {
+    PlaySoundAtEntity("scare_human_torture", "male_scream.snt", "humans_2", 0, false);
+    AddTimer("scare",0.5,"DifferentScares");
+    AddTimer("breath",0.5,"DifferentScares");
+    }
+}
+///////////////////////////
+//Used by different voids//
+void FadeReset(string asTrigger,float FFloat1)
+{
+	FadeRadialBlurTo(0, FFloat1);
+	if(asTrigger == "Sepia")
+	FadeSepiaColorTo(0,FFloat1);
+	
+}
+void DifferentScares(string &in asTimer)
+{
+	if(asTimer == "scare")
+		PlaySoundAtEntity("Player", "react_scare.snt", "Player", 0, false);
+	else if(asTimer == "breath")
+		PlaySoundAtEntity("Player", "react_breath.snt", "Player", 0, false);
+	else if(asTimer == "sanity")
+		GiveSanityDamage(5, true);
+}
+void SanityDamage(string &in asTimer)
+{
+if(asTimer == "sanity1")
+GiveSanityDamage(15, true);
+if(asTimer == "sanityÅò2")
+GiveSanityDamage(20, true);
+if(asTimer == "sanity3")
+GiveSanityDamage(25, true);
+if(asTimer == "sanity4")
+GiveSanityDamage(10, true);
+}
+void CombinedStuff(string &in asTimer)
+{
+if(asTimer == "Steam_Remove")
+{
+DestroyParticleSystem("steam_01");
+StopSound("steam_scare_sound", 0.5f);
+}
+if(asTimer == "Water_Remove")
+DestroyParticleSystem("steam_Water");
+if(asTimer == "door_corpse")
+SetEntityActive("male_corpse",true);
+if(asTimer == "brute_test")
+PlaySoundAtEntity("Player", "brute/enabled.snt", "upstairs1", 0, false);
+}
+void StopLookAtTimer(string &in asTimer)
+{
+StopPlayerLookAt();
+if(asTimer == "filloil")
+StopSound("slurp2", 4.0f);
+}
+void StopLookAt()
+{
+StopPlayerLookAt();
+}
+void Replay(string &in asTimer)
+{
+if(asTimer == "replay")
+ShowEnemyPlayerPosition("brute2_"+GetLocalVarInt("brute_machinery"));
+if(asTimer == "replay2")
+ShowEnemyPlayerPosition("servant_brute_"+GetLocalVarInt("brute_int"));
+AddTimer(asTimer,2.0f,"Replay");
+//PlaySoundAtEntity("scare_human_torture", "male_scream.snt", "humans_2", 0, false);
+}
+void OnStart()
+{
+////////////////
+//PATROL NODES//
+AddEnemyPatrolNode("servant_grunt_1", "PathNodeArea_4", 0.01f, "");
+AddEnemyPatrolNode("servant_grunt_1", "PathNodeArea_28", 0.01f, "");
+AddEnemyPatrolNode("servant_grunt_1", "PathNodeArea_36", 0.01f, "");
+AddEnemyPatrolNode("servant_grunt_1", "PathNodeArea_26", 0.01f, "");
+AddEnemyPatrolNode("servant_grunt_1", "PathNodeArea_1", 0.01f, "");
+AddEnemyPatrolNode("servant_grunt_1", "PathNodeArea_39", 0.01f, "");
+AddEnemyPatrolNode("servant_grunt_1", "PathNodeArea_41", 0.01f, "");
+AddEnemyPatrolNode("servant_grunt_2", "PathNodeArea_46", 0.01f, "");
+AddEnemyPatrolNode("servant_grunt_2", "PathNodeArea_47", 0.01f, "");
+///////////
+//Collide//
+AddEntityCollideCallback("Player", "CheckPoint_1", "CheckPoint", true,1);
+AddEntityCollideCallback("Player", "Flashback_Effects", "FlashbackEffects", true,1);
+AddEntityCollideCallback("Player", "CheckPoint_2", "CheckPoint", true,1);
+AddEntityCollideCallback("Player", "CheckPoint_3", "CheckPoint", true,1);
+AddEntityCollideCallback("Player", "CheckPoint_4", "CheckPoint", true,1);
+AddEntityCollideCallback("Player", "Activate_Grunt", "GruntNotice1", true,1);
+AddEntityCollideCallback("Player", "area_grunt_notice", "GruntNotice2", true,1);
+AddEntityCollideCallback("Player", "brute_trigger_01", "brute_screams", false,1);
+AddEntityCollideCallback("Player", "brute_trigger_02", "brute_screams", false,1);
+AddEntityCollideCallback("Player", "brute_trigger_03", "brute_screams", false,1);
+AddEntityCollideCallback("Player", "brute_trigger", "BruteAppear", false,1);
+AddEntityCollideCallback("Player", "AreaBruteKnock", "CollideBruteKnock", false,1);
+AddEntityCollideCallback("Player", "AreaCough", "CollideCough", true,1);
+AddEntityCollideCallback("Player", "OutOfCollide1", "CollideOutOf", false,1);
+AddEntityCollideCallback("Player", "OutOfCollide2", "CollideOutOf", false,1);
+AddEntityCollideCallback("Player", "area_wine_bottles", "Wine_Scare", true,1);
+AddEntityCollideCallback("Player", "Area_Steam_Trigger", "SteamScare", false,1);
+AddEntityCollideCallback("Player", "AreaStoneFall", "StoneScare", false,1);
+AddEntityCollideCallback("Player", "area_scare_puzzling", "ScareSound", false,1);
+AddTimer("door_corpse",0.1f,"CombinedStuff");
+//GiveItemFromFile("Lantern", "lantern.ent");
+//SetPlayerLampOil(25.0f);
+//GiveItemFromFile("glass_container_oil", "glass_container_oil.ent");
+for (int x = 1; x <= 27; x+=1)
+    {
+    AddEntityCollideCallback("barrel01_"+x, "brute_trigger", "BruteAppear", true,1);
+	AddEntityCollideCallback("pipe_break_"+x, "area_pipe_break_01", "PipeBreak", false,1);
+	AddEntityCollideCallback("pipe_break_"+x, "area_pipe_break_02", "PipeBreak", false,1);
+	AddEntityCollideCallback("pipe_break_"+x, "area_pipe_break_03", "PipeBreak", false,1);
+	AddEntityCollideCallback("pipe_break_"+x, "metal_sound", "PipeBreakSound", false,1);
+	}
+////////
+//Vars//
+SetLocalVarInt("sEvent", 0);
+SetLocalVarInt("brute",1);
+SetLocalVarInt("brute_int",1);
+SetLocalVarInt("pipe_ready",1);
+SetLocalVarInt("oil_spill",1);
+SetLocalVarInt("LeverGreased",1);
+SetLocalVarInt("Engine_Door_Opened",1);
+SetLocalVarInt("puzzle_scare",1);
+SetLocalVarInt("brute_machinery",2);
+SetLocalVarInt("SteamScare",0);
+SetLocalVarInt("MementoGreased",0);
+//////////
+//Others//
+SetInsanitySetEnabled("Default", true);
+SetInsanitySetEnabled("Ch01", false);
+SetInsanitySetEnabled("Ch02", false);
+SetInsanitySetEnabled("Ch03", false);
+AddUseItemCallback("oil_glass", "glass_container", "area_oil_splash", "FillGlassOil", true);
+AddUseItemCallback("GreaseLever", "glass_container_oil", "lever_simple01_1", "UseOilOnLever", true);
+//DEBUG
+if (ScriptDebugOn() == true)
+    {
+	for (int x = 1; x <= 20; x+=1)
+	GiveItemFromFile("Tinderbox", "tinderbox.ent");
+	GiveItemFromFile("Lantern", "lantern.ent");
+    SetPlayerLampOil(100.0f);
+	}
+//DEBUG
+BlockHint("SanityAdd"); BlockHint("LanternNoItem"); BlockHint("LanternNoOil"); BlockHint("LeanHint");
+BlockHint("PushHint"); BlockHint("ThrowHint"); BlockHint("EntityGrab02"); BlockHint("EntityPush");
+BlockHint("EntitySlide"); BlockHint("EntityLever"); BlockHint("DarknessDecrease"); BlockHint("SanityHit");
+}
+
+void OnEnter()
+{
+AutoSave();
+AddTimer("TimerManCry", RandInt(14.5, 50), "TimerManCry");
+AddTimer("TimerBeginGirlCry", RandInt(20, 40), "TimerBeginGirlCry");
+AddTimer("TimerInsanityWhimp", RandInt(50.0, 90.0), "TimerInsanityWhimp");
+PlayMusic("02_amb_CS.ogg", true, 1.0f, 0.5f, 0, true);
+CompleteQuest("Upstairs", "Upstairs");
+//Later on, it will switch to 18_amb.ogg
+//TeleportPlayer("PlayerStartArea_3");
+//AddTimer("replay3",1.0f,"Replay");
+
+}
+void OnLeave()
+{
+StopMusic(2.5f, 0);
+StopMusic(2.5f, 1);
+StopMusic(2.5f, 2);
+}

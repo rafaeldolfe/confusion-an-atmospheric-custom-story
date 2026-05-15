@@ -1,0 +1,14 @@
+<Flashback>
+	<Voices>
+	<Voice VoiceSound="flashbacks/female_escape_01.ogg" EffectSound="fb_sfx_15_girl_hole_collapse" TextCat="Flashbacks" TextEntry="female_escape_01" />
+	<Voice VoiceSound="flashbacks/female_escape_02.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="female_escape_02" />
+	<Voice VoiceSound="flashbacks/female_escape_03.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="female_escape_03" />
+	<Voice VoiceSound="flashbacks/female_escape_04.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="female_escape_04" />
+	<Voice VoiceSound="flashbacks/female_escape_05.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="female_escape_05" />
+	<Voice VoiceSound="flashbacks/female_escape_06.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="female_escape_06" />
+	</Voices>
+</Flashback>
+
+
+
+		

@@ -1,0 +1,84 @@
+<Entity>
+    <EditorSession>
+        <Performance CamClipPlanes="0.05 1000" LightsActive="true" PSActive="true" ShowFog="true" ShowSkybox="true" WorldReflection="true" />
+        <ViewportConfig BGColor="0.2 0.2 0.2 1" GAmbientLight="true" GPointLight="true" GridSnap="false" GridSnapSeparation="0.25" SelectedViewport="3" UsingEnlargedViewport="true">
+            <Viewport CameraPosition="0 0 180" CameraTarget="0 0 0" CameraZoom="0" GridHeight="0" GridPlane="2" Preset="0" RenderMode="1" ShowAxes="true" ShowGrid="true" UsingLTCam="false" />
+            <Viewport CameraPosition="180 0 0" CameraTarget="0 0 0" CameraZoom="0" GridHeight="0" GridPlane="0" Preset="1" RenderMode="1" ShowAxes="true" ShowGrid="true" UsingLTCam="false" />
+            <Viewport CameraPosition="0 180 0" CameraTarget="0 0 0" CameraZoom="0" GridHeight="0" GridPlane="1" Preset="2" RenderMode="1" ShowAxes="true" ShowGrid="true" UsingLTCam="false" />
+            <Viewport CameraPosition="-0.390074 3.24645 5.87305" CameraTarget="-0.169932 0.133175 0.317909" CameraZoom="2.06013" GridHeight="0" GridPlane="1" Preset="3" RenderMode="0" ShowAxes="true" ShowGrid="true" UsingLTCam="true" />
+        </ViewportConfig>
+    </EditorSession>
+    <ModelData>
+        <Entities />
+        <Mesh Filename="" />
+        <Bones />
+        <Shapes>
+            <BodyShape Active="true" ID="3" Name="Shape_1" RelativeRotation="0 0 0" RelativeScale="1 1 1" RelativeTranslation="-0.0123816 -0.28958 0.00721471" Rotation="0 0 0" Scale="1 1 1" ShapeType="Sphere" Tag="" WorldPos="-0.0264269 0 0.0264556" />
+            <BodyShape Active="true" ID="5" Name="Shape_2" RelativeRotation="0 0 0" RelativeScale="1 1 1" RelativeTranslation="-0.0193701 0.00782973 -0.00660368" Rotation="0 0 0" Scale="1 1 1" ShapeType="Sphere" Tag="" WorldPos="2.74869 0 -0.00118114" />
+            <BodyShape Active="true" ID="6" Name="Shape_3" RelativeRotation="0 0 0" RelativeScale="1 1 1" RelativeTranslation="-0.00107169 -0.0126405 -0.00428521" Rotation="0 0 0" Scale="1 1 1" ShapeType="Sphere" Tag="" WorldPos="-2.72117 0 0.0034558" />
+            <BodyShape Active="true" ID="11" Name="Shape_5" RelativeRotation="0 0 0" RelativeScale="0.450409 2.6 0.450409" RelativeTranslation="0.0123816 0.28958 -0.00721471" Rotation="0 0 0" Scale="0.450409 2.6 0.450409" ShapeType="Cylinder" Tag="" WorldPos="-0.00166363 0.579159 0.0120262" />
+            <BodyShape Active="true" ID="13" Name="Shape_6" RelativeRotation="0 0 0" RelativeScale="0.450409 2.6 0.450409" RelativeTranslation="0.0193703 -0.00782973 0.00660368" Rotation="0 0 0" Scale="0.450409 2.6 0.450409" ShapeType="Cylinder" Tag="" WorldPos="2.78743 -0.0156595 0.0120262" />
+            <BodyShape Active="true" ID="14" Name="Shape_7" RelativeRotation="0 0 0" RelativeScale="0.450409 2.6 0.450409" RelativeTranslation="0.00107193 0.0126405 0.00428521" Rotation="0 0 0" Scale="0.450409 2.6 0.450409" ShapeType="Cylinder" Tag="" WorldPos="-2.71903 0.0252811 0.0120262" />
+            <BodyShape Active="true" ID="18" Name="Shape_4" RelativeRotation="0 0 1.5708" RelativeScale="0.245008 5.80029 0.245008" RelativeTranslation="0 0 0" Rotation="0 0 1.5708" Scale="0.245008 5.80029 0.245008" ShapeType="Cylinder" Tag="" WorldPos="0.0222918 0 0.0228902" />
+            <BodyShape Active="true" ID="23" Name="Shape_8" RelativeRotation="0 0 0" RelativeScale="0.650001 0.6 1" RelativeTranslation="0 0 0" Rotation="0 0 0" Scale="0.650001 0.6 1" ShapeType="Box" Tag="" WorldPos="0.00917027 0 0.00303388" />
+        </Shapes>
+        <Bodies>
+            <Body Active="true" AngularDamping="0" BlocksSound="false" BuoyancyDensityMul="1" CanAttachCharacter="true" CollideCharacter="true" CollideNonCharacter="true" ContinuousCollision="true" HasGravity="true" ID="17" LinearDamping="0" Mass="5" Material="Default" MaxAngularSpeed="0" MaxLinearSpeed="0" Name="Body_3" PushedByCharacterGravity="true" Rotation="0 0 0" Scale="1 1 1" Tag="" UseSurfaceEffects="true" Volatile="false" WorldPos="-0.0140452 0.28958 0.0192409">
+                <Shape ID="3" />
+                <Shape ID="11" />
+            </Body>
+            <Body Active="true" AngularDamping="0" BlocksSound="false" BuoyancyDensityMul="1" CanAttachCharacter="true" CollideCharacter="true" CollideNonCharacter="true" ContinuousCollision="true" HasGravity="true" ID="19" LinearDamping="0" Mass="0" Material="Default" MaxAngularSpeed="0" MaxLinearSpeed="0" Name="Body_4" PushedByCharacterGravity="true" Rotation="0 0 0" Scale="1 1 1" Tag="" UseSurfaceEffects="true" Volatile="false" WorldPos="0.0222918 0 0.0228902">
+                <Shape ID="18" />
+            </Body>
+            <Body Active="true" AngularDamping="0" BlocksSound="false" BuoyancyDensityMul="1" CanAttachCharacter="true" CollideCharacter="true" CollideNonCharacter="true" ContinuousCollision="true" HasGravity="true" ID="24" LinearDamping="0" Mass="0" Material="Default" MaxAngularSpeed="0" MaxLinearSpeed="0" Name="Body_5" PushedByCharacterGravity="true" Rotation="0 0 0" Scale="1 1 1" Tag="" UseSurfaceEffects="true" Volatile="false" WorldPos="0.00917027 0 0.00303388">
+                <Shape ID="23" />
+            </Body>
+            <Body Active="true" AngularDamping="0" BlocksSound="false" BuoyancyDensityMul="1" CanAttachCharacter="true" CollideCharacter="true" CollideNonCharacter="true" ContinuousCollision="true" HasGravity="true" ID="25" LinearDamping="0" Mass="1.5" Material="Default" MaxAngularSpeed="0" MaxLinearSpeed="0" Name="Body_1" PushedByCharacterGravity="true" Rotation="0 0 0" Scale="1 1 1" Tag="" UseSurfaceEffects="true" Volatile="false" WorldPos="2.76806 -0.00782973 0.00542254">
+                <Shape ID="5" />
+                <Shape ID="13" />
+            </Body>
+            <Body Active="true" AngularDamping="0" BlocksSound="false" BuoyancyDensityMul="1" CanAttachCharacter="true" CollideCharacter="true" CollideNonCharacter="true" ContinuousCollision="true" HasGravity="true" ID="26" LinearDamping="0" Mass="1.5" Material="Default" MaxAngularSpeed="0" MaxLinearSpeed="0" Name="Body_2" PushedByCharacterGravity="true" Rotation="0 0 0" Scale="1 1 1" Tag="" UseSurfaceEffects="true" Volatile="false" WorldPos="-2.7201 0.0126405 0.00774101">
+                <Shape ID="14" />
+                <Shape ID="6" />
+            </Body>
+        </Bodies>
+        <Joints>
+            <JointBall Active="true" BreakForce="0" BreakSound="" Breakable="false" CollideBodies="true" ConnectedChildBodyID="-1" ConnectedParentBodyID="24" ID="21" LimitStepCount="2" MaxConeAngle="45" MaxLimitMaxSpeed="0" MaxLimitMinSpeed="0" MaxLimitSound="" MaxMoveFreq="1.1" MaxMoveFreqSpeed="0.7" MaxMoveSpeed="2" MaxMoveVolume="0.8" MaxTwistAngle="45" MiddleMoveSpeed="0.5" MiddleMoveVolume="0.5" MinLimitMaxSpeed="0" MinLimitMinSpeed="0" MinLimitSound="" MinMoveFreq="0.95" MinMoveFreqSpeed="0.2" MinMoveSpeed="0.1" MinMoveVolume="0.01" MoveSound="joint_metal_squeak_move.snt" MoveType="Angular" Name="JointBall_1" PinDir="0 1 0" Rotation="0 0 0" Scale="1 1 1" StickyMaxLimit="false" StickyMinLimit="false" Stiffness="0" Tag="" WorldPos="2.83666 0 0.0314077" />
+            <JointBall Active="true" BreakForce="0" BreakSound="" Breakable="false" CollideBodies="true" ConnectedChildBodyID="-1" ConnectedParentBodyID="24" ID="22" LimitStepCount="2" MaxConeAngle="0" MaxLimitMaxSpeed="0" MaxLimitMinSpeed="0" MaxLimitSound="" MaxMoveFreq="1.1" MaxMoveFreqSpeed="0.7" MaxMoveSpeed="2" MaxMoveVolume="0.8" MaxTwistAngle="0" MiddleMoveSpeed="0.5" MiddleMoveVolume="0.5" MinLimitMaxSpeed="0" MinLimitMinSpeed="0" MinLimitSound="" MinMoveFreq="0.95" MinMoveFreqSpeed="0.2" MinMoveSpeed="0.1" MinMoveVolume="0.01" MoveSound="" MoveType="Linear" Name="JointBall_2" PinDir="0 1 0" Rotation="0 0 0" Scale="1 1 1" StickyMaxLimit="false" StickyMinLimit="false" Stiffness="0" Tag="" WorldPos="-2.74003 0 -0.0125299" />
+        </Joints>
+        <Animations>
+            <Animation File="F:/Program Files/Amnesia - The Dark Descent/redist/models/player/hands/animations/hands_lantern_draw.dae_anim" Name="Animation 1" SpecialEventTime="4.62468e-034" Speed="1">
+                <Event Time="2" Type="Step" Value="9" />
+            </Animation>
+            <Animation File="F:/Program Files/Amnesia - The Dark Descent/redist/models/player/hands/animations/hands_lantern_idle.dae_anim" Name="Animation 2" SpecialEventTime="4.62468e-034" Speed="6">
+                <Event Time="2" Type="Step" Value="1" />
+                <Event Time="5" Type="Step" Value="2" />
+                <Event Time="9" Type="Step" Value="3" />
+                <Event Time="9" Type="PlaySound" Value="1" />
+            </Animation>
+        </Animations>
+    </ModelData>
+    <UserDefinedVariables EntitySubType="" EntityType="OilBarrel">
+        <Var Name="Health" Value="100" />
+        <Var Name="Toughness" Value="0" />
+        <Var Name="MaxFocusDistance" Value="0" />
+        <Var Name="MainPhysicsBody" Value="" />
+        <Var Name="ShowMesh" Value="true" />
+        <Var Name="DissolveOnDestruction" Value="false" />
+        <Var Name="DissolveTime" Value="1.0" />
+        <Var Name="EffectsOnSound" Value="" />
+        <Var Name="EffectsOffSound" Value="" />
+        <Var Name="EffectsOnTime" Value="1" />
+        <Var Name="EffectsOffTime" Value="1" />
+        <Var Name="EffectsOffLightColor" Value="0 0 0 0" />
+        <Var Name="EffectsOffLightRadius" Value="-1" />
+        <Var Name="ShowHints" Value="true" />
+        <Var Name="StaticMoveCheckCollision" Value="false" />
+        <Var Name="StaticMoveStartSound" Value="" />
+        <Var Name="StaticMoveStopSound" Value="" />
+        <Var Name="StaticMoveLoopSound" Value="" />
+        <Var Name="RandomizeAnimationStart" Value="true" />
+        <Var Name="FillSound" Value="" />
+        <Var Name="EmptySound" Value="" />
+    </UserDefinedVariables>
+</Entity>

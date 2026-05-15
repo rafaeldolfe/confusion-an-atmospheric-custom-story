@@ -1,0 +1,19 @@
+<Flashback>
+	<Voices>
+	<Voice VoiceSound="flashbacks/William_TheMachinery_01" EffectSound="fb_sfx_jobinterview_machinery" TextCat="Flashbacks" TextEntry="job_interview_01" />
+	<Voice VoiceSound="flashbacks/Dedrick_TheMachinery_01" EffectSound="" TextCat="Flashbacks" TextEntry="job_interview_02" />
+	<Voice VoiceSound="flashbacks/William_TheMachinery_02" EffectSound="" TextCat="Flashbacks" TextEntry="job_interview_03" />
+	<Voice VoiceSound="flashbacks/Dedrick_TheMachinery_02" EffectSound="" TextCat="Flashbacks" TextEntry="job_interview_04" />
+	<Voice VoiceSound="flashbacks/William_TheMachinery_03" EffectSound="" TextCat="Flashbacks" TextEntry="job_interview_05" />
+	<Voice VoiceSound="flashbacks/Dedrick_TheMachinery_03" EffectSound="" TextCat="Flashbacks" TextEntry="job_interview_07" />
+	<Voice VoiceSound="flashbacks/William_TheMachinery_05" EffectSound="" TextCat="Flashbacks" TextEntry="job_interview_08" />
+	<Voice VoiceSound="flashbacks/William_TheMachinery_06" EffectSound="" TextCat="Flashbacks" TextEntry="job_interview_09" />
+	</Voices>
+</Flashback>
+
+
+
+		<Voice VoiceSound="flashbacks_female_dragged_01.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="CH01L03_MapRoom_01" />
+		<Voice VoiceSound="flashbacks_female_dragged_02.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="CH01L03_MapRoom_02" />
+		<Voice VoiceSound="flashbacks_female_dragged_03.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="CH01L03_MapRoom_03" />
+		<Voice VoiceSound="flashbacks_female_dragged_04.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="CH01L03_MapRoom_04" />

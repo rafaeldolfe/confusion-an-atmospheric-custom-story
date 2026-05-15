@@ -1,0 +1,8 @@
+<SOUNDENTITY>
+  <SOUNDS>
+  	<Main>
+  		<Sound File="13_steam.ogg" />
+  	</Main>
+  </SOUNDS>
+  <PROPERTIES Volume="0.25" MinDistance="1" MaxDistance="9" Random="1" Interval="0" FadeEnd="False" FadeStart="False" Stream="False" Loop="true" Use3D="True" Blockable="False" BlockVolumeMul="0.6" Priority="0" />
+</SOUNDENTITY>

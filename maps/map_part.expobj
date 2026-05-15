@@ -1,0 +1,295 @@
+<Level>
+    <MapData FogActive="false" FogColor="1 1 1 1" FogCulling="true" FogEnd="20" FogFalloffExp="1" FogStart="0" GlobalDecalMaxTris="300" Name="" SkyBoxActive="false" SkyBoxColor="1 1 1 1" SkyBoxTexture="">
+        <MapContents>
+            <FileIndex_StaticObjects NumOfFiles="78">
+                <File Id="0" Path="static_objects/dungeonbase/wall/door_frame.dae" />
+                <File Id="1" Path="static_objects/dungeonbase/wall/door_way.dae" />
+                <File Id="2" Path="static_objects/decals/dirt_wall_leak03.dae" />
+                <File Id="3" Path="static_objects/dungeonbase/wall/default_extension_arch.dae" />
+                <File Id="4" Path="static_objects/decals/dirt_wall_leak02.dae" />
+                <File Id="5" Path="static_objects/decals/dirt_wall_leak01.dae" />
+                <File Id="6" Path="static_objects/decals/dirt_floor02.dae" />
+                <File Id="7" Path="static_objects/dungeonbase/wall/default_broken02.dae" />
+                <File Id="8" Path="static_objects/decals/dirt_floor01.dae" />
+                <File Id="9" Path="static_objects/dungeonbase/floor/dirt_mould_pile.dae" />
+                <File Id="10" Path="static_objects/dungeonbase/wall/corner_convex_round_short.dae" />
+                <File Id="11" Path="static_objects/dungeonbase/wall/default_broken.dae" />
+                <File Id="12" Path="static_objects/technical/plane_black/plane_black.dae" />
+                <File Id="13" Path="static_objects/dungeonbase/wall/corner_concave_round_short_extension.dae" />
+                <File Id="14" Path="static_objects/machine/pipes/thick_four_cross02.dae" />
+                <File Id="15" Path="static_objects/machine/pipes/thick_bend.dae" />
+                <File Id="16" Path="static_objects/decals/pebbles01.dae" />
+                <File Id="17" Path="static_objects/machine/pipes/thick_four_cross01.dae" />
+                <File Id="18" Path="static_objects/machine/pipes/thick_bend_short.dae" />
+                <File Id="19" Path="static_objects/decals/pebbles03.dae" />
+                <File Id="20" Path="static_objects/machine/pipes/thin_straight_long.dae" />
+                <File Id="21" Path="static_objects/machine/pipes/thick_straight_short.dae" />
+                <File Id="22" Path="static_objects/cisternbase/special/falling_water_extension.dae" />
+                <File Id="23" Path="static_objects/cisternbase/special/falling_water.dae" />
+                <File Id="24" Path="static_objects/machine/pipes/thick_straight_medium.dae" />
+                <File Id="25" Path="static_objects/cellarbase/pillar/wood_short.dae" />
+                <File Id="26" Path="static_objects/dungeonbase/wall/corner_concave_round_short_broken.dae" />
+                <File Id="27" Path="static_objects/dungeonbase/wall/corner_concave_extension_diagonal.dae" />
+                <File Id="28" Path="static_objects/dungeonbase/wall/corridor_extension_2m_welder.dae" />
+                <File Id="29" Path="static_objects/machine/pipes/thick_three_cross.dae" />
+                <File Id="30" Path="static_objects/dungeonbase/wall/door_frame_arched.dae" />
+                <File Id="31" Path="static_objects/dungeonbase/wall/door_way_arched.dae" />
+                <File Id="32" Path="static_objects/cellarbase/floor/dirt_pile.dae" />
+                <File Id="33" Path="static_objects/dungeonbase/wall/corner_concave_large.dae" />
+                <File Id="34" Path="static_objects/castlebase/special/cistern_pipe_oil.dae" />
+                <File Id="35" Path="static_objects/dungeonbase/ceiling/default.dae" />
+                <File Id="36" Path="static_objects/dungeonbase/wall/default02_short.dae" />
+                <File Id="37" Path="static_objects/dungeonbase/ceiling/concave_short.dae" />
+                <File Id="38" Path="static_objects/dungeonbase/ceiling/concave.dae" />
+                <File Id="39" Path="static_objects/dungeonbase/ceiling/concave_broken.dae" />
+                <File Id="40" Path="static_objects/dungeonbase/wall/default_short.dae" />
+                <File Id="41" Path="static_objects/dungeonbase/wall/default.dae" />
+                <File Id="42" Path="static_objects/dungeonbase/ceiling/corner_concave_short.dae" />
+                <File Id="43" Path="static_objects/dungeonbase/wall/welder_wood_top.dae" />
+                <File Id="44" Path="static_objects/dungeonbase/wall/welder_wood.dae" />
+                <File Id="45" Path="static_objects/dungeonbase/wall/welder_stone.dae" />
+                <File Id="46" Path="static_objects/debris/rock/stone_large02_brown.dae" />
+                <File Id="47" Path="static_objects/dungeonbase/ceiling/corner_convex_short.dae" />
+                <File Id="48" Path="static_objects/debris/rock/stone_large01_brown.dae" />
+                <File Id="49" Path="static_objects/debris/dungeon_cave_in/dungeon_cave_in.dae" />
+                <File Id="50" Path="static_objects/debris/wood/plank_2.5m.dae" />
+                <File Id="51" Path="static_objects/debris/wood/plank01_4.5m.dae" />
+                <File Id="52" Path="static_objects/debris/wood/plank02_4.5m.dae" />
+                <File Id="53" Path="static_objects/decals/damaged_cellarbase_wood_floor01.dae" />
+                <File Id="54" Path="static_objects/decals/damaged_cellarbase_wood_floor02.dae" />
+                <File Id="55" Path="static_objects/dungeonbase/ceiling/concave_window.dae" />
+                <File Id="56" Path="static_objects/cellarbase/wall/welder.dae" />
+                <File Id="57" Path="static_objects/dungeonbase/wall/corner_concave.dae" />
+                <File Id="58" Path="static_objects/decals/pebbles04.dae" />
+                <File Id="59" Path="static_objects/decals/pebbles02.dae" />
+                <File Id="60" Path="static_objects/debris/rock/stone_small01_brown.dae" />
+                <File Id="61" Path="static_objects/dungeonbase/ceiling/corner_concave_round.dae" />
+                <File Id="62" Path="static_objects/decals/cobweb_01.dae" />
+                <File Id="63" Path="static_objects/decals/cobweb_02.dae" />
+                <File Id="64" Path="static_objects/decals/cracks_brown01.dae" />
+                <File Id="65" Path="static_objects/decals/cracks_brown02.dae" />
+                <File Id="66" Path="static_objects/debris/rock/stone_med02_brown.dae" />
+                <File Id="67" Path="static_objects/dungeonbase/ceiling/default_broken.dae" />
+                <File Id="68" Path="static_objects/debris/rock/stone_med01_brown.dae" />
+                <File Id="69" Path="static_objects/machine/pipes/thick_open_pipe01.dae" />
+                <File Id="70" Path="static_objects/castlebase/wall/door_way_worn.dae" />
+                <File Id="71" Path="static_objects/castlebase/wall/default_worn.dae" />
+                <File Id="72" Path="static_objects/dungeonbase/pillar/bridge.dae" />
+                <File Id="73" Path="static_objects/dungeonbase/pillar/bridge_top.dae" />
+                <File Id="74" Path="static_objects/dungeonbase/special/wall_sewer02.dae" />
+                <File Id="75" Path="static_objects/dungeonbase/special/wall_corridor_addon02.dae" />
+                <File Id="76" Path="static_objects/dungeonbase/special/wall_corridor_addon01.dae" />
+                <File Id="77" Path="static_objects/dungeonbase/special/arched_roof_12x12.dae" />
+            </FileIndex_StaticObjects>
+            <FileIndex_Entities NumOfFiles="89">
+                <File Id="0" Path="entities/door/level_dungeon/level_dungeon.ent" />
+                <File Id="1" Path="entities/container/barrel01/barrel01.ent" />
+                <File Id="2" Path="entities/container/vase01/vase01.ent" />
+                <File Id="3" Path="entities/container/wood_box01/wood_box01.ent" />
+                <File Id="4" Path="entities/container/wood_box_small01/wood_box_small01.ent" />
+                <File Id="5" Path="entities/container/barrel01/barrel01_pieces.ent" />
+                <File Id="6" Path="entities/storage/shelf_no_back/shelf_no_back.ent" />
+                <File Id="7" Path="entities/storage/basket/basket.ent" />
+                <File Id="8" Path="entities/ration/bag_small/bag_small.ent" />
+                <File Id="9" Path="entities/ration/bag02/bag02.ent" />
+                <File Id="10" Path="entities/ornament/arabic_statue/arabic_statue_gold.ent" />
+                <File Id="11" Path="entities/ornament/torchholder_empty/torchholder_empty.ent" />
+                <File Id="12" Path="entities/ornament/genie_bottle/genie_bottle.ent" />
+                <File Id="13" Path="entities/ornament/clock_grandfather/clock_grandfather.ent" />
+                <File Id="14" Path="entities/lamp/torch_static01/torch_static01.ent" />
+                <File Id="15" Path="entities/item/tinderbox/tinderbox.ent" />
+                <File Id="16" Path="entities/furniture/chair_wood02/chair_wood02_broken.ent" />
+                <File Id="17" Path="entities/tool/chisel/chisel.ent" />
+                <File Id="18" Path="entities/tool/saw/saw.ent" />
+                <File Id="19" Path="entities/tool/shovel/shovel.ent" />
+                <File Id="20" Path="entities/tool/hammer/hammer.ent" />
+                <File Id="21" Path="entities/tool/plane/plane.ent" />
+                <File Id="22" Path="entities/door/prison/prison.ent" />
+                <File Id="23" Path="entities/equipment/sledge/sledge.ent" />
+                <File Id="24" Path="entities/equipment/brick_pile/brick_pile02.ent" />
+                <File Id="25" Path="entities/item/potion_oil/potion_oil.ent" />
+                <File Id="26" Path="entities/door/prison/prison_unhinged.ent" />
+                <File Id="27" Path="entities/prison/shackles/shackles.ent" />
+                <File Id="28" Path="entities/cloth/cloth_pile/cloth_pile.ent" />
+                <File Id="29" Path="entities/container/wood_box01/wood_box01_breakable.ent" />
+                <File Id="30" Path="entities/furniture/chair_wood/chair_wood.ent" />
+                <File Id="31" Path="entities/equipment/chain_pipe/chain_pipe01.ent" />
+                <File Id="32" Path="entities/furniture/bed_simple/bed_simple_movable.ent" />
+                <File Id="33" Path="entities/lamp/candle_floor/candle_floor.ent" />
+                <File Id="34" Path="entities/equipment/rope_beam/rope_beam01.ent" />
+                <File Id="35" Path="entities/equipment/rope_pile/rope_pile.ent" />
+                <File Id="36" Path="entities/navigation/sign_cellblock/sign_cellblock_a_chain.ent" />
+                <File Id="37" Path="entities/navigation/sign_cellblock/sign_cellblock_b_chain.ent" />
+                <File Id="38" Path="entities/enemy/servant_grunt/servant_grunt.ent" />
+                <File Id="39" Path="entities/tool/dissect_scissors/dissect_scissors.ent" />
+                <File Id="40" Path="entities/prison/cell_bucket/cell_bucket.ent" />
+                <File Id="41" Path="entities/enemy/servant_brute/servant_brute.ent" />
+                <File Id="42" Path="entities/furniture/bed_simple/bed_simple.ent" />
+                <File Id="43" Path="entities/debris/rock/stone_med01_brown.ent" />
+                <File Id="44" Path="entities/debris/wood/wood_beam.ent" />
+                <File Id="45" Path="entities/container/wood_box03/wood_box03.ent" />
+                <File Id="46" Path="entities/container/wood_box02/wood_box02.ent" />
+                <File Id="47" Path="entities/equipment/brick_pile/brick_pile_large.ent" />
+                <File Id="48" Path="entities/item/glass_container/glass_container_oil.ent" />
+                <File Id="49" Path="entities/door/prison/prison_unhinged_hinges.ent" />
+                <File Id="50" Path="entities/debris/rock/stone_small01_brown.ent" />
+                <File Id="51" Path="entities/special/cistern_breakable_pipe/cistern_breakable_pipe03.ent" />
+                <File Id="52" Path="entities/special/cistern_breakable_pipe/cistern_breakable_pipe01.ent" />
+                <File Id="53" Path="entities/special/cistern_breakable_pipe/cistern_breakable_pipe02.ent" />
+                <File Id="54" Path="entities/technical/block_box/block_box_nonchar.ent" />
+                <File Id="55" Path="entities/statues/armour_rusty/armour_rusty_complete.ent" />
+                <File Id="56" Path="entities/ration/bread_rotten/bread_rotten.ent" />
+                <File Id="57" Path="entities/storage/shelf02/shelf02.ent" />
+                <File Id="58" Path="entities/ration/carcass/carcass.ent" />
+                <File Id="59" Path="entities/ration/rotten_apple/rotten_apple.ent" />
+                <File Id="60" Path="entities/critter/cockroach/cockroach.ent" />
+                <File Id="61" Path="entities/kitchen/butcher_knife/butcher_knife.ent" />
+                <File Id="62" Path="entities/prison/shackles/shackles_single.ent" />
+                <File Id="63" Path="entities/item/note_paper01/note_paper01.ent" />
+                <File Id="64" Path="entities/lamp/hanging_lantern/hanging_lantern_ceiling.ent" />
+                <File Id="65" Path="entities/bottle/wine_row/wine_row.ent" />
+                <File Id="66" Path="entities/bottle/wine_stack/wine_stack.ent" />
+                <File Id="67" Path="entities/organic/slime_anim/slime_anim_wall.ent" />
+                <File Id="68" Path="entities/bottle/wine02/wine02.ent" />
+                <File Id="69" Path="entities/bottle/wine01/wine01.ent" />
+                <File Id="70" Path="entities/lamp/hanging_lantern/hanging_lantern_wall.ent" />
+                <File Id="71" Path="entities/lamp/candlestick_floor/candlestick_floor.ent" />
+                <File Id="72" Path="entities/gameplay/lever_simple01/lever_simple01.ent" />
+                <File Id="73" Path="entities/item/glass_container/glass_container.ent" />
+                <File Id="74" Path="entities/bottle/flask01/flask01.ent" />
+                <File Id="75" Path="entities/door/level_cistern/level_cistern.ent" />
+                <File Id="76" Path="entities/technical/block_box/block_box.ent" />
+                <File Id="77" Path="entities/statues/lion/lion.ent" />
+                <File Id="78" Path="entities/ornament/vase_sumer_big/vase_sumer_big.ent" />
+                <File Id="79" Path="entities/navigation/sign_machine_parts/sign_machine_parts.ent" />
+                <File Id="80" Path="entities/furniture/stove_metal/stove_metal_rust.ent" />
+                <File Id="81" Path="entities/equipment/rope_beam/rope_beam02.ent" />
+                <File Id="82" Path="entities/navigation/sign_cistern_entrance/sign_cistern_entrance_chain.ent" />
+                <File Id="83" Path="entities/prison/stone_table/stone_table.ent" />
+                <File Id="84" Path="entities/ration/rotten_apple_pile/rotten_apple_pile.ent" />
+                <File Id="85" Path="entities/organic/slime_static/slime_pile_large.ent" />
+                <File Id="86" Path="entities/organic/slime_static/slime_pile.ent" />
+                <File Id="87" Path="entities/organic/slime_static/slime_egg.ent" />
+                <File Id="88" Path="entities/organic/slime_static/slime_6way.ent" />
+            </FileIndex_Entities>
+            <FileIndex_Decals NumOfFiles="8">
+                <File Id="0" Path="textures/decals/blood_stain_large.mat" />
+                <File Id="1" Path="textures/decals/blood_pool01.mat" />
+                <File Id="2" Path="textures/decals/dirt_stain_large.mat" />
+                <File Id="3" Path="textures/decals/filth_rust.mat" />
+                <File Id="4" Path="static_objects/decals/dirt_floor03.mat" />
+                <File Id="5" Path="textures/decals/blood_smear01.mat" />
+                <File Id="6" Path="static_objects/decals/dirt_floor02.mat" />
+                <File Id="7" Path="static_objects/decals/moist_wall01.mat" />
+            </FileIndex_Decals>
+            <StaticObjects>
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1022" Name="wall_welder_wood_121" Rotation="-3.04042 1.57045 -0.00177936" Scale="1 1 1" Tag="" WorldPos="4.88174 4.02958 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="3099" Name="ceiling_concave_27" Rotation="3.14159 -8.74228e-008 3.14159" Scale="1 1 1" Tag="" WorldPos="5 4 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="3097" Name="ceiling_concave_26" Rotation="3.14159 -8.74228e-008 3.14159" Scale="1 1 1" Tag="" WorldPos="9 4 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="3101" Name="ceiling_concave_63" Rotation="3.14159 -8.74228e-008 3.14159" Scale="1 1 1" Tag="" WorldPos="1 4 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="77" Group="0" ID="3720" Name="special_arched_roof_12x12_1" Rotation="0.0409464 -1.5708 -0.0409466" Scale="0.909152 1 1.09076" Tag="" WorldPos="3 6 -9" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="47" Group="0" ID="3476" Name="ceiling_corner_convex_short_9" Rotation="0 0 0" Scale="1 1 1" Tag="" WorldPos="10.5 4 -5.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="37" Group="0" ID="3717" Name="ceiling_concave_short_11" Rotation="-3.14159 -8.74228e-008 -3.14159" Scale="1 1 1" Tag="" WorldPos="-2 4 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1033" Name="wall_welder_wood_126" Rotation="1.67668 1.5708 -0.809863" Scale="1 1 1" Tag="" WorldPos="-0.75 3.5 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="3618" Name="ceiling_corner_concave_short_17" Rotation="3.14159 8.74228e-008 3.14159" Scale="1 1 1" Tag="" WorldPos="-4.25 4 -3.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="37" Group="0" ID="3679" Name="ceiling_concave_short_10" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="1.65 1 1" Tag="" WorldPos="11.5024 4 -8.38607" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3500" Name="wall_welder_wood_105" Rotation="1.5708 -2.26498e-006 -1.5708" Scale="1 0.75 1" Tag="" WorldPos="11.25 3.75 -9.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3522" Name="wall_welder_wood_304" Rotation="1.75952 -1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="-5.02184 2.85189 -2.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1024" Name="wall_welder_wood_123" Rotation="-1.57242 -1.57045 3.13982" Scale="1 1 1" Tag="" WorldPos="7.25 0.25 -2.16057" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="981" Name="wall_welder_wood_96" Rotation="-3.14159 -1.47021e-006 -2.52974" Scale="1 1 1" Tag="" WorldPos="10.6467 0.45137 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="3642" Name="ceiling_concave_64" Rotation="3.14159 1.5708 3.14159" Scale="1.2 1 1" Tag="" WorldPos="-5.5 4 -6.89109" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3547" Name="wall_welder_wood_310" Rotation="1.57443 0 3.14159" Scale="1 1 1" Tag="" WorldPos="-5.22521 3.69077 -6.53717" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1031" Name="wall_welder_wood_124" Rotation="-1.47311 7.00486e-011 -3.14159" Scale="1 1 1" Tag="" WorldPos="1.25 0.5 -1.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1035" Name="wall_welder_wood_128" Rotation="-2.35674 -1.5708 -2.35565" Scale="1 1 1" Tag="" WorldPos="3.25 0.25 -2.16477" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="3677" Name="ceiling_concave_70" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="1 1 1" Tag="" WorldPos="11.5 4 -12" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1043" Name="wall_welder_wood_125" Rotation="-1.58185 0.221159 -3.13748" Scale="1 1 1" Tag="" WorldPos="5.25 0.138613 -2.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1021" Name="wall_welder_wood_120" Rotation="-3.14156 0.000348438 -3.0529" Scale="1 1 1" Tag="" WorldPos="6.75 0 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="984" Name="wall_welder_wood_99" Rotation="-3.14159 7.03231e-011 -3.14159" Scale="1 1 1" Tag="" WorldPos="7.75 0 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1020" Name="wall_welder_wood_115" Rotation="3.14154 0.000346058 2.99154" Scale="1 1 1" Tag="" WorldPos="5.25 0 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="1025" Name="wall_default_33" Rotation="-3.14159 0.000349792 3.14159" Scale="1 1 1" Tag="" WorldPos="5 0 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="982" Name="wall_welder_wood_97" Rotation="-3.14159 4.42626e-007 2.96613" Scale="1 1 1" Tag="" WorldPos="8.43405 0 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="987" Name="wall_default_23" Rotation="-3.14159 -8.73526e-008 -3.14159" Scale="1 1 1" Tag="" WorldPos="9 0 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="985" Name="wall_welder_wood_100" Rotation="-2.35674 -1.5708 -2.35565" Scale="1 1 1" Tag="" WorldPos="11.25 0.25 -2.20503" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1023" Name="wall_welder_wood_122" Rotation="-3.14159 0.000349882 -3.1377" Scale="1 1 1" Tag="" WorldPos="3.75 0 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1036" Name="wall_welder_wood_129" Rotation="-3.14159 -4.36611e-008 -2.84778" Scale="1 1 1" Tag="" WorldPos="2.75 0 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="989" Name="wall_welder_stone_13" Rotation="3.14159 -8.74228e-008 3.14159" Scale="1.5 1 1.5" Tag="" WorldPos="11.25 0 -2.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3508" Name="wall_welder_wood_197" Rotation="1.5708 -2.26498e-006 -1.5708" Scale="1 0.65 1" Tag="" WorldPos="11.25 3.75 -12.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="1037" Name="wall_default_34" Rotation="-3.14159 -8.73527e-008 -3.14159" Scale="1 1 1" Tag="" WorldPos="1 0 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1044" Name="wall_welder_wood_134" Rotation="-1.58614 0.791276 3.13721" Scale="1 1 1" Tag="" WorldPos="0.25 0.103123 -2.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1034" Name="wall_welder_wood_127" Rotation="-3.14159 7.00486e-011 -3.14159" Scale="1 1 1" Tag="" WorldPos="-0.25 0 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3520" Name="wall_welder_wood_302" Rotation="-0.164383 -1.5708 2.53518e-006" Scale="1 1 1" Tag="" WorldPos="-1.87779 0 -2.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="1011" Name="wall_welder_stone_15" Rotation="3.14159 -8.74228e-008 3.14159" Scale="1.5 1 1.5" Tag="" WorldPos="11.25 0 -6.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="3515" Name="wall_default_85" Rotation="-3.14159 -8.73527e-008 -3.14159" Scale="1 1 1" Tag="" WorldPos="-3 0 -2" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="9" Group="0" ID="14" Name="floor_dirt_mould_pile_1" Rotation="0 0 0" Scale="1 1 1" Tag="" WorldPos="0.75 0 -5.875" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="3676" Name="ceiling_corner_concave_short_19" Rotation="0 2.14577e-006 4.76837e-007" Scale="1 1 1" Tag="" WorldPos="10.2343 4 -15.1537" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3092" Name="wall_welder_wood_195" Rotation="1.5708 -1.3112e-007 -1.5708" Scale="1 1.25 1" Tag="" WorldPos="11.25 0 -7" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3498" Name="wall_welder_wood_103" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="1 1 1" Tag="" WorldPos="11.25 0 -7" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="3669" Name="ceiling_concave_67" Rotation="3.14159 1.5708 3.14159" Scale="1.2 1 1" Tag="" WorldPos="-5.5 4 -11.6936" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3502" Name="wall_welder_wood_107" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="1 1 1" Tag="" WorldPos="11.25 0 -8" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3501" Name="wall_welder_wood_106" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="1 1 1" Tag="" WorldPos="11.25 0 -8.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3514" Name="wall_welder_wood_298" Rotation="1.5708 -2.26498e-006 -1.5708" Scale="1 0.65 1" Tag="" WorldPos="11.25 3.75 -15.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="37" Group="0" ID="3675" Name="ceiling_concave_short_9" Rotation="0 -1.74846e-007 0" Scale="1 1 1" Tag="" WorldPos="7.99205 4 -16.3728" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="3488" Name="wall_default_82" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="0.75 1 1" Tag="" WorldPos="11.5 0 -8.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="3116" Name="ceiling_concave_65" Rotation="0 1.74846e-007 0" Scale="1 1 1" Tag="" WorldPos="5 4 -16.3584" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3546" Name="wall_welder_wood_309" Rotation="3.08306 8.74228e-008 3.14159" Scale="1 1 1" Tag="" WorldPos="-5.22521 0 -3.00865" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1005" Name="wall_welder_wood_110" Rotation="-1.57147 -1.57045 -3.14092" Scale="1 1 1" Tag="" WorldPos="11 3.5 -15.9834" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3499" Name="wall_welder_wood_104" Rotation="1.5708 -2.26498e-006 -1.5708" Scale="1 0.75 1" Tag="" WorldPos="11.25 0 -9.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3497" Name="wall_welder_wood_102" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="1 1 1" Tag="" WorldPos="11.25 0 -9.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="3118" Name="ceiling_concave_66" Rotation="0 1.74846e-007 0" Scale="1 1 1" Tag="" WorldPos="1 4 -16.3584" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3544" Name="wall_welder_wood_307" Rotation="2.94429 1.51799e-007 1.58006" Scale="1 1 1" Tag="" WorldPos="-5.22521 0.153037 -4.69534" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3545" Name="wall_welder_wood_308" Rotation="2.60626 1.25435e-007 2.86416" Scale="1 1 1" Tag="" WorldPos="-5.22521 0.0251205 -4.42755" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3504" Name="wall_welder_wood_141" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="1 1 1" Tag="" WorldPos="11.25 0 -10" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="3541" Name="wall_default_86" Rotation="1.55358 1.5708 1.55358" Scale="1 1 1" Tag="" WorldPos="-5.47521 0 -4.51533" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3505" Name="wall_welder_wood_142" Rotation="-1.57077 -1.42186 1.57077" Scale="1 1 1" Tag="" WorldPos="11.25 0 -10.7307" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3654" Name="wall_welder_wood_336" Rotation="-1.5708 0.000466007 3.14159" Scale="1 1.34968 1" Tag="" WorldPos="-5.23013 0.25 -6.50181" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="3670" Name="ceiling_corner_concave_short_18" Rotation="0.0409426 1.5708 0.0409426" Scale="1 1 1" Tag="" WorldPos="-4.25523 4 -15.1139" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3649" Name="wall_welder_wood_332" Rotation="1.64003 -1.5708 0.00067273" Scale="1 1 1" Tag="" WorldPos="-0.975606 3.5 -15.9834" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3543" Name="wall_welder_wood_306" Rotation="1.57443 0 3.14159" Scale="1 1 1" Tag="" WorldPos="-5.22521 0.141074 -6.53717" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3542" Name="wall_welder_wood_305" Rotation="2.93814 0.00208578 3.14116" Scale="1 1 1" Tag="" WorldPos="-5.22521 0 -6.14318" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="37" Group="0" ID="3674" Name="ceiling_concave_short_8" Rotation="0 -1.74846e-007 0" Scale="1 1 1" Tag="" WorldPos="-2 4 -16.3728" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3506" Name="wall_welder_wood_143" Rotation="-1.57075 -1.4981 1.57074" Scale="1 1 1" Tag="" WorldPos="11.25 0 -11.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3655" Name="wall_welder_wood_337" Rotation="-1.57005 1.26423 -1.57018" Scale="1.23283 1.05939 1" Tag="" WorldPos="-5.20737 0.130074 -6.9828" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="3489" Name="wall_default_83" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="0.75 1 1" Tag="" WorldPos="11.5 0 -11.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3507" Name="wall_welder_wood_196" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="1 1 1" Tag="" WorldPos="11.25 0 -12.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3503" Name="wall_welder_wood_140" Rotation="1.5708 -2.26498e-006 -1.5708" Scale="1 0.65 1" Tag="" WorldPos="11.25 0 -12.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3510" Name="wall_welder_wood_199" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="1 1 1" Tag="" WorldPos="11.25 0 -13" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="3656" Name="wall_default_91" Rotation="0.00231026 1.57031 0.00230985" Scale="1.34968 1 1" Tag="" WorldPos="-5.48013 0 -9.20116" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3511" Name="wall_welder_wood_200" Rotation="1.5708 -1.49659 -1.5708" Scale="1 1 1" Tag="" WorldPos="11.25 0 -14" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3653" Name="wall_welder_wood_335" Rotation="1.56999 1.3069 1.5701" Scale="1.25125 1.04815 1" Tag="" WorldPos="-5.23431 0 -10.5508" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="3494" Name="wall_default_84" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="0.75 1 1" Tag="" WorldPos="11.5 0 -14.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3512" Name="wall_welder_wood_296" Rotation="-1.5708 -1.45408 1.5708" Scale="1 1 1" Tag="" WorldPos="11.25 0 -14.4729" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3652" Name="wall_welder_wood_334" Rotation="1.57172 -0.161781 -8.21085e-005" Scale="1.00325 1.3418 1" Tag="" WorldPos="-4.29081 0.133324 -11.9005" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="73" Group="0" ID="3686" Name="pillar_bridge_top_1" Rotation="-0.632763 -1.5708 0.632763" Scale="1 1 1" Tag="" WorldPos="6.5 0 -15.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3651" Name="wall_welder_wood_333" Rotation="1.56815 1.51322 1.56819" Scale="1.34024 1.0039 1" Tag="" WorldPos="-5.10513 0 -11.2257" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3665" Name="wall_welder_wood_341" Rotation="-1.5708 0.000345262 3.14159" Scale="1 1 1" Tag="" WorldPos="-5.23013 0.25 -11.857" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1007" Name="wall_welder_wood_112" Rotation="1.57147 1.57045 0.000672795" Scale="1 1 1" Tag="" WorldPos="7 0.25 -16.1084" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3666" Name="wall_welder_wood_342" Rotation="-1.57009 1.05691 -1.57018" Scale="1 1 1" Tag="" WorldPos="-5.20737 0.130074 -12.2134" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3513" Name="wall_welder_wood_297" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="1 1 1" Tag="" WorldPos="11.25 0 -15.4249" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1008" Name="wall_welder_wood_113" Rotation="3.52124e-007 -0.000345349 7.97368e-007" Scale="1 1 1" Tag="" WorldPos="7.5 0 -15.9834" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3509" Name="wall_welder_wood_198" Rotation="1.5708 -2.26498e-006 -1.5708" Scale="1 0.65 1" Tag="" WorldPos="11.25 0 -15.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1003" Name="wall_welder_wood_108" Rotation="-3.71983e-005 -0.00034334 0.108942" Scale="1 1 1" Tag="" WorldPos="9 0 -15.9834" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1004" Name="wall_welder_wood_109" Rotation="3.52124e-007 -0.000345349 7.97368e-007" Scale="1 1 1" Tag="" WorldPos="9.25 0 -15.9834" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="3496" Name="wall_welder_stone_43" Rotation="-2.53518e-006 -1.5708 -2.53518e-006" Scale="1 1 1" Tag="" WorldPos="11.0232 0 -15.7989" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="1006" Name="wall_welder_wood_111" Rotation="3.52124e-007 -0.000345349 7.97368e-007" Scale="1 1 1" Tag="" WorldPos="10.5 0 -15.9834" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="1009" Name="wall_default_31" Rotation="5.90542e-007 -0.000345262 7.97368e-007" Scale="1 1 1" Tag="" WorldPos="9 0 -16.3584" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="73" Group="0" ID="3687" Name="pillar_bridge_top_2" Rotation="-0.632763 -1.5708 0.632763" Scale="1 1 1" Tag="" WorldPos="-0.5 0 -15.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="72" Group="0" ID="3681" Name="pillar_bridge_1" Rotation="0 -1.74846e-007 0" Scale="2.25 1 1.5" Tag="" WorldPos="3 0 -16.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3646" Name="wall_welder_wood_329" Rotation="-4.49426e-005 -0.000342413 0.131527" Scale="1 1 1" Tag="" WorldPos="-1.47561 0 -15.9834" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="3667" Name="wall_default_92" Rotation="0.00231034 1.57045 0.00230975" Scale="1 1 1" Tag="" WorldPos="-5.48013 0 -13.857" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="73" Group="0" ID="3688" Name="pillar_bridge_top_3" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="6.5 0 -17.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3648" Name="wall_welder_wood_331" Rotation="1.64697 -0.000344448 -0.012324" Scale="1 1 1" Tag="" WorldPos="-2.97561 0.446577 -16.2622" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3664" Name="wall_welder_wood_340" Rotation="1.57002 1.10838 1.5701" Scale="1 1 1" Tag="" WorldPos="-5.23431 0 -14.857" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3663" Name="wall_welder_wood_339" Rotation="1.57148 -0.12002 -8.21085e-005" Scale="1 1 1" Tag="" WorldPos="-4.29081 0.133324 -15.857" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="3645" Name="wall_default_90" Rotation="5.90542e-007 -0.000345262 7.97368e-007" Scale="1 1 1" Tag="" WorldPos="-2.97561 0 -16.3584" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3662" Name="wall_welder_wood_338" Rotation="1.56816 1.43927 1.56819" Scale="1 1 1" Tag="" WorldPos="-5.10513 0 -15.357" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="73" Group="0" ID="3689" Name="pillar_bridge_top_4" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="-0.5 0 -17.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="3647" Name="wall_welder_wood_330" Rotation="1.57147 1.57045 0.000672795" Scale="1 1 1" Tag="" WorldPos="-4.97561 0.25 -16.1084" />
+            </StaticObjects>
+            <Primitives />
+            <Decals />
+            <Entities />
+            <Misc />
+            <StaticObjectCombos />
+        </MapContents>
+    </MapData>
+</Level>

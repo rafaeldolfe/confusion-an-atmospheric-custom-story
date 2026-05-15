@@ -1,0 +1,72 @@
+<Entity>
+    <EditorSession>
+        <Performance CamClipPlanes="0.05 1000" LightsActive="true" PSActive="true" ShowFog="true" ShowSkybox="true" WorldReflection="true" />
+        <ViewportConfig BGColor="0.2 0.2 0.2 1" GAmbientLight="true" GPointLight="true" GridSnap="false" GridSnapSeparation="0.25" SelectedViewport="0" UsingEnlargedViewport="false">
+            <Viewport CameraPosition="0 0 180" CameraTarget="0 0 0" CameraZoom="0" GridHeight="0" GridPlane="2" Preset="0" RenderMode="1" ShowAxes="true" ShowGrid="true" UsingLTCam="false" />
+            <Viewport CameraPosition="180 0 0" CameraTarget="0 0 0" CameraZoom="0" GridHeight="0" GridPlane="0" Preset="1" RenderMode="1" ShowAxes="true" ShowGrid="true" UsingLTCam="false" />
+            <Viewport CameraPosition="0 180 0" CameraTarget="0 0 0" CameraZoom="0" GridHeight="0" GridPlane="1" Preset="2" RenderMode="1" ShowAxes="true" ShowGrid="true" UsingLTCam="false" />
+            <Viewport CameraPosition="-12.0986 6.01093 0.59007" CameraTarget="0.0348045 1.96878 1.63141" CameraZoom="1.36013" GridHeight="0" GridPlane="1" Preset="3" RenderMode="0" ShowAxes="true" ShowGrid="true" UsingLTCam="false" />
+        </ViewportConfig>
+    </EditorSession>
+    <ModelData>
+        <Entities />
+        <Mesh Filename="C:/Program Files (x86)/Games/Amnesia - The Dark Descent/CustomTestModels/pipe_broken_part/pipe_broken_part_test.dae">
+            <SubMesh Active="true" ID="0" Material="" Name="pPipe2" Rotation="0 0 0" Scale="1 1 1" SubMeshID="0" Tag="" WorldPos="0 0 0" />
+            <SubMesh Active="true" ID="1" Material="" Name="pCylinder2" Rotation="0 0 0" Scale="1 1 1" SubMeshID="1" Tag="" WorldPos="0 0 0" />
+        </Mesh>
+        <Bones />
+        <Shapes>
+            <BodyShape Active="true" ID="3" Name="Shape_1" RelativeRotation="0 0 0" RelativeScale="3.51457 1 3.51457" RelativeTranslation="-0.0963747 -3.7118 0.190943" Rotation="0 0 0" Scale="3.51457 1 3.51457" ShapeType="Cylinder" Tag="" WorldPos="-0.0121782 0 0.135126" />
+            <BodyShape Active="true" ID="7" Name="Shape_2" RelativeRotation="0 0 0" RelativeScale="0.381554 3.35 2.67363" RelativeTranslation="2.69456 -1.45337 0.183897" Rotation="0 0 0" Scale="0.381554 3.35 2.67363" ShapeType="Box" Tag="" WorldPos="2.77876 2.25843 0.128079" />
+            <BodyShape Active="true" ID="8" Name="Shape_3" RelativeRotation="0 -0.934129 0" RelativeScale="0.381554 3.35 2.67363" RelativeTranslation="1.45512 -1.45337 2.35378" Rotation="0 -0.934129 0" Scale="0.381554 3.35 2.67363" ShapeType="Box" Tag="" WorldPos="1.53932 2.25843 2.29796" />
+            <BodyShape Active="true" ID="9" Name="Shape_4" RelativeRotation="-3.14159 -1.28176 -3.14159" RelativeScale="0.381554 3.35 2.67363" RelativeTranslation="-0.978158 -1.45337 2.71478" Rotation="-3.14159 -1.28176 -3.14159" Scale="0.381554 3.35 2.67363" ShapeType="Box" Tag="" WorldPos="-0.893961 2.25843 2.65896" />
+            <BodyShape Active="true" ID="10" Name="Shape_5" RelativeRotation="-3.14159 -0.26354 -3.14159" RelativeScale="0.381554 3.35 2.67363" RelativeTranslation="-2.69456 -1.45337 0.819679" Rotation="-3.14159 -0.26354 -3.14159" Scale="0.381554 3.35 2.67363" ShapeType="Box" Tag="" WorldPos="-2.61036 2.25843 0.763861" />
+            <BodyShape Active="true" ID="11" Name="Shape_6" RelativeRotation="-3.14159 0.691572 -3.14159" RelativeScale="0.381554 3.35 2.67363" RelativeTranslation="-2.21104 -1.45337 -1.71525" Rotation="-3.14159 0.691572 -3.14159" Scale="0.381554 3.35 2.67363" ShapeType="Box" Tag="" WorldPos="-2.12684 2.25843 -1.77106" />
+            <BodyShape Active="true" ID="12" Name="Shape_7" RelativeRotation="-3.14159 1.51826 -3.14159" RelativeScale="0.381554 3.35 2.67363" RelativeTranslation="-0.207555 -1.45337 -2.73426" Rotation="-3.14159 1.51826 -3.14159" Scale="0.381554 3.35 2.67363" ShapeType="Box" Tag="" WorldPos="-0.123358 2.25843 -2.79008" />
+            <BodyShape Active="true" ID="13" Name="Shape_8" RelativeRotation="-2.38419e-007 0.746666 7.15256e-007" RelativeScale="0.381554 3.35 2.67363" RelativeTranslation="2.0118 -1.45337 -1.84981" Rotation="-2.38419e-007 0.746666 7.15256e-007" Scale="0.381554 3.35 2.67363" ShapeType="Box" Tag="" WorldPos="2.09599 2.25843 -1.90563" />
+            <BodyShape Active="true" ID="14" Name="Shape_9" RelativeRotation="3.01521 -0.231877 -2.63651" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="-2.69456 0.558576 0.819679" Rotation="3.01521 -0.231877 -2.63651" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="-2.61036 4.27038 0.763861" />
+            <BodyShape Active="true" ID="15" Name="Shape_10" RelativeRotation="2.99914 0.527495 -2.73777" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="-2.5551 0.680843 -1.47287" Rotation="2.99914 0.527495 -2.73777" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="-2.4709 4.39264 -1.52869" />
+            <BodyShape Active="true" ID="16" Name="Shape_11" RelativeRotation="-2.04355 1.52259 -2.0971" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="-0.471625 1.10445 -2.72483" Rotation="-2.04355 1.52259 -2.0971" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="-0.387429 4.81625 -2.78064" />
+            <BodyShape Active="true" ID="17" Name="Shape_12" RelativeRotation="0.0529267 0.575462 0.109887" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="1.94663 1.10445 -1.57291" Rotation="0.0529267 0.575462 0.109887" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="2.03083 4.81625 -1.62873" />
+            <BodyShape Active="true" ID="18" Name="Shape_13" RelativeRotation="0.0457985 -0.248013 0.0698145" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="2.24903 1.10445 0.893816" Rotation="0.0457985 -0.248013 0.0698145" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="2.33322 4.81625 0.837999" />
+            <BodyShape Active="true" ID="19" Name="Shape_14" RelativeRotation="0.147264 -1.26352 -0.0593943" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="0.537112 1.10445 2.66763" Rotation="0.147264 -1.26352 -0.0593943" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="0.621309 4.81625 2.61181" />
+            <BodyShape Active="true" ID="20" Name="Shape_15" RelativeRotation="3.02618 -1.17515 -2.95396" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="-1.28292 1.10445 2.66763" Rotation="3.02618 -1.17515 -2.95396" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="-1.19872 4.81625 2.61181" />
+            <BodyShape Active="true" ID="21" Name="Shape_16" RelativeRotation="2.69034 -1.4016 -2.03275" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="-1.28292 2.20004 2.73426" Rotation="2.69034 -1.4016 -2.03275" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="-1.19872 5.91184 2.67844" />
+            <BodyShape Active="true" ID="22" Name="Shape_17" RelativeRotation="-0.327994 -0.999722 0.903639" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="0.744358 2.61314 2.21361" Rotation="-0.327994 -0.999722 0.903639" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="0.828555 6.32494 2.15779" />
+            <BodyShape Active="true" ID="23" Name="Shape_18" RelativeRotation="-0.179199 0.21518 0.586149" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="1.90389 2.61314 -0.281502" Rotation="-0.179199 0.21518 0.586149" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="1.98808 6.32494 -0.33732" />
+            <BodyShape Active="true" ID="24" Name="Shape_19" RelativeRotation="-0.417312 1.12671 0.244001" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="0.369841 2.61314 -2.38332" Rotation="-0.417312 1.12671 0.244001" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="0.454038 6.32494 -2.43914" />
+            <BodyShape Active="true" ID="25" Name="Shape_20" RelativeRotation="-0.417312 1.12671 0.244001" RelativeScale="0.381554 1.5 2.67363" RelativeTranslation="-0.432972 2.61314 -2.38332" Rotation="-0.417312 1.12671 0.244001" Scale="0.381554 1.5 2.67363" ShapeType="Box" Tag="" WorldPos="-0.348776 6.32494 -2.43914" />
+            <BodyShape Active="true" ID="26" Name="Shape_21" RelativeRotation="1.21195 0.247672 0.51184" RelativeScale="0.381554 1.5 3.45121" RelativeTranslation="1.55327 3.48719 -0.660304" Rotation="1.21195 0.247672 0.51184" Scale="0.381554 1.5 3.45121" ShapeType="Box" Tag="" WorldPos="1.63747 7.19899 -0.716122" />
+            <BodyShape Active="true" ID="27" Name="Shape_22" RelativeRotation="0.138161 -0.389376 0.576762" RelativeScale="0.381554 2.1 3.45121" RelativeTranslation="0.77289 3.7118 1.32479" Rotation="0.138161 -0.389376 0.576762" Scale="0.381554 2.1 3.45121" ShapeType="Box" Tag="" WorldPos="0.857087 7.4236 1.26897" />
+        </Shapes>
+        <Bodies>
+            <Body Active="true" AngularDamping="0" BlocksSound="false" BuoyancyDensityMul="1" CanAttachCharacter="false" CollideCharacter="true" CollideNonCharacter="true" ContinuousCollision="true" HasGravity="false" ID="28" LinearDamping="0" Mass="0" Material="Metal" MaxAngularSpeed="0" MaxLinearSpeed="0" Name="Body_1" PushedByCharacterGravity="false" Rotation="0 0 0" Scale="1 1 1" Tag="" UseSurfaceEffects="true" Volatile="false" WorldPos="0.0841964 3.7118 -0.0558175">
+                <Shape ID="27" />
+                <Shape ID="26" />
+                <Shape ID="25" />
+                <Shape ID="24" />
+                <Shape ID="23" />
+                <Shape ID="22" />
+                <Shape ID="21" />
+                <Shape ID="20" />
+                <Shape ID="19" />
+                <Shape ID="18" />
+                <Shape ID="17" />
+                <Shape ID="16" />
+                <Shape ID="15" />
+                <Shape ID="14" />
+                <Shape ID="13" />
+                <Shape ID="12" />
+                <Shape ID="11" />
+                <Shape ID="10" />
+                <Shape ID="9" />
+                <Shape ID="8" />
+                <Shape ID="7" />
+                <Shape ID="3" />
+            </Body>
+        </Bodies>
+        <Joints />
+        <Animations />
+    </ModelData>
+    <UserDefinedVariables EntitySubType="" EntityType="StaticProp" />
+</Entity>

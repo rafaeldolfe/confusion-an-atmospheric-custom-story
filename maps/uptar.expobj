@@ -1,0 +1,1639 @@
+<Level>
+    <MapData FogActive="false" FogColor="1 1 1 1" FogCulling="true" FogEnd="20" FogFalloffExp="1" FogStart="0" GlobalDecalMaxTris="300" Name="" SkyBoxActive="false" SkyBoxColor="1 1 1 1" SkyBoxTexture="">
+        <MapContents>
+            <FileIndex_StaticObjects NumOfFiles="88">
+                <File Id="0" Path="static_objects/dungeonbase/wall/door_frame.dae" />
+                <File Id="1" Path="static_objects/dungeonbase/wall/door_way.dae" />
+                <File Id="2" Path="static_objects/dungeonbase/wall/default_extension_diagonal.dae" />
+                <File Id="3" Path="static_objects/dungeonbase/wall/default_extension_arch.dae" />
+                <File Id="4" Path="static_objects/dungeonbase/wall/default_extension.dae" />
+                <File Id="5" Path="static_objects/dungeonbase/wall/default_cell_window02.dae" />
+                <File Id="6" Path="static_objects/dungeonbase/wall/default_cell_window.dae" />
+                <File Id="7" Path="static_objects/dungeonbase/wall/default_broken02.dae" />
+                <File Id="8" Path="static_objects/dungeonbase/wall/default_broken03.dae" />
+                <File Id="9" Path="static_objects/dungeonbase/floor/dirt_mould_pile.dae" />
+                <File Id="10" Path="static_objects/dungeonbase/floor/floor_to_dirt.dae" />
+                <File Id="11" Path="static_objects/dungeonbase/wall/default_broken.dae" />
+                <File Id="12" Path="static_objects/dungeonbase/wall/corridor_graves.dae" />
+                <File Id="13" Path="static_objects/dungeonbase/wall/corridor_arched_fence_metal.dae" />
+                <File Id="14" Path="static_objects/dungeonbase/wall/corner_convex_round_short_extension.dae" />
+                <File Id="15" Path="static_objects/dungeonbase/stairs/default.dae" />
+                <File Id="16" Path="static_objects/dungeonbase/special/welder_sewer_stone01.dae" />
+                <File Id="17" Path="static_objects/dungeonbase/special/arched_roof_12x12.dae" />
+                <File Id="18" Path="static_objects/dungeonbase/special/destroyed_elevator.dae" />
+                <File Id="19" Path="static_objects/decals/pebbles03.dae" />
+                <File Id="20" Path="static_objects/dungeonbase/special/hub_decoration.dae" />
+                <File Id="21" Path="static_objects/dungeonbase/special/hub_platform.dae" />
+                <File Id="22" Path="static_objects/dungeonbase/special/hub_top.dae" />
+                <File Id="23" Path="static_objects/dungeonbase/special/menu_door.dae" />
+                <File Id="24" Path="static_objects/dungeonbase/special/menu_tunnel.dae" />
+                <File Id="25" Path="static_objects/cellarbase/pillar/wood_short.dae" />
+                <File Id="26" Path="static_objects/dungeonbase/wall/corner_concave_round_short_broken.dae" />
+                <File Id="27" Path="static_objects/dungeonbase/special/round_tube_extension.dae" />
+                <File Id="28" Path="static_objects/dungeonbase/special/torture_nave_spiral_section_ceiling.dae" />
+                <File Id="29" Path="static_objects/dungeonbase/special/wall_wood_boards_bent.dae" />
+                <File Id="30" Path="static_objects/dungeonbase/special/transept_level_ceiling_hole.dae" />
+                <File Id="31" Path="static_objects/dungeonbase/special/wall_sewer02.dae" />
+                <File Id="32" Path="static_objects/dungeonbase/special/wall_corridor_addon01.dae" />
+                <File Id="33" Path="static_objects/dungeonbase/special/wall_corridor_addon02.dae" />
+                <File Id="34" Path="static_objects/dungeonbase/special/wall_sewer01.dae" />
+                <File Id="35" Path="static_objects/dungeonbase/ceiling/default.dae" />
+                <File Id="36" Path="static_objects/dungeonbase/wall/default02_short.dae" />
+                <File Id="37" Path="static_objects/dungeonbase/ceiling/concave_short.dae" />
+                <File Id="38" Path="static_objects/dungeonbase/ceiling/concave.dae" />
+                <File Id="39" Path="static_objects/dungeonbase/ceiling/concave_broken.dae" />
+                <File Id="40" Path="static_objects/dungeonbase/wall/default_short.dae" />
+                <File Id="41" Path="static_objects/dungeonbase/wall/default.dae" />
+                <File Id="42" Path="static_objects/dungeonbase/ceiling/corner_concave_short.dae" />
+                <File Id="43" Path="static_objects/dungeonbase/wall/welder_wood_top.dae" />
+                <File Id="44" Path="static_objects/dungeonbase/wall/welder_wood.dae" />
+                <File Id="45" Path="static_objects/dungeonbase/wall/welder_stone.dae" />
+                <File Id="46" Path="static_objects/debris/rock/stone_large02_brown.dae" />
+                <File Id="47" Path="static_objects/dungeonbase/ceiling/corner_convex_short.dae" />
+                <File Id="48" Path="static_objects/debris/rock/stone_large01_brown.dae" />
+                <File Id="49" Path="static_objects/debris/dungeon_cave_in/dungeon_cave_in.dae" />
+                <File Id="50" Path="static_objects/debris/wood/plank_2.5m.dae" />
+                <File Id="51" Path="static_objects/debris/wood/plank01_4.5m.dae" />
+                <File Id="52" Path="static_objects/debris/wood/plank02_4.5m.dae" />
+                <File Id="53" Path="static_objects/decals/damaged_cellarbase_wood_floor01.dae" />
+                <File Id="54" Path="static_objects/decals/damaged_cellarbase_wood_floor02.dae" />
+                <File Id="55" Path="static_objects/dungeonbase/ceiling/concave_window.dae" />
+                <File Id="56" Path="static_objects/cellarbase/wall/welder.dae" />
+                <File Id="57" Path="static_objects/dungeonbase/wall/corner_concave.dae" />
+                <File Id="58" Path="static_objects/decals/pebbles04.dae" />
+                <File Id="59" Path="static_objects/decals/pebbles02.dae" />
+                <File Id="60" Path="static_objects/debris/rock/stone_small01_brown.dae" />
+                <File Id="61" Path="static_objects/dungeonbase/ceiling/corner_concave_round.dae" />
+                <File Id="62" Path="static_objects/decals/cobweb_01.dae" />
+                <File Id="63" Path="static_objects/decals/cobweb_02.dae" />
+                <File Id="64" Path="static_objects/decals/cracks_brown01.dae" />
+                <File Id="65" Path="static_objects/decals/cracks_brown02.dae" />
+                <File Id="66" Path="static_objects/debris/rock/stone_med02_brown.dae" />
+                <File Id="67" Path="static_objects/dungeonbase/ceiling/default_broken.dae" />
+                <File Id="68" Path="static_objects/debris/rock/stone_med01_brown.dae" />
+                <File Id="69" Path="static_objects/machine/pipes/thick_open_pipe01.dae" />
+                <File Id="70" Path="static_objects/castlebase/special/cistern_pipe_oil.dae" />
+                <File Id="71" Path="static_objects/dungeonbase/wall/corner_concave_large.dae" />
+                <File Id="72" Path="static_objects/cellarbase/floor/dirt_pile.dae" />
+                <File Id="73" Path="static_objects/dungeonbase/wall/door_way_arched.dae" />
+                <File Id="74" Path="static_objects/dungeonbase/wall/door_frame_arched.dae" />
+                <File Id="75" Path="static_objects/machine/pipes/thick_three_cross.dae" />
+                <File Id="76" Path="static_objects/dungeonbase/wall/corridor_extension_2m_welder.dae" />
+                <File Id="77" Path="static_objects/dungeonbase/wall/corner_concave_extension_diagonal.dae" />
+                <File Id="78" Path="static_objects/machine/pipes/thick_straight_medium.dae" />
+                <File Id="79" Path="static_objects/cisternbase/special/falling_water.dae" />
+                <File Id="80" Path="static_objects/cisternbase/special/falling_water_extension.dae" />
+                <File Id="81" Path="static_objects/machine/pipes/thick_straight_short.dae" />
+                <File Id="82" Path="static_objects/machine/pipes/thin_straight_long.dae" />
+                <File Id="83" Path="static_objects/machine/pipes/thick_bend_short.dae" />
+                <File Id="84" Path="static_objects/machine/pipes/thick_four_cross01.dae" />
+                <File Id="85" Path="static_objects/decals/pebbles01.dae" />
+                <File Id="86" Path="static_objects/machine/pipes/thick_bend.dae" />
+                <File Id="87" Path="static_objects/machine/pipes/thick_four_cross02.dae" />
+            </FileIndex_StaticObjects>
+            <FileIndex_Entities NumOfFiles="83">
+                <File Id="0" Path="entities/door/level_dungeon/level_dungeon.ent" />
+                <File Id="1" Path="entities/container/barrel01/barrel01.ent" />
+                <File Id="2" Path="entities/container/vase01/vase01.ent" />
+                <File Id="3" Path="entities/container/wood_box01/wood_box01.ent" />
+                <File Id="4" Path="entities/container/wood_box_small01/wood_box_small01.ent" />
+                <File Id="5" Path="entities/container/barrel01/barrel01_pieces.ent" />
+                <File Id="6" Path="entities/storage/shelf_no_back/shelf_no_back.ent" />
+                <File Id="7" Path="entities/storage/basket/basket.ent" />
+                <File Id="8" Path="entities/ration/bag_small/bag_small.ent" />
+                <File Id="9" Path="entities/ration/bag02/bag02.ent" />
+                <File Id="10" Path="entities/ornament/arabic_statue/arabic_statue_gold.ent" />
+                <File Id="11" Path="entities/ornament/torchholder_empty/torchholder_empty.ent" />
+                <File Id="12" Path="entities/ornament/genie_bottle/genie_bottle.ent" />
+                <File Id="13" Path="entities/ornament/clock_grandfather/clock_grandfather.ent" />
+                <File Id="14" Path="entities/lamp/torch_static01/torch_static01.ent" />
+                <File Id="15" Path="entities/item/tinderbox/tinderbox.ent" />
+                <File Id="16" Path="entities/furniture/chair_wood02/chair_wood02_broken.ent" />
+                <File Id="17" Path="entities/tool/chisel/chisel.ent" />
+                <File Id="18" Path="entities/tool/saw/saw.ent" />
+                <File Id="19" Path="entities/tool/shovel/shovel.ent" />
+                <File Id="20" Path="entities/tool/hammer/hammer.ent" />
+                <File Id="21" Path="entities/tool/plane/plane.ent" />
+                <File Id="22" Path="entities/door/prison/prison.ent" />
+                <File Id="23" Path="entities/equipment/sledge/sledge.ent" />
+                <File Id="24" Path="entities/equipment/brick_pile/brick_pile02.ent" />
+                <File Id="25" Path="entities/item/potion_oil/potion_oil.ent" />
+                <File Id="26" Path="entities/door/prison/prison_unhinged.ent" />
+                <File Id="27" Path="entities/prison/shackles/shackles.ent" />
+                <File Id="28" Path="entities/cloth/cloth_pile/cloth_pile.ent" />
+                <File Id="29" Path="entities/container/wood_box01/wood_box01_breakable.ent" />
+                <File Id="30" Path="entities/furniture/chair_wood/chair_wood.ent" />
+                <File Id="31" Path="entities/equipment/chain_pipe/chain_pipe01.ent" />
+                <File Id="32" Path="entities/furniture/bed_simple/bed_simple_movable.ent" />
+                <File Id="33" Path="entities/equipment/wooden_board/wooden_board01.ent" />
+                <File Id="34" Path="entities/equipment/rope_beam/rope_beam01.ent" />
+                <File Id="35" Path="entities/equipment/rope_pile/rope_pile.ent" />
+                <File Id="36" Path="entities/navigation/sign_cellblock/sign_cellblock_a_chain.ent" />
+                <File Id="37" Path="entities/navigation/sign_cellblock/sign_cellblock_b_chain.ent" />
+                <File Id="38" Path="entities/enemy/servant_grunt/servant_grunt.ent" />
+                <File Id="39" Path="entities/organic/corpse_male/corpse_male.ent" />
+                <File Id="40" Path="entities/prison/cell_bucket/cell_bucket.ent" />
+                <File Id="41" Path="entities/enemy/servant_brute/servant_brute.ent" />
+                <File Id="42" Path="entities/furniture/bed_simple/bed_simple.ent" />
+                <File Id="43" Path="entities/debris/rock/stone_med01_brown.ent" />
+                <File Id="44" Path="entities/debris/wood/wood_beam.ent" />
+                <File Id="45" Path="entities/container/wood_box03/wood_box03.ent" />
+                <File Id="46" Path="entities/container/wood_box02/wood_box02.ent" />
+                <File Id="47" Path="entities/equipment/brick_pile/brick_pile_large.ent" />
+                <File Id="48" Path="entities/item/glass_container/glass_container_oil.ent" />
+                <File Id="49" Path="entities/special/web/web.ent" />
+                <File Id="50" Path="entities/debris/rock/stone_small01_brown.ent" />
+                <File Id="51" Path="entities/special/cistern_breakable_pipe/cistern_breakable_pipe03.ent" />
+                <File Id="52" Path="entities/special/cistern_breakable_pipe/cistern_breakable_pipe01.ent" />
+                <File Id="53" Path="entities/special/cistern_breakable_pipe/cistern_breakable_pipe02.ent" />
+                <File Id="54" Path="entities/technical/block_box/block_box_nonchar.ent" />
+                <File Id="55" Path="entities/statues/armour_rusty/armour_rusty_complete.ent" />
+                <File Id="56" Path="entities/ration/bread_rotten/bread_rotten.ent" />
+                <File Id="57" Path="entities/storage/shelf02/shelf02.ent" />
+                <File Id="58" Path="entities/ration/carcass/carcass.ent" />
+                <File Id="59" Path="entities/ration/rotten_apple/rotten_apple.ent" />
+                <File Id="60" Path="entities/critter/cockroach/cockroach.ent" />
+                <File Id="61" Path="entities/kitchen/butcher_knife/butcher_knife.ent" />
+                <File Id="62" Path="entities/prison/shackles/shackles_single.ent" />
+                <File Id="63" Path="entities/item/note_paper01/note_paper01.ent" />
+                <File Id="64" Path="entities/lamp/hanging_lantern/hanging_lantern_ceiling.ent" />
+                <File Id="65" Path="entities/bottle/wine_row/wine_row.ent" />
+                <File Id="66" Path="entities/bottle/wine_stack/wine_stack.ent" />
+                <File Id="67" Path="entities/door/level_engine/level_engine.ent" />
+                <File Id="68" Path="entities/bottle/wine02/wine02.ent" />
+                <File Id="69" Path="entities/bottle/wine01/wine01.ent" />
+                <File Id="70" Path="entities/lamp/hanging_lantern/hanging_lantern_wall.ent" />
+                <File Id="71" Path="entities/lamp/candlestick_floor/candlestick_floor.ent" />
+                <File Id="72" Path="entities/gameplay/lever_simple01/lever_simple01.ent" />
+                <File Id="73" Path="entities/item/glass_container/glass_container.ent" />
+                <File Id="74" Path="entities/bottle/flask01/flask01.ent" />
+                <File Id="75" Path="entities/door/level_cistern/level_cistern.ent" />
+                <File Id="76" Path="entities/technical/block_box/block_box.ent" />
+                <File Id="77" Path="entities/statues/lion/lion.ent" />
+                <File Id="78" Path="entities/ornament/vase_sumer_big/vase_sumer_big.ent" />
+                <File Id="79" Path="entities/navigation/sign_machine_parts/sign_machine_parts.ent" />
+                <File Id="80" Path="entities/furniture/stove_metal/stove_metal_rust.ent" />
+                <File Id="81" Path="entities/equipment/rope_beam/rope_beam02.ent" />
+                <File Id="82" Path="entities/navigation/sign_cistern_entrance/sign_cistern_entrance_chain.ent" />
+            </FileIndex_Entities>
+            <FileIndex_Decals NumOfFiles="9">
+                <File Id="0" Path="textures/decals/blood_stain_large.mat" />
+                <File Id="1" Path="textures/decals/blood_pool01.mat" />
+                <File Id="2" Path="textures/decals/dirt_stain_large.mat" />
+                <File Id="3" Path="textures/decals/dirt_wall_leaks.mat" />
+                <File Id="4" Path="static_objects/decals/dirt_floor03.mat" />
+                <File Id="5" Path="textures/decals/blood_smear01.mat" />
+                <File Id="6" Path="static_objects/decals/dirt_floor02.mat" />
+                <File Id="7" Path="static_objects/decals/moist_wall01.mat" />
+                <File Id="8" Path="textures/decals/filth_rust.mat" />
+            </FileIndex_Decals>
+            <StaticObjects>
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2187" Name="ceiling_default_39" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="50.25 10 20.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2186" Name="ceiling_default_38" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="54.25 10 20.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2185" Name="ceiling_default_37" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="58.25 10 20.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2180" Name="ceiling_default_32" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="52 10 12.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2181" Name="ceiling_default_33" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="56 10 12.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2184" Name="ceiling_default_36" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="62.25 10 20.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2182" Name="ceiling_default_34" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="60 10 12.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2177" Name="ceiling_default_30" Rotation="3.14159 2.26498e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="51.75 8.2835 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2178" Name="ceiling_default_31" Rotation="3.14159 2.26498e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="48 8.25 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="2165" Name="ceiling_corner_concave_short_13" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="49.25 8 19.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="2133" Name="ceiling_corner_concave_short_9" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="49.25 8 21.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2161" Name="ceiling_concave_46" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="52.5 8 17.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2132" Name="ceiling_concave_38" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="52.5 8 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2176" Name="ceiling_default_29" Rotation="3.14159 2.26498e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="55.5 8.2835 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2171" Name="ceiling_concave_48" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="52.5 8 14.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2160" Name="ceiling_concave_45" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="56.5 8 17.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2131" Name="ceiling_concave_37" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="56.5 8 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="2172" Name="ceiling_corner_concave_short_15" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="49.25 8 13.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2170" Name="ceiling_concave_47" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="56.5 8 14.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2175" Name="ceiling_default_27" Rotation="3.14159 2.26498e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="59.25 8.2835 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2183" Name="ceiling_default_35" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="64 10 12.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="2148" Name="ceiling_corner_concave_short_11" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="49.25 8 11.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2159" Name="ceiling_concave_44" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="60.5 8 17.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2130" Name="ceiling_concave_36" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="60.5 8 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2146" Name="ceiling_concave_41" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="52.5 8 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2169" Name="ceiling_concave_43" Rotation="3.14159 -2.63058e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="60.5 8 14.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2174" Name="ceiling_default_22" Rotation="3.14159 2.26498e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="63 8.2835 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2145" Name="ceiling_concave_40" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="56.5 8 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="2157" Name="ceiling_corner_concave_short_12" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="63.75 8 19.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="2129" Name="ceiling_corner_concave_short_8" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="63.75 8 21.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2122" Name="wall_corridor_extension_2m_welder_16" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="53 6 18.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2144" Name="ceiling_concave_39" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="60.5 8 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2121" Name="wall_corridor_extension_2m_welder_15" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="53 6 14.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2804" Name="ceiling_default_48" Rotation="-3.14159 2.26498e-006 3.14159" Scale="0.675 0.01 1" Tag="" WorldPos="46.5405 6 16.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="2168" Name="ceiling_corner_concave_short_14" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="63.75 8 13.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2190" Name="ceiling_concave_42" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="65 8 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2803" Name="ceiling_default_47" Rotation="-3.14159 2.26498e-006 3.14159" Scale="1 0.00999999 1" Tag="" WorldPos="43.25 6 16.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="2142" Name="ceiling_corner_concave_short_10" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="63.75 8 11.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2119" Name="wall_corridor_extension_2m_welder_13" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="59.75 6 18.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2120" Name="wall_corridor_extension_2m_welder_14" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="59.75 6 14.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2802" Name="ceiling_default_46" Rotation="-3.14159 2.26498e-006 3.14159" Scale="1 0.00999999 1" Tag="" WorldPos="39.25 6 16.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2095" Name="wall_default_extension_arch_10" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="50.5 4 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2104" Name="wall_corridor_extension_2m_welder_9" Rotation="3.14159 -1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="53 4 18.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2082" Name="wall_default_extension_4" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="48 4 20.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2094" Name="wall_default_extension_arch_9" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="54.5 4 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="2794" Name="ceiling_corner_concave_short_16" Rotation="0 -1.5708 0" Scale="1.065 1 1" Tag="" WorldPos="47.25 4 17.705" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2080" Name="wall_default_extension_2" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="48 4 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2105" Name="wall_corridor_extension_2m_welder_10" Rotation="3.14159 1.57079 3.14159" Scale="1 1 1" Tag="" WorldPos="53 4 14.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="2792" Name="ceiling_corner_concave_short_7" Rotation="0 6.99382e-007 0" Scale="1 1 1.065" Tag="" WorldPos="47.25 4 15.0425" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2776" Name="ceiling_concave_60" Rotation="3.14159 -6.75532e-007 3.14159" Scale="1 1 1" Tag="" WorldPos="44 4 19" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="2448" Name="wall_welder_stone_9" Rotation="-1.5708 -8.74228e-008 -3.14159" Scale="1 1 1" Tag="" WorldPos="53 3.5 18.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2093" Name="wall_default_extension_arch_8" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="58.5 4 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2081" Name="wall_default_extension_3" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="48 4 12.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2107" Name="wall_corridor_extension_2m_welder_12" Rotation="3.14159 -1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="59.75 4 18.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2100" Name="wall_corridor_extension_2m_welder_5" Rotation="-0.0359352 -1.5708 -3.10566" Scale="1 1 1" Tag="" WorldPos="59.75 4 18.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2801" Name="ceiling_default_45" Rotation="2.42267 1.5708 2.42267" Scale="1 0.01 1" Tag="" WorldPos="35.25 6 16.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2778" Name="ceiling_concave_62" Rotation="0 4.76995e-008 0" Scale="1 1 1" Tag="" WorldPos="44 4 13.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2700" Name="wall_welder_wood_283" Rotation="-1.58507 -1.5708 -3.12732" Scale="1 1 1" Tag="" WorldPos="48 3.5 14.1074" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2766" Name="wall_welder_wood_235" Rotation="-1.58485 1.5708 3.12754" Scale="1 1 1" Tag="" WorldPos="44 3.5 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2106" Name="wall_corridor_extension_2m_welder_11" Rotation="3.14159 -2.02656e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="59.75 4 14.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2083" Name="wall_default_extension_5" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="50.5 4 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2085" Name="wall_default_extension_arch_2" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="54.5 4 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2775" Name="ceiling_concave_59" Rotation="3.14159 -6.75532e-007 3.14159" Scale="1 1 1" Tag="" WorldPos="40 4 19" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="2450" Name="wall_welder_stone_24" Rotation="-1.5708 -8.74228e-008 -3.14159" Scale="1 1 1" Tag="" WorldPos="59.75 3.5 18.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2692" Name="wall_welder_wood_277" Rotation="1.55653 -1.5708 0.0142709" Scale="1 1 1" Tag="" WorldPos="44 3.5 14.0585" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2092" Name="wall_default_extension_arch_7" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="62.5 4 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2777" Name="ceiling_concave_61" Rotation="0 4.76995e-008 0" Scale="1 1 1" Tag="" WorldPos="40 4 13.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2086" Name="wall_default_extension_arch_3" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="58.5 4 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2759" Name="wall_welder_wood_229" Rotation="-1.58485 1.5708 3.12754" Scale="1 1 1" Tag="" WorldPos="40 3.5 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2103" Name="wall_corridor_extension_2m_welder_8" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="53 2 18.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2091" Name="wall_default_extension_arch_6" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="65 4 20.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2800" Name="ceiling_default_44" Rotation="2.42267 1.5708 2.42267" Scale="1 0.00999999 1" Tag="" WorldPos="33.25 6 12.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2684" Name="wall_welder_wood_271" Rotation="-1.58507 -1.5708 -3.12732" Scale="1 1 1" Tag="" WorldPos="40 3.5 14.0738" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2189" Name="wall_default_extension_arch_11" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="65 4 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2102" Name="wall_corridor_extension_2m_welder_7" Rotation="3.14159 1.57079 3.14159" Scale="1 1 1" Tag="" WorldPos="53 2 14.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2774" Name="ceiling_concave_58" Rotation="3.14159 -6.75532e-007 3.14159" Scale="1 1 1" Tag="" WorldPos="36 4 19" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="37" Group="0" ID="2733" Name="ceiling_concave_short_5" Rotation="0 -2.35438e-006 0" Scale="0.75 1 1" Tag="" WorldPos="37.25 4 13.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2087" Name="wall_default_extension_arch_4" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="62.5 4 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="3" Group="0" ID="2088" Name="wall_default_extension_arch_5" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="65 4 12.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="37" Group="0" ID="2732" Name="ceiling_concave_short_4" Rotation="0 -1.5708 0" Scale="0.625 1 1" Tag="" WorldPos="36.5 4 13.1255" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="47" Group="0" ID="2729" Name="ceiling_corner_convex_short_7" Rotation="0 4.76995e-008 0" Scale="1 1 1" Tag="" WorldPos="35.5 4 14.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2752" Name="wall_welder_wood_223" Rotation="-1.58485 1.5708 3.12754" Scale="1 1 1" Tag="" WorldPos="36 3.5 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="35" Group="0" ID="2799" Name="ceiling_default_43" Rotation="2.42267 1.5708 2.42267" Scale="1 0.00999999 1" Tag="" WorldPos="33.25 6 8.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2101" Name="wall_corridor_extension_2m_welder_6" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="59.75 2 14.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2676" Name="wall_welder_wood_265" Rotation="-1.5708 2.23317e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="36.1426 3.5 14.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="38" Group="0" ID="2714" Name="ceiling_concave_54" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="36.5 4 10.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="42" Group="0" ID="2773" Name="ceiling_corner_concave_short_6" Rotation="3.14159 -6.75532e-007 3.14159" Scale="1 1 1" Tag="" WorldPos="32.75 4 17.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="80" Group="0" ID="1977" Name="special_falling_water_extension_1" Rotation="0 1.74846e-007 0" Scale="1 1 1" Tag="" WorldPos="66.5 3.25 26.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2763" Name="wall_welder_wood_232" Rotation="1.50329 -1.5708 0.0675029" Scale="1 1 1" Tag="" WorldPos="48 0.25 18.758" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="77" Group="0" ID="2047" Name="wall_corner_concave_extension_diagonal_1" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="50.25 0 20.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2038" Name="wall_default_55" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="50.5 0 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2070" Name="wall_corridor_extension_2m_welder_2" Rotation="0 -3.14159 0" Scale="1 1 1" Tag="" WorldPos="53 0 18.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="40" Group="0" ID="2026" Name="wall_default_short_10" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="48 0 19.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="40" Group="0" ID="2031" Name="wall_default_short_11" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="48 0 21.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="2795" Name="wall_welder_stone_35" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="47.9801 0 18.4602" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="40" Group="0" ID="2039" Name="wall_default_56" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="53.5 0 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2767" Name="wall_welder_wood_236" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="47.5 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="1" Group="0" ID="2024" Name="wall_door_way_10" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="0" Group="0" ID="1547" Name="wall_door_frame_6" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="1" Group="0" ID="2789" Name="wall_door_way_11" Rotation="-3.11552 -1.5708 3.11552" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="2451" Name="wall_welder_stone_25" Rotation="-1.5708 -8.74228e-008 -3.14159" Scale="1 1 1" Tag="" WorldPos="53 -0.16287 18.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2761" Name="wall_default_69" Rotation="-3.14159 2.22202e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="46 0 19" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2756" Name="wall_welder_wood_226" Rotation="1.50329 -1.5708 0.0675029" Scale="1 1 1" Tag="" WorldPos="44 0.25 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2765" Name="wall_welder_wood_234" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="46 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2595" Name="wall_welder_wood_217" Rotation="-1.58485 1.5708 3.12754" Scale="1 1 1" Tag="" WorldPos="32 3.5 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2764" Name="wall_welder_wood_233" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="45.75 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="73" Group="0" ID="2362" Name="wall_door_way_arched_2" Rotation="3.14159 -8.74228e-008 3.14159" Scale="1 1 1" Tag="" WorldPos="56.5 0 22.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2069" Name="wall_corridor_extension_2m_welder_1" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="53 0 14.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="74" Group="0" ID="2361" Name="wall_door_frame_arched_2" Rotation="3.14159 -8.74228e-008 3.14159" Scale="1 1 1" Tag="" WorldPos="56.5 0 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2762" Name="wall_welder_wood_231" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="44.5 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="2796" Name="wall_welder_stone_36" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.0218 0 14.2812" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2699" Name="wall_welder_wood_282" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="47.5 4.9969e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="40" Group="0" ID="2025" Name="wall_default_short_9" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="48 0 13.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2760" Name="wall_welder_wood_230" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="43.5 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2698" Name="wall_welder_wood_281" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="46.25 3.90411e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2701" Name="wall_welder_wood_284" Rotation="1.57158 1.5708 0.000785565" Scale="1 1 1" Tag="" WorldPos="44 0.25 14.1061" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2697" Name="wall_welder_wood_280" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="46 3.68556e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="77" Group="0" ID="2048" Name="wall_corner_concave_extension_diagonal_2" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="50.25 0 12.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2702" Name="wall_default_77" Rotation="5.08529e-007 -2.2205e-006 1.32002e-007" Scale="1 1 1" Tag="" WorldPos="46 0 13.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="2453" Name="wall_welder_stone_27" Rotation="-2.39553 -1.5708 -2.31686" Scale="1 0.9 1" Tag="" WorldPos="56.25 -0.178122 14.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="40" Group="0" ID="2040" Name="wall_default_57" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="59.5 0 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2696" Name="wall_welder_wood_279" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="44.5 2.37421e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2073" Name="wall_corridor_extension_2m_welder_4" Rotation="3.14159 1.57079 3.14159" Scale="1 1 1" Tag="" WorldPos="59.75 0 18.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="2449" Name="wall_welder_stone_23" Rotation="3.14159 -8.74228e-008 3.14159" Scale="1 1 1" Tag="" WorldPos="59.75 0 18.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2754" Name="wall_default_68" Rotation="-3.14159 2.22202e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="42 0 19" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2758" Name="wall_welder_wood_228" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="42 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2757" Name="wall_welder_wood_227" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="41.75 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2691" Name="wall_welder_wood_276" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="43.5 4.9969e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2749" Name="wall_welder_wood_220" Rotation="1.50329 -1.5708 0.0675029" Scale="1 1 1" Tag="" WorldPos="40 0.25 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="2452" Name="wall_welder_stone_26" Rotation="-1.5708 -8.74228e-008 -3.14159" Scale="1 1 1" Tag="" WorldPos="59.75 -0.200236 18.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="76" Group="0" ID="2071" Name="wall_corridor_extension_2m_welder_3" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="59.75 0 14.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2034" Name="wall_default_41" Rotation="0 6.99382e-007 0" Scale="1 1 1" Tag="" WorldPos="50.5 0 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2755" Name="wall_welder_wood_225" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="40.5 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2690" Name="wall_welder_wood_275" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="42.25 3.90411e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="40" Group="0" ID="2372" Name="wall_default_62" Rotation="-2.44777e-006 -2.67026e-006 2.44776e-006" Scale="1 1 1" Tag="" WorldPos="53.5 0 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2689" Name="wall_welder_wood_274" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="42 3.68556e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2694" Name="wall_default_76" Rotation="5.08529e-007 -2.2205e-006 1.32002e-007" Scale="1 1 1" Tag="" WorldPos="42 0 13.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="73" Group="0" ID="2369" Name="wall_door_way_arched_3" Rotation="1.74846e-007 -4.56174e-006 -1.74846e-007" Scale="1 1 1" Tag="" WorldPos="56.5 0 10.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2693" Name="wall_welder_wood_278" Rotation="-1.57001 1.5708 -3.14081" Scale="1 1 1" Tag="" WorldPos="40 0.25 14.1061" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2753" Name="wall_welder_wood_224" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="39.5 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="2454" Name="wall_welder_stone_28" Rotation="-2.39553 -1.5708 -2.31686" Scale="1 1 1" Tag="" WorldPos="60.25 -0.178122 14.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2061" Name="wall_default_58" Rotation="3.14159 -1.9789e-006 3.14159" Scale="1 1 1" Tag="" WorldPos="62.5 0 22.8487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="74" Group="0" ID="2370" Name="wall_door_frame_arched_3" Rotation="1.74846e-007 -4.56174e-006 -1.74846e-007" Scale="1 1 1" Tag="" WorldPos="56.5 0 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="77" Group="0" ID="2059" Name="wall_corner_concave_extension_diagonal_4" Rotation="0 -1.5708 0" Scale="1 1 1.1" Tag="" WorldPos="63 0 20.5987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2668" Name="wall_welder_wood_259" Rotation="-1.9913 2.23317e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="36.0744 1.83914 10.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2863" Name="wall_welder_wood_293" Rotation="1.5708 0.199691 -1.5708" Scale="1 1 1" Tag="" WorldPos="36.8645 2.58545 6.25909" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2688" Name="wall_welder_wood_273" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="40.5 2.37421e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2865" Name="wall_welder_wood_295" Rotation="1.5708 0.199691 -1.5708" Scale="1 1 1" Tag="" WorldPos="36.8684 2.405 6.25909" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2683" Name="wall_welder_wood_270" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="39.5 3.80481e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2862" Name="wall_welder_wood_292" Rotation="1.5708 -0.0323527 -1.5708" Scale="1 1 1" Tag="" WorldPos="36.8607 2.33808 6.25909" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2747" Name="wall_default_67" Rotation="-3.14159 2.22202e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="38 0 19" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2751" Name="wall_welder_wood_222" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="38 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2750" Name="wall_welder_wood_221" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="37.75 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="40" Group="0" ID="2373" Name="wall_default_63" Rotation="-2.44777e-006 -2.67026e-006 2.44776e-006" Scale="1 1 1" Tag="" WorldPos="59.5 0 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2864" Name="wall_welder_wood_294" Rotation="1.5708 0.199691 -1.5708" Scale="1 1 1" Tag="" WorldPos="36.8675 2.21411 6.25909" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2062" Name="wall_default_59" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="65 0 20.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2858" Name="wall_welder_wood_288" Rotation="1.5708 -0.0323527 -1.5708" Scale="1 1 1" Tag="" WorldPos="36.8607 2.0636 6.25909" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2682" Name="wall_welder_wood_269" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="38.25 2.71202e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2596" Name="wall_welder_wood_218" Rotation="1.50329 -1.5708 0.0675029" Scale="1 1 1" Tag="" WorldPos="36 0.25 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="73" Group="0" ID="2193" Name="wall_door_way_arched_1" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="64.75 0 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2681" Name="wall_welder_wood_268" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="38 2.49347e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="77" Group="0" ID="2056" Name="wall_corner_concave_extension_diagonal_3" Rotation="0 1.35106e-006 0" Scale="1.1 1 1" Tag="" WorldPos="63 0 12.0987" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="74" Group="0" ID="2192" Name="wall_door_frame_arched_1" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="65 0 16.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2686" Name="wall_default_75" Rotation="5.08529e-007 -2.2205e-006 1.32002e-007" Scale="1 1 1" Tag="" WorldPos="38 0 13.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2748" Name="wall_welder_wood_219" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="36.5 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2685" Name="wall_welder_wood_272" Rotation="1.57158 1.5708 0.000785612" Scale="1 1 1" Tag="" WorldPos="36 0.25 14.1061" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2861" Name="wall_welder_wood_291" Rotation="1.5708 -0.0323527 -1.5708" Scale="1 1 1" Tag="" WorldPos="36.8607 1.60826 6.25909" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2064" Name="wall_default_60" Rotation="0 1.35106e-006 0" Scale="1 1 1" Tag="" WorldPos="62.5 0 9.84871" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2591" Name="wall_welder_wood_213" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="35.5 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2680" Name="wall_welder_wood_267" Rotation="5.10942e-007 -2.21896e-006 1.31948e-007" Scale="1 1 1" Tag="" WorldPos="36.5 1.18212e-007 14.125" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="45" Group="0" ID="2787" Name="wall_welder_stone_34" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="36.2158 0 14.044" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2067" Name="wall_default_61" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="65 0 12.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2675" Name="wall_welder_wood_264" Rotation="1.62373 -1.5708 -1.62373" Scale="1 1 1" Tag="" WorldPos="36.125 2.22205e-007 13.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2678" Name="wall_default_74" Rotation="1.58859 -1.5708 -1.58859" Scale="1 1 1" Tag="" WorldPos="36.5 0 12.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2674" Name="wall_welder_wood_263" Rotation="1.62373 -1.5708 -1.62373" Scale="1 1 1" Tag="" WorldPos="36.125 2.23299e-007 12.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2673" Name="wall_welder_wood_262" Rotation="1.62373 -1.5708 -1.62373" Scale="1 1 1" Tag="" WorldPos="36.125 2.23517e-007 12.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="41" Group="0" ID="2597" Name="wall_default_66" Rotation="-3.14159 2.22202e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="34 0 19" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2592" Name="wall_welder_wood_214" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="34 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2677" Name="wall_welder_wood_266" Rotation="1.5708 -2.23304e-006 9.09218e-008" Scale="1 1 1" Tag="" WorldPos="36.1646 0.25 10.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2593" Name="wall_welder_wood_215" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="33.75 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2672" Name="wall_welder_wood_261" Rotation="1.62373 -1.5708 -1.62373" Scale="1 1 1" Tag="" WorldPos="36.125 2.2483e-007 10.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="79" Group="0" ID="1976" Name="special_falling_water_1" Rotation="0 1.74846e-007 0" Scale="1 1 1" Tag="" WorldPos="69 0 23.3487" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2667" Name="wall_welder_wood_258" Rotation="-1.5708 -0.642325 1.5708" Scale="1 1 1" Tag="" WorldPos="36.0853 2.22205e-007 9.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2855" Name="wall_welder_wood_285" Rotation="-1.5708 -1.44254 1.5708" Scale="1 1 1" Tag="" WorldPos="36.8386 0 8.69916" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2856" Name="wall_welder_wood_286" Rotation="-1.5708 -1.41801 1.57319" Scale="1 1 1" Tag="" WorldPos="36.8501 0 8.4329" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2594" Name="wall_welder_wood_216" Rotation="-3.14159 2.22352e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="32.5 0 18.75" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2857" Name="wall_welder_wood_287" Rotation="-1.5708 -1.35243 1.57319" Scale="1 1 1" Tag="" WorldPos="36.7898 0 8.14663" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2860" Name="wall_welder_wood_290" Rotation="1.5708 -1.29416 -1.5708" Scale="1 1 1" Tag="" WorldPos="36.8607 0 7.85605" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="0" Group="0" ID="2851" Name="wall_door_frame_7" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="36.5 0 8.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2666" Name="wall_welder_wood_257" Rotation="1.5708 -1.21099 -1.5708" Scale="1 1 1" Tag="" WorldPos="36.1088 2.23299e-007 8.5" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2859" Name="wall_welder_wood_289" Rotation="1.5708 -1.24729 -1.5684" Scale="1 1 1" Tag="" WorldPos="36.8108 0 7.61922" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="1" Group="0" ID="2850" Name="wall_door_way_7" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="36.25 0 8.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2665" Name="wall_welder_wood_256" Rotation="-1.51786 -1.5708 1.51786" Scale="1 1 1" Tag="" WorldPos="36.1047 2.23517e-007 8.25" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="59" Group="0" ID="2825" Name="pebbles02_2" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="32.6696 0 14.5178" />
+                <StaticObject CastShadows="true" Collides="true" FileIndex="44" Group="0" ID="2669" Name="wall_welder_wood_260" Rotation="1.5708 -2.23304e-006 9.09218e-008" Scale="1 1 1" Tag="" WorldPos="36.1215 0.25 6.25" />
+            </StaticObjects>
+            <Primitives>
+                <Plane Active="true" AlignToWorldCoords="true" CastShadows="false" Collides="true" Corner1UV="9.7 4.85" Corner2UV="9.7 1.45" Corner3UV="13.25 1.45" Corner4UV="13.25 4.85" EndCorner="17.75 0 17" Group="0" ID="2076" Material="C:/Program Files/Amnesia - The Dark Descent/redist/static_objects/dungeonbase/floor/gigantic_stones.mat" Name="Plane" Rotation="0 0 0" Scale="1 1 1" StartCorner="0 0 0" Tag="" TextureAngle="0" TileAmount="0.2 1 0.2" TileOffset="0 0 0" WorldPos="48.5 0 7.25" />
+                <Plane Active="true" AlignToWorldCoords="true" CastShadows="false" Collides="true" Corner1UV="12.3 -0.897541" Corner2UV="19.4 -0.9" Corner3UV="19.4029 7.6" Corner4UV="12.3029 7.60246" EndCorner="21.25 0 17.75" Group="0" ID="2545" Material="C:/Program Files/Amnesia - The Dark Descent/redist/static_objects/dungeonbase/dungeonbase_wall_tileable.mat" Name="Plane_2" Rotation="0 -1.57045 0" Scale="1 1 1" StartCorner="0 0 0" Tag="" TextureAngle="0" TileAmount="0.4 1 0.4" TileOffset="0 0 0" WorldPos="48.5 0 -2.25" />
+            </Primitives>
+            <Decals />
+            <Entities>
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.155 0.155 0.155 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2232" Name="PointLight_10" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="51.5 7 20.5987" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.155 0.155 0.155 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2223" Name="PointLight_9" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="51.5 7 20.5987" />
+                <Sound Active="true" Group="0" ID="2379" MaxDistance="5" MinDistance="1" Name="Sound_22" Rotation="0 0 0" Scale="1 1 1" SoundEntityFile="sounds/general/general_bat.snt" Tag="" UseDefault="true" Volume="1" WorldPos="60 8.25 15.0987" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.155 0.155 0.155 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2233" Name="PointLight_18" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="56.5 7 20.5987" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.155 0.155 0.155 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2237" Name="PointLight_22" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="51.5 7 12.0987" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.155 0.155 0.155 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2231" Name="PointLight_17" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="51.5 7 12.0987" />
+                <Sound Active="true" Group="0" ID="2847" MaxDistance="5" MinDistance="1" Name="Sound_28" Rotation="0 0 0" Scale="1 1 1" SoundEntityFile="sounds/general/general_chain_rattle.snt" Tag="" UseDefault="true" Volume="1" WorldPos="38.5 8 16.75" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.155 0.155 0.155 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2228" Name="PointLight_14" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="60.75 7 20.5987" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.155 0.155 0.155 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2234" Name="PointLight_19" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="60.75 7 20.5987" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.155 0.155 0.155 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2236" Name="PointLight_21" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="56.5 7 12.0987" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.155 0.155 0.155 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2230" Name="PointLight_16" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="56.5 7 12.0987" />
+                <ParticleSystem Active="true" Color="1 1 1 1" FadeAtDistance="true" File="C:/Program Files/Amnesia - The Dark Descent/redist/particles/ps_area_fog_xlarge.ps" Group="0" ID="2209" MaxFadeDistanceEnd="110" MaxFadeDistanceStart="100" MinFadeDistanceEnd="1" MinFadeDistanceStart="2" Name="ParticleSystem_38" Rotation="0 0 0" Scale="1 1 1" Tag="" WorldPos="54 5.5 18.3487" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.155 0.155 0.155 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2229" Name="PointLight_15" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="60.75 7 12.0987" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.155 0.155 0.155 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2235" Name="PointLight_20" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="60.75 7 12.0987" />
+                <ParticleSystem Active="true" Color="1 1 1 1" FadeAtDistance="true" File="C:/Program Files/Amnesia - The Dark Descent/redist/particles/ps_area_fog_xlarge.ps" Group="0" ID="2211" MaxFadeDistanceEnd="110" MaxFadeDistanceStart="100" MinFadeDistanceEnd="1" MinFadeDistanceStart="2" Name="ParticleSystem_40" Rotation="0 0 0" Scale="1 1 1" Tag="" WorldPos="58.75 5.5 14.5987" />
+                <Entity Active="true" FileIndex="82" Group="0" ID="2460" Name="sign_cistern_entrance_chain_1" Rotation="3.14159 1.5708 0" Scale="0.75 0.75 0.4" Tag="" WorldPos="52.75 3.75 16.3487">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="IsAffectedByDecal" Value="true" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="true" FileIndex="70" Group="0" ID="2204" Name="hanging_lantern_wall_4" Rotation="3.14159 -2.38498e-008 3.14159" Scale="1 1 1" Tag="" WorldPos="53.5 3 18.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Lit" Value="false" />
+                        <Var Name="ConnectedLight" Value="" />
+                        <Var Name="ConnectionLightAmount" Value="1" />
+                        <Var Name="ConnectionLightUseOnColor" Value="true" />
+                        <Var Name="ConnectionLightUseSpec" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="Sign" Group="0" ID="2461" Mesh="" Name="TheMachinery" Rotation="0 0 0" Scale="0.477879 0.658777 1.20707" Tag="" WorldPos="53 2.75 16.3487">
+                    <UserVariables>
+                        <Var Name="TextCat" Value="Signs" />
+                        <Var Name="TextEntry" Value="TheMachinery" />
+                    </UserVariables>
+                </Area>
+                <Entity Active="true" FileIndex="81" Group="0" ID="2459" Name="rope_beam02_1" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="59.75 3.5 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="ContainedItem" Value="None" />
+                        <Var Name="DisableBreakable" Value="false" />
+                        <Var Name="IsInsanityVision" Value="false" />
+                        <Var Name="VisionMaxSanity" Value="30" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="true" FileIndex="76" Group="0" ID="2900" Name="Sound_Steam" Rotation="-1.58064 1.5708 1.56096" Scale="1 1 1" Tag="" WorldPos="42.9618 3.20568 16.8337">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="ContainedItem" Value="None" />
+                        <Var Name="DisableBreakable" Value="false" />
+                        <Var Name="IsInsanityVision" Value="false" />
+                        <Var Name="VisionMaxSanity" Value="30" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="true" FileIndex="79" Group="0" ID="2435" Name="sign_machine_parts_1" Rotation="0 1.5708 0" Scale="1 1 1.25" Tag="" WorldPos="53.75 2.5 16.3487">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="ContainedItem" Value="None" />
+                        <Var Name="DisableBreakable" Value="false" />
+                        <Var Name="IsInsanityVision" Value="false" />
+                        <Var Name="VisionMaxSanity" Value="30" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="true" FileIndex="70" Group="0" ID="2201" Name="hanging_lantern_wall_1" Rotation="0 1.74846e-007 0" Scale="1 1 1" Tag="" WorldPos="59.25 3 18.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Lit" Value="false" />
+                        <Var Name="ConnectedLight" Value="" />
+                        <Var Name="ConnectionLightAmount" Value="1" />
+                        <Var Name="ConnectionLightUseOnColor" Value="true" />
+                        <Var Name="ConnectionLightUseSpec" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="Script" Group="0" ID="2898" Mesh="" Name="Area_Steam" Rotation="0 0 -1.58008" Scale="0.661476 0.656929 0.578327" Tag="" WorldPos="42.9435 2.93478 16.7809">
+                    <UserVariables>
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="true" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="ItemInteraction" Value="false" />
+                        <Var Name="MaxFocusDistance" Value="-1" />
+                    </UserVariables>
+                </Area>
+                <Entity Active="true" FileIndex="70" Group="0" ID="2202" Name="hanging_lantern_wall_2" Rotation="0 1.74846e-007 0" Scale="1 1 1" Tag="" WorldPos="59.25 3 14.5987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Lit" Value="false" />
+                        <Var Name="ConnectedLight" Value="" />
+                        <Var Name="ConnectionLightAmount" Value="1" />
+                        <Var Name="ConnectionLightUseOnColor" Value="true" />
+                        <Var Name="ConnectionLightUseSpec" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.086 0.086 0.086 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2267" Name="PointLight_30" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="51.5 1.75 20.5987" />
+                <Entity Active="true" FileIndex="76" Group="0" ID="2534" Name="block_box_1" Rotation="3.14159 1.5708 3.14159" Scale="3 3 4" Tag="" WorldPos="50.25 1.5 21.8487">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="ContainedItem" Value="None" />
+                        <Var Name="DisableBreakable" Value="false" />
+                        <Var Name="IsInsanityVision" Value="false" />
+                        <Var Name="VisionMaxSanity" Value="30" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="true" FileIndex="76" Group="0" ID="2535" Name="block_box_2" Rotation="0 0.0112554 0" Scale="3 3 4" Tag="" WorldPos="49 1.5 20.5987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="ContainedItem" Value="None" />
+                        <Var Name="DisableBreakable" Value="false" />
+                        <Var Name="IsInsanityVision" Value="false" />
+                        <Var Name="VisionMaxSanity" Value="30" />
+                    </UserVariables>
+                </Entity>
+                <Billboard Active="true" BillboardColor="0.226 0.207 0.19 0.19" BillboardOffset="0" BillboardSize="0.5 7" BillboardType="FixedAxis" ConnectLight="" Group="0" HaloSourceSize="0.7 1.1 0.3" ID="2815" IsHalo="false" MaterialFile="C:/Program Files/Amnesia - The Dark Descent/redist/billboards/bb_lightyellow_lightray.mat" Name="Billboard_92" Rotation="0.0112295 -1.50659 -2.61799" Tag="" WorldPos="32.5 5.5 14.75" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.086 0.086 0.086 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2268" Name="PointLight_31" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="56.5 1.75 20.5987" />
+                <Billboard Active="true" BillboardColor="0.226 0.207 0.19 0.19" BillboardOffset="0" BillboardSize="1 5" BillboardType="FixedAxis" ConnectLight="" Group="0" HaloSourceSize="0.7 1.1 0.3" ID="2813" IsHalo="false" MaterialFile="C:/Program Files/Amnesia - The Dark Descent/redist/billboards/bb_lightyellow_lightray.mat" Name="Billboard_90" Rotation="0.000896974 -0.638017 -2.60732" Tag="" WorldPos="32.5 5.5 14.5" />
+                <Billboard Active="true" BillboardColor="0.226 0.207 0.19 0.19" BillboardOffset="0" BillboardSize="0.5 3.5" BillboardType="FixedAxis" ConnectLight="" Group="0" HaloSourceSize="0.7 1.1 0.3" ID="2814" IsHalo="false" MaterialFile="C:/Program Files/Amnesia - The Dark Descent/redist/billboards/bb_lightyellow_lightray.mat" Name="Billboard_91" Rotation="3.14082 -0.35792 0.535078" Tag="" WorldPos="32.5 5.5 14.5" />
+                <ParticleSystem Active="true" Color="1 1 1 1" FadeAtDistance="true" File="C:/Program Files/Amnesia - The Dark Descent/redist/particles/ps_area_fog_xlarge.ps" Group="0" ID="2208" MaxFadeDistanceEnd="110" MaxFadeDistanceStart="100" MinFadeDistanceEnd="1" MinFadeDistanceStart="2" Name="ParticleSystem_37" Rotation="0 0 0" Scale="1 1 1" Tag="" WorldPos="54 1.5 18.3487" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.724 0.638 0.552 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2819" Name="PointLight_7" Radius="1" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="32.75 5 14.75" />
+                <Area Active="true" AreaType="Script" Group="0" ID="2899" Mesh="" Name="Area_Steam_Trigger" Rotation="0 0 0" Scale="5.71151 4.05266 5.01281" Tag="" WorldPos="42.2906 2.02633 16.3282">
+                    <UserVariables>
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="true" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="ItemInteraction" Value="false" />
+                        <Var Name="MaxFocusDistance" Value="-1" />
+                    </UserVariables>
+                </Area>
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.086 0.086 0.086 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2266" Name="PointLight_29" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="51.5 1.75 12.0987" />
+                <Area Active="true" AreaType="Flashback" Group="0" ID="2932" Mesh="" Name="job_interview" Rotation="0 0 0" Scale="3 2.5 7.25" Tag="" WorldPos="51.5 1.25 15.875">
+                    <UserVariables>
+                        <Var Name="FlashbackFile" Value="" />
+                        <Var Name="Callback" Value="" />
+                    </UserVariables>
+                </Area>
+                <Entity Active="true" FileIndex="14" Group="0" ID="2846" Name="torch_static01_13" Rotation="2.74181e-006 -2.2205e-006 -1.12919e-012" Scale="1 1 1" Tag="" WorldPos="45.25 1.75 13.75">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Lit" Value="false" />
+                        <Var Name="ConnectedLight" Value="" />
+                        <Var Name="ConnectionLightAmount" Value="1" />
+                        <Var Name="ConnectionLightUseOnColor" Value="true" />
+                        <Var Name="ConnectionLightUseSpec" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Billboard Active="true" BillboardColor="0.226 0.207 0.19 0.19" BillboardOffset="0" BillboardSize="0.5 5" BillboardType="FixedAxis" ConnectLight="" Group="0" HaloSourceSize="0.7 1.1 0.3" ID="2818" IsHalo="false" MaterialFile="C:/Program Files/Amnesia - The Dark Descent/redist/billboards/bb_lightyellow_lightray.mat" Name="Billboard_95" Rotation="0.000780741 -0.395338 -2.60709" Tag="" WorldPos="32.25 5 14.75" />
+                <Billboard Active="true" BillboardColor="0.226 0.207 0.19 0.19" BillboardOffset="0" BillboardSize="1 5" BillboardType="FixedAxis" ConnectLight="" Group="0" HaloSourceSize="0.7 1.1 0.3" ID="2820" IsHalo="false" MaterialFile="C:/Program Files/Amnesia - The Dark Descent/redist/billboards/bb_lightyellow_lightray.mat" Name="Billboard_96" Rotation="3.14082 0.361642 0.534535" Tag="" WorldPos="32.25 5 14.5" />
+                <Billboard Active="true" BillboardColor="0.226 0.207 0.19 0.19" BillboardOffset="0" BillboardSize="1 5" BillboardType="FixedAxis" ConnectLight="" Group="0" HaloSourceSize="0.7 1.1 0.3" ID="2817" IsHalo="false" MaterialFile="C:/Program Files/Amnesia - The Dark Descent/redist/billboards/bb_lightyellow_lightray.mat" Name="Billboard_94" Rotation="0.000780741 -0.395338 -2.60709" Tag="" WorldPos="32.25 5 14.5" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.086 0.086 0.086 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2269" Name="PointLight_32" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="60.75 1.75 20.5987" />
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.086 0.086 0.086 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2242" Name="PointLight_26" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="56.5 1.75 12.0987" />
+                <Entity Active="true" FileIndex="76" Group="0" ID="2376" Name="block_box_sound_02" Rotation="-3.14159 -8.74227e-008 3.14112" Scale="1 1 1" Tag="" WorldPos="69 4 20.8487">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="ContainedItem" Value="None" />
+                        <Var Name="DisableBreakable" Value="false" />
+                        <Var Name="IsInsanityVision" Value="false" />
+                        <Var Name="VisionMaxSanity" Value="30" />
+                    </UserVariables>
+                </Entity>
+                <ParticleSystem Active="true" Color="1 1 1 1" FadeAtDistance="true" File="C:/Program Files/Amnesia - The Dark Descent/redist/particles/ps_area_fog_xlarge.ps" Group="0" ID="2206" MaxFadeDistanceEnd="110" MaxFadeDistanceStart="100" MinFadeDistanceEnd="1" MinFadeDistanceStart="2" Name="ParticleSystem_35" Rotation="0 0 0" Scale="1 1 1" Tag="" WorldPos="58.75 1.5 14.5987" />
+                <Entity Active="true" FileIndex="76" Group="0" ID="2381" Name="block_box_sound_03" Rotation="-3.14159 -8.74227e-008 3.14112" Scale="1 1 1" Tag="" WorldPos="67.75 4 12.8487">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="ContainedItem" Value="None" />
+                        <Var Name="DisableBreakable" Value="false" />
+                        <Var Name="IsInsanityVision" Value="false" />
+                        <Var Name="VisionMaxSanity" Value="30" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="true" FileIndex="14" Group="0" ID="2844" Name="torch_static01_12" Rotation="-3.07379 2.26498e-006 -3.14156" Scale="1 1 1" Tag="" WorldPos="38.75 1.75 19">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Lit" Value="false" />
+                        <Var Name="ConnectedLight" Value="" />
+                        <Var Name="ConnectionLightAmount" Value="1" />
+                        <Var Name="ConnectionLightUseOnColor" Value="true" />
+                        <Var Name="ConnectionLightUseSpec" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <PointLight Active="true" CastShadows="false" DiffuseColor="0.086 0.086 0.086 1" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2265" Name="PointLight_28" Radius="5.5" Rotation="0 0 0" Scale="1 1 1" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Tag="" WorldPos="60.75 1.75 12.0987" />
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2415" Mesh="" Name="PathNodeArea_79" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="51.5 0 19.5987">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2414" Mesh="" Name="PathNodeArea_78" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="53.5 0 19.5987">
+                    <UserVariables />
+                </Area>
+                <Entity Active="true" FileIndex="77" Group="0" ID="2442" Name="lion_1" Rotation="0 1.5708 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="53.5 0 21.5987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="ContainedItem" Value="None" />
+                        <Var Name="DisableBreakable" Value="false" />
+                        <Var Name="IsInsanityVision" Value="false" />
+                        <Var Name="VisionMaxSanity" Value="30" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2413" Mesh="" Name="PathNodeArea_77" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="53.5 0 21.5987">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2397" Mesh="" Name="PathNodeArea_61" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="50 0 17.5987">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PlayerStart" Group="0" ID="2464" Mesh="" Name="PlayerStartArea_4" Rotation="0 0 0" Scale="1 1 1" Tag="" WorldPos="50.75 0 16.3487">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2416" Mesh="" Name="PathNodeArea_80" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="52 0 16.3487">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2412" Mesh="" Name="PathNodeArea_76" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="55.25 0 21.5987">
+                    <UserVariables />
+                </Area>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2513" Name="prison_loc_1" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.349">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="true" FileIndex="22" Group="0" ID="2483" Name="prison_loc" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.349">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2395" Mesh="" Name="PathNodeArea_59" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="48.5 0 16.0987">
+                    <UserVariables />
+                </Area>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2518" Name="prison_loc_6" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2515" Name="prison_loc_3" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2514" Name="prison_loc_2" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2528" Name="prison_loc_16" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2524" Name="prison_loc_12" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2519" Name="prison_loc_7" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2523" Name="prison_loc_11" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2522" Name="prison_loc_10" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2521" Name="prison_loc_9" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2520" Name="prison_loc_8" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2517" Name="prison_loc_5" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2516" Name="prison_loc_4" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2525" Name="prison_loc_13" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2526" Name="prison_loc_14" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2529" Name="prison_loc_17" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2530" Name="prison_loc_18" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2531" Name="prison_loc_19" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2532" Name="prison_loc_20" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="22" Group="0" ID="2527" Name="prison_loc_15" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="48.25 0 16.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="false" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="true" FileIndex="71" Group="0" ID="2213" Name="candlestick_floor_1" Rotation="3.14159 -2.38498e-008 3.14159" Scale="1 1 1" Tag="" WorldPos="56.25 0 20.0987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Lit" Value="false" />
+                        <Var Name="ConnectedLight" Value="" />
+                        <Var Name="ConnectionLightAmount" Value="1" />
+                        <Var Name="ConnectionLightUseOnColor" Value="true" />
+                        <Var Name="ConnectionLightUseSpec" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2398" Mesh="" Name="PathNodeArea_62" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="50 0 15.0987">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2417" Mesh="" Name="PathNodeArea_81" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="55 0 16.5987">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2396" Mesh="" Name="PathNodeArea_60" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="47.5 0 16.0987">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2419" Mesh="" Name="PathNodeArea_83" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="56.5 0 18.5987">
+                    <UserVariables />
+                </Area>
+                <Entity Active="true" FileIndex="72" Group="0" ID="2216" Name="lever_simple01_1" Rotation="-3.14159 4.37114e-008 -3.14159" Scale="1 1 1" Tag="" WorldPos="63.5 1.25 18.5987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="LeverStateChange" />
+                        <Var Name="FullGameSave" Value="true" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="LeverStuck" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="StuckState" Value="Min" />
+                        <Var Name="InteractionDisablesStuck" Value="false" />
+                        <Var Name="OverrideDefaults" Value="false" />
+                        <Var Name="MiddleAngleAmount" Value="-1" />
+                        <Var Name="AutoMoveToAngle" Value="true" />
+                        <Var Name="AutoMoveGoal" Value="Middle" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="true" FileIndex="75" Group="0" ID="2368" Name="prison_locked_01" Rotation="-3.14159 -8.74228e-008 -3.14159" Scale="1.04 1 1" Tag="" WorldPos="56.5 0 22.8487">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="TextEntry" Value="The_Machinery" />
+                        <Var Name="StartPos" Value="" />
+                        <Var Name="MapFile" Value="" />
+                        <Var Name="Locked" Value="true" />
+                        <Var Name="LockedSound" Value="C:/Program Files/Amnesia - The Dark Descent/redist/sounds/door/door_level_metal_locked.snt" />
+                        <Var Name="LockedTextCat" Value="Misc" />
+                        <Var Name="LockedTextEntry" Value="level_locked" />
+                        <Var Name="ShowStats" Value="true" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2411" Mesh="" Name="PathNodeArea_75" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="57.25 0 21.5987">
+                    <UserVariables />
+                </Area>
+                <Entity Active="true" FileIndex="70" Group="0" ID="2203" Name="hanging_lantern_wall_3" Rotation="-2.77824 0.0315661 -1.66123" Scale="1 1 1" Tag="" WorldPos="53.2146 -0.0248752 14.2781">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="true" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Lit" Value="false" />
+                        <Var Name="ConnectedLight" Value="" />
+                        <Var Name="ConnectionLightAmount" Value="1" />
+                        <Var Name="ConnectionLightUseOnColor" Value="true" />
+                        <Var Name="ConnectionLightUseSpec" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2841" Mesh="" Name="PathNodeArea_95" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="45.0482 0 16.6832">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2399" Mesh="" Name="PathNodeArea_63" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="51.75 0 13.3487">
+                    <UserVariables />
+                </Area>
+                <Entity Active="true" FileIndex="47" Group="0" ID="2421" Name="brick_pile_large_3" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="51 0 12.8487">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="IsAffectedByDecal" Value="true" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2400" Mesh="" Name="PathNodeArea_64" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="53.75 0 13.3487">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2418" Mesh="" Name="PathNodeArea_82" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="56.5 0 14.5987">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2409" Mesh="" Name="PathNodeArea_73" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="59 0 19.8487">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2410" Mesh="" Name="PathNodeArea_74" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="59 0 21.5987">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2420" Mesh="" Name="PathNodeArea_84" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="58.5 0 16.5987">
+                    <UserVariables />
+                </Area>
+                <Entity Active="true" FileIndex="77" Group="0" ID="2443" Name="lion_2" Rotation="0 1.5708 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="59.5 0 21.5987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="ContainedItem" Value="None" />
+                        <Var Name="DisableBreakable" Value="false" />
+                        <Var Name="IsInsanityVision" Value="false" />
+                        <Var Name="VisionMaxSanity" Value="30" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2500" Name="brute2_10" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2501" Name="brute2_11" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2502" Name="brute2_12" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2503" Name="brute2_13" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2504" Name="brute2_14" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2505" Name="brute2_15" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2506" Name="brute2_16" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2507" Name="brute2_17" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2508" Name="brute2_18" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2509" Name="brute2_19" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2510" Name="brute2_20" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2492" Name="brute2_2" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2382" Name="brute2" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2491" Name="brute2_1" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2493" Name="brute2_3" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2494" Name="brute2_4" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2495" Name="brute2_5" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2496" Name="brute2_6" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2497" Name="brute2_7" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2498" Name="brute2_8" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="false" FileIndex="41" Group="0" ID="2499" Name="brute2_9" Rotation="3.14159 1.5708 3.14159" Scale="1 1 1" Tag="" WorldPos="43.2734 0 15.9564">
+                    <UserVariables>
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="DisableTriggers" Value="false" />
+                        <Var Name="Hallucination" Value="false" />
+                        <Var Name="HallucinationEndDist" Value="3" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2840" Mesh="" Name="PathNodeArea_94" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="42.7119 0 17.0604">
+                    <UserVariables />
+                </Area>
+                <BoxLight Active="true" BlendFunc="1" CastShadows="false" DiffuseColor="0.379 0 0 0.155" FalloffMap="" FlickerActive="false" FlickerFade="false" FlickerOffColor="0 0 0 1" FlickerOffFadeMaxLength="0" FlickerOffFadeMinLength="0" FlickerOffMaxLength="0" FlickerOffMinLength="0" FlickerOffPS="" FlickerOffRadius="0" FlickerOffSound="" FlickerOnFadeMaxLength="0" FlickerOnFadeMinLength="0" FlickerOnMaxLength="0" FlickerOnMinLength="0" FlickerOnPS="" FlickerOnSound="" Gobo="" GoboAnimFrameTime="0" GoboAnimMode="None" Group="0" ID="2866" Name="BoxLight_1" Radius="1" Rotation="0 0 0" Scale="5 5 5" ShadowResolution="High" ShadowsAffectDynamic="true" ShadowsAffectStatic="true" Size="5 5 5" Tag="" WorldPos="39.0568 2.07434 8.2977" />
+                <Entity Active="true" FileIndex="71" Group="0" ID="2214" Name="candlestick_floor_2" Rotation="3.14159 -2.38498e-008 3.14159" Scale="1 1 1" Tag="" WorldPos="56.25 0 12.5987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Lit" Value="false" />
+                        <Var Name="ConnectedLight" Value="" />
+                        <Var Name="ConnectionLightAmount" Value="1" />
+                        <Var Name="ConnectionLightUseOnColor" Value="true" />
+                        <Var Name="ConnectionLightUseSpec" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2401" Mesh="" Name="PathNodeArea_65" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="53.75 0 11.0987">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2408" Mesh="" Name="PathNodeArea_72" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="61.25 0 19.3487">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2402" Mesh="" Name="PathNodeArea_66" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="56.5 0 11.0987">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2404" Mesh="" Name="PathNodeArea_68" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="59.25 0 13.3487">
+                    <UserVariables />
+                </Area>
+                <Entity Active="true" FileIndex="14" Group="0" ID="2845" Name="torch_static01_11" Rotation="-1.57242 -1.5695 1.57244" Scale="1 1 1" Tag="" WorldPos="36.5 1.75 11.5">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Lit" Value="false" />
+                        <Var Name="ConnectedLight" Value="" />
+                        <Var Name="ConnectionLightAmount" Value="1" />
+                        <Var Name="ConnectionLightUseOnColor" Value="true" />
+                        <Var Name="ConnectionLightUseSpec" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2406" Mesh="" Name="PathNodeArea_70" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="61.5 0 16.5987">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2839" Mesh="" Name="PathNodeArea_93" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="40.2559 0 16.9139">
+                    <UserVariables />
+                </Area>
+                <Entity Active="true" FileIndex="75" Group="0" ID="2371" Name="prison_locked_02" Rotation="2.38419e-007 -4.56174e-006 -2.38419e-007" Scale="1.04 1 1" Tag="" WorldPos="56.5 0 9.59871">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="TextEntry" Value="The_Machinery" />
+                        <Var Name="StartPos" Value="" />
+                        <Var Name="MapFile" Value="" />
+                        <Var Name="Locked" Value="true" />
+                        <Var Name="LockedSound" Value="C:/Program Files/Amnesia - The Dark Descent/redist/sounds/door/door_level_metal_locked.snt" />
+                        <Var Name="LockedTextCat" Value="Misc" />
+                        <Var Name="LockedTextEntry" Value="level_locked" />
+                        <Var Name="ShowStats" Value="true" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="true" FileIndex="78" Group="0" ID="2437" Name="vase_sumer_big_2" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="58.25 0 10.5987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="IsAffectedByDecal" Value="true" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2405" Mesh="" Name="PathNodeArea_69" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="61.5 0 13.5987">
+                    <UserVariables />
+                </Area>
+                <Entity Active="true" FileIndex="78" Group="0" ID="2438" Name="vase_sumer_big_3" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="61.25 0 12.8487">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="IsAffectedByDecal" Value="true" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2407" Mesh="" Name="PathNodeArea_71" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="63.5 0 16.5987">
+                    <UserVariables />
+                </Area>
+                <Entity Active="true" FileIndex="78" Group="0" ID="2436" Name="vase_sumer_big_1" Rotation="0 1.5708 0" Scale="1 1 1" Tag="" WorldPos="62 0 12.5987">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="IsAffectedByDecal" Value="true" />
+                    </UserVariables>
+                </Entity>
+                <Entity Active="true" FileIndex="67" Group="0" ID="2198" Name="level_engine_door_01" Rotation="0 -1.5708 0" Scale="1 1 1" Tag="" WorldPos="65 0 16.3487">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="true" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="TextEntry" Value="The_Machinery" />
+                        <Var Name="StartPos" Value="PlayerStartPosition_1" />
+                        <Var Name="MapFile" Value="The Machinery" />
+                        <Var Name="Locked" Value="true" />
+                        <Var Name="LockedSound" Value="door_level_metal_locked.snt" />
+                        <Var Name="LockedTextCat" Value="Misc" />
+                        <Var Name="LockedTextEntry" Value="level_stuck" />
+                        <Var Name="ShowStats" Value="true" />
+                    </UserVariables>
+                </Entity>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2838" Mesh="" Name="PathNodeArea_92" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="36.5299 0 16.8348">
+                    <UserVariables />
+                </Area>
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2837" Mesh="" Name="PathNodeArea_91" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="33.9323 0 16.1485">
+                    <UserVariables />
+                </Area>
+                <Sound Active="true" Group="0" ID="2377" MaxDistance="5" MinDistance="1" Name="Sound_20" Rotation="0 0 0" Scale="1 1 1" SoundEntityFile="sounds/15/15_wall_crawl.snt" Tag="" UseDefault="true" Volume="1" WorldPos="69 0 17.3487" />
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2836" Mesh="" Name="PathNodeArea_90" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="34.0088 0 13.5557">
+                    <UserVariables />
+                </Area>
+                <Sound Active="true" Group="0" ID="2824" MaxDistance="1" MinDistance="1" Name="Sound_27" Rotation="0 0 0" Scale="1 1 1" SoundEntityFile="sounds/general/general_water_drip_single.snt" Tag="" UseDefault="false" Volume="1" WorldPos="33.25 0 14.5" />
+                <Entity Active="true" FileIndex="22" Group="0" ID="2854" Name="prison_4" Rotation="-0.0049212 1.5708 -0.0049212" Scale="1 1 1" Tag="" WorldPos="36.5 0 8.25">
+                    <UserVariables>
+                        <Var Name="CastShadows" Value="true" />
+                        <Var Name="StaticPhysics" Value="false" />
+                        <Var Name="IsAffectedByDecal" Value="false" />
+                        <Var Name="CallbackFunc" Value="" />
+                        <Var Name="ConnectedProps" Value="" />
+                        <Var Name="ConnectionStateChangeCallback" Value="" />
+                        <Var Name="FullGameSave" Value="false" />
+                        <Var Name="PlayerLookAtCallback" Value="" />
+                        <Var Name="PlayerLookAtCallbackAutoRemove" Value="false" />
+                        <Var Name="PlayerInteractCallback" Value="ItWontBudge" />
+                        <Var Name="PlayerInteractCallbackAutoRemove" Value="false" />
+                        <Var Name="Locked" Value="true" />
+                        <Var Name="OpenAmount" Value="0" />
+                        <Var Name="DisableBreakable" Value="false" />
+                    </UserVariables>
+                </Entity>
+                <Sound Active="true" Group="0" ID="2822" MaxDistance="1" MinDistance="1" Name="Sound_25" Rotation="0 0 0" Scale="1 1 1" SoundEntityFile="sounds/general/general_water_drip_single.snt" Tag="" UseDefault="false" Volume="1" WorldPos="32.5 0 15.5" />
+                <Sound Active="true" Group="0" ID="2821" MaxDistance="1" MinDistance="1" Name="Sound_24" Rotation="0 0 0" Scale="1 1 1" SoundEntityFile="sounds/general/general_water_drip_single.snt" Tag="" UseDefault="false" Volume="1" WorldPos="32.5 0 14.5" />
+                <Sound Active="true" Group="0" ID="2823" MaxDistance="1" MinDistance="1" Name="Sound_26" Rotation="0 0 0" Scale="1 1 1" SoundEntityFile="sounds/general/general_water_drip_single.snt" Tag="" UseDefault="false" Volume="1" WorldPos="32.5 0 13.5" />
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2835" Mesh="" Name="PathNodeArea_89" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="33.8797 0 10.3593">
+                    <UserVariables />
+                </Area>
+                <Sound Active="true" Group="0" ID="2380" MaxDistance="5" MinDistance="1" Name="Sound_23" Rotation="0 0 0" Scale="1 1 1" SoundEntityFile="sounds/17/17_metal_cog.snt" Tag="" UseDefault="true" Volume="0.7" WorldPos="78.75 4 24.0987" />
+                <Area Active="true" AreaType="PathNode" Group="0" ID="2834" Mesh="" Name="PathNodeArea_88" Rotation="0 0 0" Scale="0.5 0.5 0.5" Tag="" WorldPos="33.8322 0 8.08132">
+                    <UserVariables />
+                </Area>
+                <Sound Active="true" Group="0" ID="2378" MaxDistance="5" MinDistance="1" Name="Sound_21" Rotation="0 0 0" Scale="1 1 1" SoundEntityFile="sounds/15/15_amb_tick.snt" Tag="" UseDefault="true" Volume="1" WorldPos="68 -0.25 8.25" />
+            </Entities>
+            <Misc>
+                <Compound Active="true" Group="0" ID="2897" Name="Compound_26" Rotation="0 0 0" Scale="1 1 1" Tag="" WorldPos="43.375 3.42594 15.5">
+                    <Component ID="2893" />
+                    <Component ID="2895" />
+                    <Component ID="2870" />
+                    <Component ID="2896" />
+                    <Component ID="2872" />
+                    <Component ID="2878" />
+                    <Component ID="2885" />
+                    <Component ID="2888" />
+                    <Component ID="2884" />
+                    <Component ID="2876" />
+                    <Component ID="2877" />
+                </Compound>
+                <Compound Active="true" Group="0" ID="2538" Name="Compound_14" Rotation="-3.14159 -1.51588 -3.14159" Scale="1 1 1" Tag="" WorldPos="49.75 1.5 11.3487">
+                    <Component ID="2536" />
+                    <Component ID="2537" />
+                </Compound>
+                <Compound Active="true" Group="0" ID="2544" Name="Compound_24" Rotation="3.14157 1.55194 3.14157" Scale="1 1 1" Tag="" WorldPos="63.5 1.5 21.2423">
+                    <Component ID="2542" />
+                    <Component ID="2543" />
+                </Compound>
+                <Compound Active="true" Group="0" ID="2457" Name="Compound_13" Rotation="0 0 0" Scale="1 1 0.97" Tag="" WorldPos="58.25 -0.164611 18.0987">
+                    <Component ID="2455" />
+                    <Component ID="2456" />
+                </Compound>
+                <Compound Active="true" Group="0" ID="2541" Name="Compound_17" Rotation="3.14159 -0.0188476 -3.14159" Scale="1 1 1" Tag="" WorldPos="63.5 1.5 11.3487">
+                    <Component ID="2539" />
+                    <Component ID="2540" />
+                </Compound>
+                <Compound Active="true" Group="0" ID="2446" Name="Compound_4" Rotation="-3.14159 4.52995e-006 -3.14159" Scale="1 1 1" Tag="" WorldPos="56.5 2.20126e-011 11.0987">
+                    <Component ID="2444" />
+                    <Component ID="2445" />
+                </Compound>
+            </Misc>
+            <StaticObjectCombos />
+        </MapContents>
+    </MapData>
+</Level>

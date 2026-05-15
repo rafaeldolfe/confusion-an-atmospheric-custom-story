@@ -1,0 +1,14 @@
+<Flashback>
+	<Voices>
+	<Voice VoiceSound="flashbacks/fb_female_dragged_01.ogg" EffectSound="fb_sfx_female_dragged" TextCat="Flashbacks" TextEntry="female_dragged_01" />
+	<Voice VoiceSound="flashbacks/fb_female_dragged_02.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="female_dragged_02" />
+	<Voice VoiceSound="flashbacks/fb_female_dragged_03.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="female_dragged_03" />
+	</Voices>
+</Flashback>
+
+
+
+		<Voice VoiceSound="flashbacks_female_dragged_01.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="CH01L03_MapRoom_01" />
+		<Voice VoiceSound="flashbacks_female_dragged_02.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="CH01L03_MapRoom_02" />
+		<Voice VoiceSound="flashbacks_female_dragged_03.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="CH01L03_MapRoom_03" />
+		<Voice VoiceSound="flashbacks_female_dragged_04.ogg" EffectSound="" TextCat="Flashbacks" TextEntry="CH01L03_MapRoom_04" />

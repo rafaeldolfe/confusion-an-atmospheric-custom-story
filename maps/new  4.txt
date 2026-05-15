@@ -1,0 +1,27 @@
+//InsanityArea
+
+void TimerTerrorDrain(string & asTimer)
+{
+	if(GetPlayerSanity() < 35)
+		GiveSanityDamage(0.05f*0.15f, false);
+	else
+		GiveSanityDamage(0.05f*0.5f, false);
+		
+	AddTimer(asTimer, 0.05f, "TimerTerrorDrain");
+}
+
+void BabyCry(string &in asTimer)
+{
+if (asTimer) == ("BabyCry)
+     {
+     PlaySoundAtEntity("Player", "scare_baby_cry.snt", "Player", 0, false);
+     }
+else if (asTimer) == ("ManCry)
+     {
+	 PlaySoundAtEntity("Player", "scare_male_terrified.snt", "Player", 0, false);
+	 }
+else if (asTimer) == ("BruteCry)
+     {
+	 PlaySoundAtEntity("Player", "brute/amb_alert.snt", "Player", 0, false);
+	 }
+}

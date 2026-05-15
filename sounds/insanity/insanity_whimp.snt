@@ -1,0 +1,12 @@
+<SOUNDENTITY>
+  <SOUNDS>
+  	<Main>
+		<Sound File="insanity_whimp01.ogg" />
+		<Sound File="insanity_whimp02.ogg" />
+		<Sound File="insanity_whimp03.ogg" />
+		<Sound File="insanity_whimp04.ogg" />
+		<Sound File="insanity_whimp05.ogg" />
+  	</Main>
+  </SOUNDS>
+  <PROPERTIES Volume="1.0" MinDistance="1" MaxDistance="70" Random="1" Interval="0" FadeEnd="False" FadeStart="False" Stream="False" Loop="False" Use3D="True" Blockable="False" BlockVolumeMul="0.8" Priority="0" />
+</SOUNDENTITY>

@@ -1,0 +1,11 @@
+<Flashback>
+	<Voices>
+	<Voice VoiceSound="flashbacks/William_WorkingPlace_01" EffectSound="fb_sfx_workingplace_machinery" TextCat="Flashbacks" TextEntry="job_workingplace_01" />
+	<Voice VoiceSound="flashbacks/Dedrick_WorkingPlace_01" EffectSound="" TextCat="Flashbacks" TextEntry="job_workingplace_02" />
+	<Voice VoiceSound="flashbacks/William_WorkingPlace_02" EffectSound="" TextCat="Flashbacks" TextEntry="job_workingplace_03" />
+	<Voice VoiceSound="flashbacks/Dedrick_WorkingPlace_02" EffectSound="" TextCat="Flashbacks" TextEntry="job_workingplace_04" />
+	<Voice VoiceSound="flashbacks/William_WorkingPlace_03" EffectSound="" TextCat="Flashbacks" TextEntry="job_workingplace_05" />
+	</Voices>
+</Flashback>
+
+

@@ -1,0 +1,8 @@
+<SOUNDENTITY>
+  <SOUNDS>
+  	<Main>
+		<Sound File="male_scream" />
+  	</Main>
+  </SOUNDS>
+  <PROPERTIES Volume="1.50" MinDistance="20" MaxDistance="120" Random="1" Interval="0" FadeEnd="False" FadeStart="False" Stream="false" Loop="false" Use3D="True" Blockable="True" BlockVolumeMul="0.7" Priority="1" />
+</SOUNDENTITY>

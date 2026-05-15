@@ -1,0 +1,94 @@
+<Entity>
+    <EditorSession>
+        <Performance CamClipPlanes="0.05 1000" LightsActive="true" PSActive="true" ShowFog="true" ShowSkybox="true" WorldReflection="true" />
+        <ViewportConfig BGColor="0.2 0.2 0.2 1" GAmbientLight="true" GPointLight="true" GridSnap="false" GridSnapSeparation="0.25" SelectedViewport="3" UsingEnlargedViewport="true">
+            <Viewport CameraPosition="-0.025 1.025 20" CameraTarget="-0.025 1.025 0" CameraZoom="0.916291" GridHeight="0" GridPlane="2" Preset="0" RenderMode="1" ShowAxes="true" ShowGrid="true" UsingLTCam="true" />
+            <Viewport CameraPosition="20 0 0" CameraTarget="0 0 0" CameraZoom="0.916291" GridHeight="0" GridPlane="0" Preset="1" RenderMode="1" ShowAxes="true" ShowGrid="true" UsingLTCam="true" />
+            <Viewport CameraPosition="0.845 20 -0.11" CameraTarget="0.845 0 -0.11" CameraZoom="0.916291" GridHeight="0" GridPlane="1" Preset="2" RenderMode="1" ShowAxes="true" ShowGrid="true" UsingLTCam="true" />
+            <Viewport CameraPosition="0.457771 1.83235 -3.98208" CameraTarget="0.26942 0.80154 1.22042" CameraZoom="2.243" GridHeight="0" GridPlane="1" Preset="3" RenderMode="0" ShowAxes="true" ShowGrid="true" UsingLTCam="true" />
+        </ViewportConfig>
+    </EditorSession>
+    <ModelData>
+        <Entities />
+        <Mesh Filename="entities/door/castle_arched01/castle_arched01.dae">
+            <SubMesh Active="true" ID="14" Material="" Name="Scene_Root1" Rotation="0 0 0" Scale="1 1 1" SubMeshID="0" Tag="" WorldPos="0 0 0" />
+            <SubMesh Active="true" ID="15" Material="" Name="Door04" Rotation="0 0 0" Scale="1.5 1 1" SubMeshID="1" Tag="" WorldPos="0.113837 0 0" />
+        </Mesh>
+        <Bones />
+        <Shapes>
+            <BodyShape Active="true" ID="3" Name="BodyShape_1_clone_1" RelativeRotation="0 0 0" RelativeScale="0.395969 0.24375 0.05" RelativeTranslation="0 0 -0.127903" Rotation="0 0 0" Scale="0.395969 0.24375 0.05" ShapeType="Box" Tag="" WorldPos="-0.764234 1.04183 -0.131837" />
+            <BodyShape Active="true" ID="4" Name="BodyShape_1_clone_1_clone_1" RelativeRotation="0 0 0" RelativeScale="0.395969 0.24375 0.05" RelativeTranslation="0 0 0.127903" Rotation="0 0 0" Scale="0.395969 0.24375 0.05" ShapeType="Box" Tag="" WorldPos="-0.764234 1.04183 0.123969" />
+            <BodyShape Active="true" ID="6" Name="BodyShape_1_clone_1_clone_2" RelativeRotation="3.14159 1.5708 3.14159" RelativeScale="0.15 0.2 0.025" RelativeTranslation="0 -0.00103551 0" Rotation="3.14159 1.5708 3.14159" Scale="0.15 0.2 0.025" ShapeType="Box" Tag="" WorldPos="0.883123 0.933873 -0.033887" />
+            <BodyShape Active="true" ID="7" Name="BodyShape_1_clone_1_clone_2_clone_1" RelativeRotation="3.14159 1.5708 3.14159" RelativeScale="0.15 0.2 0.025" RelativeTranslation="0 0.754562 0" Rotation="3.14159 1.5708 3.14159" Scale="0.15 0.2 0.025" ShapeType="Box" Tag="" WorldPos="0.883123 1.68947 -0.033887" />
+            <BodyShape Active="true" ID="8" Name="BodyShape_1_clone_1_clone_2_clone_2" RelativeRotation="3.14159 1.5708 3.14159" RelativeScale="0.15 0.2 0.025" RelativeTranslation="0 -0.754562 0" Rotation="3.14159 1.5708 3.14159" Scale="0.15 0.2 0.025" ShapeType="Box" Tag="" WorldPos="0.883123 0.180347 -0.033887" />
+            <BodyShape Active="true" ID="19" Name="Shape_1" RelativeRotation="0 0 0" RelativeScale="2.50205 2.2 0.199714" RelativeTranslation="0.00272299 -0.253815 0.014622" Rotation="0 0 0" Scale="2.50205 2.2 0.199714" ShapeType="Box" Tag="" WorldPos="0.113073 1.12914 0.00554496" />
+            <BodyShape Active="true" ID="20" Name="Shape_2" RelativeRotation="-1.5708 0 0" RelativeScale="1 0.218624 1" RelativeTranslation="-0.222951 0.240005 -0.014622" Rotation="-1.5708 0 0" Scale="1 0.218624 1" ShapeType="Cylinder" Tag="" WorldPos="-0.112601 1.62296 -0.023699" />
+            <BodyShape Active="true" ID="21" Name="Shape_3" RelativeRotation="-1.5708 0 0" RelativeScale="1 0.218624 1" RelativeTranslation="0.222951 0.253815 -0.014622" Rotation="-1.5708 0 0" Scale="1 0.218624 1" ShapeType="Cylinder" Tag="" WorldPos="0.333301 1.63677 -0.023699" />
+        </Shapes>
+        <Bodies>
+            <Body Active="true" AngularDamping="0" BlocksSound="false" BuoyancyDensityMul="1" CanAttachCharacter="false" CollideCharacter="true" CollideNonCharacter="true" ContinuousCollision="false" HasGravity="true" ID="9" LinearDamping="0" Mass="0" Material="Metal" MaxAngularSpeed="0" MaxLinearSpeed="0" Name="Body_1" PushedByCharacterGravity="false" Rotation="0 0 0" Scale="1 1 1" Tag="" UseSurfaceEffects="true" Volatile="false" WorldPos="0.883123 0.934909 -0.033887">
+                <Children>
+                    <Child ID="14" />
+                </Children>
+                <Shape ID="8" />
+                <Shape ID="6" />
+                <Shape ID="7" />
+            </Body>
+            <Body Active="true" AngularDamping="0.2" BlocksSound="true" BuoyancyDensityMul="1" CanAttachCharacter="false" CollideCharacter="true" CollideNonCharacter="true" ContinuousCollision="false" HasGravity="true" ID="23" LinearDamping="0.2" Mass="20" Material="Wood" MaxAngularSpeed="8" MaxLinearSpeed="8" Name="Body_2" PushedByCharacterGravity="false" Rotation="0 0 0" Scale="1 1 1" Tag="" UseSurfaceEffects="true" Volatile="false" WorldPos="-0.764234 1.04183 -0.003934">
+                <Shape ID="3" />
+                <Shape ID="4" />
+            </Body>
+            <Body Active="true" AngularDamping="0.2" BlocksSound="true" BuoyancyDensityMul="1" CanAttachCharacter="false" CollideCharacter="true" CollideNonCharacter="true" ContinuousCollision="false" HasGravity="true" ID="24" LinearDamping="0.2" Mass="20" Material="Wood" MaxAngularSpeed="8" MaxLinearSpeed="8" Name="Body_3" PushedByCharacterGravity="false" Rotation="0 0 0" Scale="1 1 1" Tag="" UseSurfaceEffects="true" Volatile="false" WorldPos="0.11035 1.38296 -0.00907702">
+                <Shape ID="20" />
+                <Shape ID="21" />
+                <Shape ID="19" />
+            </Body>
+        </Bodies>
+        <Joints>
+            <JointHinge Active="true" BreakForce="0" BreakSound="" Breakable="false" CollideBodies="true" ConnectedChildBodyID="-1" ConnectedParentBodyID="9" ID="11" LimitStepCount="0" MaxAngle="90" MaxLimitMaxSpeed="3" MaxLimitMinSpeed="0" MaxLimitSound="" MaxMoveFreq="1.1" MaxMoveFreqSpeed="1.5" MaxMoveSpeed="2" MaxMoveVolume="0.8" MiddleMoveSpeed="1" MiddleMoveVolume="0.8" MinAngle="0" MinLimitMaxSpeed="3" MinLimitMinSpeed="0" MinLimitSound="" MinMoveFreq="0.9" MinMoveFreqSpeed="0.5" MinMoveSpeed="0.1" MinMoveVolume="0.8" MoveSound="joint_door_move.snt" MoveType="Angular" Name="HingeJoint_1" PinDir="0 1 0" Rotation="0 0 0" Scale="1 1 1" StickyMaxLimit="false" StickyMinLimit="false" Stiffness="0" Tag="" WorldPos="1.39844 0.967543 -0.112636" />
+        </Joints>
+        <Animations />
+    </ModelData>
+    <UserDefinedVariables EntitySubType="" EntityType="SwingDoor">
+        <Var Name="Health" Value="100" />
+        <Var Name="Toughness" Value="0" />
+        <Var Name="MaxFocusDistance" Value="0" />
+        <Var Name="MainPhysicsBody" Value="" />
+        <Var Name="ShowMesh" Value="true" />
+        <Var Name="DissolveOnDestruction" Value="false" />
+        <Var Name="DissolveTime" Value="1.0" />
+        <Var Name="EffectsOnSound" Value="" />
+        <Var Name="EffectsOffSound" Value="" />
+        <Var Name="EffectsOnTime" Value="1" />
+        <Var Name="EffectsOffTime" Value="1" />
+        <Var Name="EffectsOffLightColor" Value="0 0 0 0" />
+        <Var Name="EffectsOffLightRadius" Value="-1" />
+        <Var Name="ShowHints" Value="true" />
+        <Var Name="StaticMoveCheckCollision" Value="false" />
+        <Var Name="StaticMoveStartSound" Value="" />
+        <Var Name="StaticMoveStopSound" Value="" />
+        <Var Name="StaticMoveLoopSound" Value="" />
+        <Var Name="RandomizeAnimationStart" Value="true" />
+        <Var Name="MoveMaxSpeed" Value="4" />
+        <Var Name="MoveSlowDownFactor" Value="3" />
+        <Var Name="MoveSpeedFactor" Value="1.0" />
+        <Var Name="MoveThrowImpulse" Value="6.0" />
+        <Var Name="CanInteractWithStaticBody" Value="false" />
+        <Var Name="CloseOnSound" Value="close_door" />
+        <Var Name="CloseOffSound" Value="open_door" />
+        <Var Name="LockOnSound" Value="lock_door" />
+        <Var Name="LockOffSound" Value="unlock_door" />
+        <Var Name="InteractLockedSound" Value="locked_door" />
+        <Var Name="Breakable" Value="true" />
+        <Var Name="DamageMesh1" Value="F:/Amnesia/redist/entities/door/castle_arched01/castle_arched01_damage1.dae" />
+        <Var Name="DamageMesh2" Value="F:/Amnesia/redist/entities/door/castle_arched01/castle_arched01_damage2.dae" />
+        <Var Name="BrokenEntity" Value="F:/Amnesia/redist/entities/door/castle_arched01/castle_arched01_broken.ent" />
+        <Var Name="DamageSound" Value="hit_wood" />
+        <Var Name="DamagePS" Value="particles/ps_door_damage_wood.ps" />
+        <Var Name="BreakSound" Value="break_wood_metal" />
+        <Var Name="BreakPS" Value="particles/break/ps_break_wood.ps" />
+        <Var Name="BreakImpulse" Value="3" />
+        <Var Name="HealthDamage1" Value="66" />
+        <Var Name="HealthDamage2" Value="33" />
+    </UserDefinedVariables>
+</Entity>
